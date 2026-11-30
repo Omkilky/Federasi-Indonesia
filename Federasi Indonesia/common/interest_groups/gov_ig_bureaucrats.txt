@@ -1,0 +1,343 @@
+ig_intelligentsia = {
+	color = hsv{ 0.65 0.54 0.52 }
+	texture = "gfx/interface/icons/ig_icons/intelligensia.dds"
+	layer = "revolution_dynamic_intelligentsia"
+	index = 3
+	
+	ideologies = {
+		
+		#Economic Ideologies
+		ideology_centre_economy 			#General Economic Beliefs 
+		ideology_no_economic_focus 			#Economic Specialisation
+		ideology_balanced_environment 		#Environmental Laws
+		ideology_regionalist 				#Foreign Economic Policy
+	
+		#Political Ideologies
+		ideology_authoritarian				#General Political Beliefs
+		ideology_conservative				#Specific Political Beliefs
+		ideology_militarist					#Government Types 
+		
+		#Government Form Ideologies
+		ideology_unitary_executive_constitutionalist
+		
+	}
+
+	character_ideologies = {
+		ideology_autocratic
+		ideology_power_hungry
+		ideology_moderate
+		ideology_democratic
+		ideology_liberal
+	}
+
+	enable = {
+		always = yes
+	}
+	
+	# Deprecated; use on_enable effect to assign traits instead
+	traits = {
+		ig_trait_compliant_civil_service
+		ig_trait_hostile_civil_service
+		ig_trait_propagandists
+	}
+	
+	on_enable = {
+		ig:ig_intelligentsia = {
+			set_ig_trait = ig_trait:ig_trait_compliant_civil_service
+			set_ig_trait = ig_trait:ig_trait_hostile_civil_service
+			set_ig_trait = ig_trait:ig_trait_propagandists
+		}
+	}
+	on_disable = {}	
+	on_character_ig_membership = {}
+	
+	pop_potential = {
+		
+		#Any pop that works in the government
+		OR = { 
+			is_pop_type = academics
+			is_pop_type = aristocrats
+			is_pop_type = bureaucrats
+			is_pop_type = capitalists
+			is_pop_type = clergymen
+			is_pop_type = clerks
+			is_pop_type = engineers
+		}
+		
+	}
+
+	pop_weight = {
+		value = 0
+
+		add = {
+			desc = "POP_ACADEMICS"
+			if = {
+				limit = {
+					is_pop_type = academics
+				}
+				value = 250
+			}
+		}
+
+		add = {
+			desc = "POP_BUREAUCRATS"
+			if = {
+				limit = {
+					is_pop_type = bureaucrats
+				}
+				value = 150
+			}
+		}
+
+		add = {
+			desc = "POP_CLERKS"
+			if = {
+				limit = {
+					is_pop_type = clerks
+				}
+				value = 50
+			}
+		}
+
+		add = {
+			desc = "POP_ARISTOCRATS"
+			if = {
+				limit = {
+					is_pop_type = aristocrats
+				}
+				if = {
+					limit = {
+						owner = {
+							has_law_or_variant = law_type:law_politicised_bureaucrats
+						}
+					}
+					value = 75
+				}
+				else = {
+					value = 25
+				}
+			}
+		}
+		
+		add = {
+			desc = "ADMINISTRATION_ROLE"
+			if = {
+				limit = {
+					OR = {
+						is_pop_type = aristocrats
+						is_pop_type = clergymen
+						is_pop_type = capitalists
+					}
+					OR = {
+						pop_employment_building_group = bg_service
+						pop_employment_building_group = bg_arts
+						pop_employment_building_group = bg_government
+						pop_employment_building_group = bg_private_infrastructure
+						pop_employment_building_group = bg_financial_districts
+					}
+				}
+				value = 100
+			}
+		}
+		
+		if = {
+			limit = { exists = scope:interest_group exists = leader }
+			multiply = {
+				desc = "LEADER_POPULARITY"
+				scope:interest_group = {
+					leader ?= {
+						value = popularity
+						multiply = 0.0025
+						add = 1
+						max = 1.25
+						min = 0.75
+					}
+				}
+			}
+		}
+		
+		if = {
+			limit = {
+				scope:interest_group = {
+					is_in_government = yes
+				}
+			}
+			multiply = {
+				desc = "IN_GOVERNMENT_ATTRACTION"
+				value = 1
+				add = scope:interest_group.modifier:interest_group_in_government_attraction_mult
+				min = 0
+			}
+		}
+		
+		if = {
+			limit = {
+				scope:interest_group = {
+					is_in_government = yes
+				}
+			}
+			multiply = { # Multiplied by 1.25x max
+				desc = "POP_LOYALISTS"
+				value = pop_loyalist_fraction
+				divide = 4
+				add = 1
+			}
+		}
+		if = {
+			limit = {
+				scope:interest_group = {
+					is_in_government = no
+				}
+			}
+			multiply = { # Multiplied by 1.25x max
+				desc = "POP_RADICALS"
+				value = pop_radical_fraction
+				divide = 4
+				add = 1
+			}
+		}
+		
+	}
+
+	monarch_weight = {
+		value = 1
+		
+		# Monarch is not likely to adopt a marginal IG
+		if = {
+			limit = {
+				ig_counts_as_marginal = yes
+			}
+			multiply = {
+				value = 0.1
+			}
+		}
+		# Monarch is more likely to adopt a Powerful IG
+		if = {
+			limit = {
+				is_powerful = yes
+			}
+			multiply = {
+				value = 2
+			}
+		}
+		# More likely with Appointed Bureaucrats
+		if = {
+			limit = {
+				owner = {
+					has_law_or_variant = law_type:law_politicised_bureaucrats
+				}
+			}
+			multiply = {
+				value = 1.5
+			}
+		}
+		
+	}
+
+	agitator_weight = {
+		# Agitators more likely to come from populist IG's rather than elitist
+		value = 0.75
+		# Agitators will never be part of a marginalized IG
+		if = {
+			limit = {
+				owner.ig:ig_intelligentsia ?= {
+					ig_counts_as_marginal = yes
+				}
+			}
+			multiply = {
+				value = 0
+			}
+		}
+	}
+
+	commander_weight = {
+		value = 1.0
+	}
+	
+	magnate_weight = {
+		value = 1.0
+	}	
+
+	executive_weight = {
+		value = 2.0
+	}
+
+	noble_chance = {
+		value = 0.5
+	}
+
+	female_commander_chance = {
+		value = 0.0
+	}
+
+	female_executive_chance = {
+		value = 0.0
+	}
+
+	female_monarch_chance = {
+		value = 0.025
+	}
+
+	female_politician_chance = {
+		value = 0.0
+
+
+		if = {
+			limit = {
+				owner = {
+					has_law_or_variant = law_type:law_womens_suffrage
+				}
+			}
+			add = {
+				value = 0.05
+			}
+		}
+	}
+
+	female_agitator_chance = {
+		value = 0.035
+
+		if = {
+			limit = {
+				owner = {
+					has_law_or_variant = law_type:law_women_own_property
+				}
+
+			}
+			add = {
+				value = 0.035
+			}
+		}
+
+		if = {
+			limit = {
+				owner = {
+					has_law_or_variant = law_type:law_womens_suffrage
+				}
+
+			}
+			add = {
+				value = 0.070
+			}
+		}
+	}
+
+	# Multiplier applied to the weight for an appropriate commander will be selected from the character pool to lead the IG
+	# root = interest group
+	commander_leader_weight = {
+		value = 0.5
+	}
+	
+	# Multiplier applied to the weight for an appropriate magnate will be selected from the character pool to lead the IG
+	# root = interest group
+	magnate_leader_weight = {
+		value = 0.5
+	}	
+
+	# Multiplier applied to the weight for an appropriate executive will be selected from the character pool to lead the IG
+	# root = interest group
+	executive_leader_weight = {
+		value = 0.5
+	}
+	
+}

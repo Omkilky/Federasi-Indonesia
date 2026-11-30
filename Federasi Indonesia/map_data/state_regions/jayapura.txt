@@ -1,0 +1,74 @@
+﻿STATE_WESTERN_NEW_GUINEA = {
+    id = 548
+    subsistence_building = "building_subsistence_farm"
+    provinces = { "x059DEC" "x0A9EBC" "x1650EE" "x17B500" "x300043" "x30EFC8" "x35E1AE" "x3E2E8C" "x3ECEED" "x3F6260" "x4013C3" "x43C265" "x459264" "x4BE0B0" "x4FDEFE" "x4FF4F9" "x51BE37" "x51FF7F" "x5541DA" "x5A8ABF" "x5C88B7" "x66C85A" "x706C6E" "x817083" "x822774" "x83923F" "x8611C3" "x8A6BB0" "x8EFC0A" "x95939C" "x9769DB" "x97A569" "x9B4105" "x9CD217" "x9D6313" "x9E801B" "xA5F7BC" "xA8E93D" "xB324A4" "xB41206" "xB4F5FA" "xB4FAF7" "xBAE381" "xC0D7B0" "xC153E3" "xC28486" "xC6416E" "xC7965B" "xCC9AB1" "xCD7250" "xD34DF4" "xDBA9DB" "xDF8B88" "xE8222C" "xE87A71" "xFC62DC" }
+    traits = { "state_trait_severe_malaria" }
+    city = ""
+    port = ""
+    farm = "x1C9F62"
+    mine = ""
+    wood = "xC6416E"
+    arable_land = 40
+    arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_coffee_plantation" "building_dye_plantation" "building_sugar_plantation" "building_banana_plantation" }
+    capped_resources = {
+        building_iron_mine = 18
+        building_copper_mine = 9
+        building_logging_camp = 12
+        building_fishing_wharf = 7
+    }
+    resource = {
+        type = "building_rubber_plantation"
+        undiscovered_amount = 8
+    }
+    resource = {
+        type = "building_oil_rig"
+        undiscovered_amount = 15
+    }
+    resource = {
+        type = "building_gold_field"
+        depleted_type = "building_gold_mine"
+        discovered_amount = 6
+    }
+    naval_exit_id = 3125
+    blockade_locator = {
+        position = { 7090 0 1481 }
+        yaw = 154
+    }
+}
+STATE_JAYAPURA = {
+    id = 4068
+    subsistence_building = "building_subsistence_farm"
+    provinces = { "x0DC0D2" "x12A1F1" "x185D9A" "x1C9F62" "x1EFBC7" "x39DD3B" "x42EB5E" "x524F67" "x54B094" "x918FAF" "xA2083C" "xAFF001" "xB40E08" "xB4957C" "xBA1AF0" "xC8615D" "xC8A7EB" "xD3B54D" "xD729BB" }
+    traits = { "state_trait_severe_malaria" }
+    city = ""
+    port = "x39DD3B"
+    farm = ""
+    mine = "xAFF001"
+    wood = ""
+    arable_land = 20
+    arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_coffee_plantation" "building_dye_plantation" "building_sugar_plantation" "building_banana_plantation" }
+    capped_resources = {
+        building_iron_mine = 2
+        building_logging_camp = 8
+        building_fishing_wharf = 4
+        building_whaling_station = 2
+    }
+    resource = {
+        type = "building_rubber_plantation"
+        undiscovered_amount = 8
+    }
+    resource = {
+        type = "building_oil_rig"
+        undiscovered_amount = 15
+    }
+    resource = {
+        type = "building_gold_field"
+        depleted_type = "building_gold_mine"
+        discovered_amount = 2
+    }
+    naval_exit_id = 3125
+    blockade_locator = {
+        position = { 7090 0 1481 }
+        yaw = 154
+    }
+}

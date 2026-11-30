@@ -1,0 +1,35 @@
+pm_default_building_istana_merdeka = {
+	texture = "gfx/interface/icons/production_method_icons/wonders.dds"
+
+	is_hidden_when_unavailable = yes
+
+	state_modifiers = {
+		workforce_scaled = {
+			building_government_administration_throughput_add = 0.2
+			state_migration_pull_mult = 0.5
+		}
+	}
+	country_modifiers = {
+		workforce_scaled = {
+		country_gold_reserve_limit_mult = 2
+		country_loan_interest_rate_mult = -0.01
+		}
+	}
+
+	building_modifiers = {
+		workforce_scaled = {
+			# input goods
+			goods_input_wood_add = 30
+
+			# output goods
+			goods_output_paper_add = 200
+		}
+
+		level_scaled = {
+			building_employment_shopkeepers_add = 500
+			building_employment_laborers_add = 4500
+			building_employment_bureaucrats_add = 500
+			building_cash_reserves_mult = 500
+		}
+	}
+}
