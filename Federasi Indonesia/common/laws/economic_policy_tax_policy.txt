@@ -88,7 +88,6 @@ law_taxation_1 = {
 			add = 750
 		}
 	}
-	if tag =
 }
 
 law_taxation_2 = {
@@ -535,11 +534,6 @@ indonesia_law_taxation_1 = {
                 scope:law = var:desired_law_var
 			}
 			add = 750
-		}
-		else_if = {
-			limit = {
-				is_c:IDO = no
-			}
 		}
 	}
 	
