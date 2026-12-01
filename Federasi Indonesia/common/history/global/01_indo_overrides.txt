@@ -4,6 +4,11 @@ GLOBAL = {
 		activate_law = law_type:law_very_low_anti_corruption
 		activate_law = law_type:law_social_hierarchy_0_enforced
 
+		# Set Sukarno to Populist (more realistic for 1950 Federal Republic than Power Hungry)
+		ruler ?= {
+			set_ideology = ideology:ideology_populist
+		}
+
 		# Replace Amir Sjarifuddin (deceased Dec 1948) with S.K. Trimurti for ig_trade_unions
 		ig:ig_trade_unions ?= {
 			leader ?= {
