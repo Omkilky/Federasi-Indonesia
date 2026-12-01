@@ -1,0 +1,18 @@
+﻿l_english:
+ # Buildings & Production Methods
+ building_istana_merdeka:0 "Istana Merdeka"
+ building_istana_merdeka_desc:0 "The official presidential palace and seat of the Federal Government of Indonesia in Jakarta."
+ pmg_base_building_istana_merdeka:0 "Istana Merdeka"
+ pm_default_building_istana_merdeka:0 "Federal Palace Administration"
+
+ # Indonesia Taxation Laws
+ indonesia_law_taxation_1:0 "Very Regressive Taxes"
+ indonesia_law_taxation_1_desc:0 "Indonesian federal tax laws that heavily favour the wealthy."
+ indonesia_law_taxation_2:0 "Regressive Taxes"
+ indonesia_law_taxation_2_desc:0 "Indonesian federal tax laws that favour the wealthy."
+ indonesia_law_taxation_3:0 "Proportional Taxes"
+ indonesia_law_taxation_3_desc:0 "Indonesian federal tax laws that neither favour the wealthy nor the poor."
+ indonesia_law_taxation_4:0 "Progressive Taxes"
+ indonesia_law_taxation_4_desc:0 "Indonesian federal tax laws that favour the poor at the expense of the wealthy."
+ indonesia_law_taxation_5:0 "Very Progressive Taxes"
+ indonesia_law_taxation_5_desc:0 "Indonesian federal tax laws that massively favour the poor at the expense of the wealthy."

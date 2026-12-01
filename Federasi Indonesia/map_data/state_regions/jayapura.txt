@@ -5,7 +5,7 @@
     traits = { "state_trait_severe_malaria" }
     city = ""
     port = ""
-    farm = "x1C9F62"
+    farm = ""
     mine = ""
     wood = "xC6416E"
     arable_land = 40

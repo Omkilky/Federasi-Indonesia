@@ -1,0 +1,21 @@
+{
+  "name" : "Federasi Indonesia",
+  "id" : "federasi_indonesia",
+  "version" : "0.1.0",
+  "supported_game_version" : "1.15.*",
+  "short_description" : "Submod untuk Cold War Era (1950) bertema Federasi Indonesia (1949/1950).",
+  "tags" : [
+    "Alternative History",
+    "Historical"
+  ],
+  "relationships" : [
+    {
+      "id" : "2988303719",
+      "type" : "dependency",
+      "name" : "Cold War Era (1950)"
+    }
+  ],
+  "game_custom_data" : {
+    "multiplayer_synchronized" : true
+  }
+}
