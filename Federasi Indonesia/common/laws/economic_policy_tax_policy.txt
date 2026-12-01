@@ -13,6 +13,11 @@ law_taxation_1 = {
 		
 	}
 	
+	is_visible = {
+		NOR = {
+			c:IDO ?=this
+		}
+	}
 	can_enact = {
 		
 	}
@@ -83,7 +88,7 @@ law_taxation_1 = {
 			add = 750
 		}
 	}
-	
+	if tag =
 }
 
 law_taxation_2 = {
@@ -97,6 +102,12 @@ law_taxation_2 = {
 		
 	}
 	
+is_visible = {
+		NOR = {
+			c:IDO ?=this
+		}
+	}
+
 	can_enact = {
 		
 	}
@@ -181,6 +192,12 @@ law_taxation_3 = {
 		
 	}
 	
+	is_visible = {
+		NOR = {
+			c:IDO ?=this
+		}
+	}
+
 	can_enact = {
 		
 	}
@@ -265,6 +282,12 @@ law_taxation_4 = {
 		
 	}
 	
+	is_visible = {
+		NOR = {
+			c:IDO ?=this
+		}
+	}
+
 	can_enact = {
 		
 	}
@@ -339,6 +362,12 @@ law_taxation_5 = {
 		
 	}
 	
+	is_visible = {
+		NOR = {
+			c:IDO ?=this
+		}
+	}
+
 	can_enact = {
 		
 	}
@@ -423,6 +452,12 @@ indonesia_law_taxation_1 = {
 		
 	}
 	
+	is_visible = {
+		OR = {
+			c:IDO ?=this
+		}
+	}
+
 	can_enact = {
 		
 	}
@@ -501,6 +536,11 @@ indonesia_law_taxation_1 = {
 			}
 			add = 750
 		}
+		else_if = {
+			limit = {
+				is_c:IDO = no
+			}
+		}
 	}
 	
 }
@@ -515,6 +555,13 @@ indonesia_law_taxation_2 = {
 	disallowing_laws = {
 		
 	}
+
+	is_visible = {
+		OR = {
+			c:IDO ?=this
+		}
+	}
+
 	
 	can_enact = {
 		
@@ -608,6 +655,13 @@ indonesia_law_taxation_3 = {
 	disallowing_laws = {
 		
 	}
+
+	is_visible = {
+		OR = {
+			c:IDO ?=this
+		}
+	}
+
 	
 	can_enact = {
 		
@@ -701,6 +755,13 @@ indonesia_law_taxation_4 = {
 	disallowing_laws = {
 		
 	}
+
+	is_visible = {
+		OR = {
+			c:IDO ?=this
+		}
+	}
+
 	
 	can_enact = {
 		
@@ -784,6 +845,13 @@ indonesia_law_taxation_5 = {
 	disallowing_laws = {
 		
 	}
+
+	is_visible = {
+		OR = {
+			c:IDO ?=this
+		}
+	}
+
 	
 	can_enact = {
 		

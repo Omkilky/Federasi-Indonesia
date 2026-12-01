@@ -1,0 +1,1666 @@
+﻿#######################
+##   IG Ideologies   ##
+#######################
+
+## [22] ##
+
+#### Economic Beliefs ####
+
+# General Economic Beliefs #
+
+ideology_far_right_economy = {
+	icon = "gfx/interface/icons/ideology_icons/laissez_faire.dds"
+	
+	#lawgroup_monetary_system = {
+	#	law_gold_standard = strongly_approve
+	#	law_semi_gold_standard = approve
+	#	law_fiat_standard = disapprove
+	#}
+	
+	lawgroup_economic_system = {
+		law_command_economy = strongly_disapprove
+		law_semi_command_economy = strongly_disapprove
+		law_cooperative_ownership = strongly_disapprove
+		law_state_capitalism = strongly_disapprove
+		law_interventionism = disapprove
+		law_social_capitalism = approve
+		law_laissez_faire = strongly_approve
+	}
+	
+	lawgroup_education_system = {		
+		law_religious_schools = approve
+		law_private_schools = strongly_approve
+		law_public_schools = strongly_disapprove
+	}
+	
+	lawgroup_health_system = {
+		law_charitable_health_system = approve
+		law_private_health_insurance = strongly_approve
+		law_public_health_insurance = strongly_disapprove
+	}
+	
+	lawgroup_industry_regulations = {
+		law_pro_consumer_regulations = strongly_disapprove
+		law_balanced_regulations = approve
+		law_pro_industry_regulations = strongly_approve
+	}
+	
+	lawgroup_financial_regulations = {
+		law_strong_financial_regulations = strongly_disapprove
+		law_moderate_financial_regulations = approve
+		law_weak_financial_regulations = strongly_approve
+	}
+	
+	lawgroup_company_regulations = {
+		law_strong_company_regulations = strongly_disapprove
+		law_moderate_company_regulations = approve
+		law_weak_company_regulations = strongly_approve
+	}
+	
+	lawgroup_minimum_wage = {
+		law_no_minimum_wage = strongly_approve
+		law_low_minimum_wage = disapprove
+		law_medium_minimum_wage = strongly_disapprove
+		law_high_minimum_wage = strongly_disapprove
+	}
+	
+	lawgroup_taxation = {
+		law_taxation_1 = strongly_approve
+		law_taxation_2 = approve
+		law_taxation_3 = neutral
+		law_taxation_4 = disapprove
+		law_taxation_5 = strongly_disapprove
+	}
+	
+	lawgroup_welfare = {
+		law_no_social_security = strongly_approve
+		law_low_social_security = approve
+		law_medium_social_security = disapprove
+		law_high_social_security = strongly_disapprove
+	}
+	
+	lawgroup_childrens_rights = {
+		law_child_labor_allowed = strongly_approve
+		law_restricted_child_labor = approve
+		law_compulsory_primary_school = neutral
+	}
+	
+	lawgroup_land_ownership = {
+		law_no_private_land_ownership = strongly_disapprove
+		law_limited_private_land_ownership = approve
+		law_full_private_land_ownership = strongly_approve
+	}
+	
+	lawgroup_labor_rights = {
+		law_no_workers_rights = strongly_approve
+		law_regulatory_bodies = disapprove
+		law_worker_protections = strongly_disapprove
+	}
+	
+	lawgroup_monetary_system = {
+		law_independent_central_bank = strongly_approve
+		law_non_independent_central_bank = strongly_disapprove
+	}
+	
+}
+
+ideology_right_economy = {
+	icon = "gfx/interface/icons/ideology_icons/plutocratic.dds"
+	
+	#lawgroup_monetary_system = {
+	#	law_gold_standard = approve
+	#	law_semi_gold_standard = neutral
+	#	law_fiat_standard = disapprove
+	#}
+	
+	lawgroup_economic_system = {
+		law_command_economy = strongly_disapprove
+		law_semi_command_economy = strongly_disapprove
+		law_cooperative_ownership = strongly_disapprove
+		law_state_capitalism = disapprove
+		law_interventionism = approve
+		law_social_capitalism = strongly_approve
+		law_laissez_faire = approve
+	}
+	
+	lawgroup_education_system = {
+		law_religious_schools = approve
+		law_private_schools = approve
+		law_public_schools = disapprove
+	}
+	
+	lawgroup_health_system = {
+		law_charitable_health_system = approve
+		law_private_health_insurance = approve
+		law_public_health_insurance = disapprove
+	}
+	
+	lawgroup_industry_regulations = {
+		law_pro_consumer_regulations = disapprove
+		law_balanced_regulations = neutral
+		law_pro_industry_regulations = disapprove
+	}
+	
+	lawgroup_financial_regulations = {
+		law_strong_financial_regulations = disapprove
+		law_moderate_financial_regulations = neutral
+		law_weak_financial_regulations = disapprove
+	}
+	
+	lawgroup_company_regulations = {
+		law_strong_company_regulations = disapprove
+		law_moderate_company_regulations = neutral
+		law_weak_company_regulations = disapprove
+	}
+	
+	lawgroup_minimum_wage = {
+		law_no_minimum_wage = approve
+		law_low_minimum_wage = neutral
+		law_medium_minimum_wage = disapprove
+		law_high_minimum_wage = strongly_disapprove
+	}
+	
+	lawgroup_taxation = {
+		law_taxation_1 = approve
+		law_taxation_2 = neutral
+		law_taxation_3 = neutral
+		law_taxation_4 = neutral
+		law_taxation_5 = disapprove
+	}
+	
+	lawgroup_welfare = {
+		law_no_social_security = strongly_approve
+		law_low_social_security = approve
+		law_medium_social_security = neutral
+		law_high_social_security = disapprove
+	}
+	
+	lawgroup_childrens_rights = {
+		law_child_labor_allowed = approve
+		law_restricted_child_labor = neutral
+		law_compulsory_primary_school = neutral
+	}
+	
+	lawgroup_land_ownership = {
+		law_no_private_land_ownership = strongly_disapprove
+		law_limited_private_land_ownership = strongly_approve
+		law_full_private_land_ownership = approve
+	}
+	
+	lawgroup_labor_rights = {
+		law_no_workers_rights = approve
+		law_regulatory_bodies = neutral
+		law_worker_protections = disapprove
+	}
+	
+	lawgroup_monetary_system = {
+		law_independent_central_bank = approve
+		law_non_independent_central_bank = disapprove
+	}
+	
+}
+
+ideology_centre_economy = {
+	icon = "gfx/interface/icons/ideology_icons/meritocratic.dds"
+	
+	#lawgroup_monetary_system = {
+	#	law_gold_standard = neutral
+	#	law_semi_gold_standard = neutral
+	#	law_fiat_standard = neutral
+	#}
+	
+	lawgroup_economic_system = {
+		law_command_economy = strongly_disapprove
+		law_semi_command_economy = disapprove
+		law_cooperative_ownership = disapprove
+		law_state_capitalism = approve
+		law_interventionism = strongly_approve
+		law_social_capitalism = disapprove
+		law_laissez_faire = strongly_disapprove
+	}
+	
+	lawgroup_education_system = {
+		law_religious_schools = neutral
+		law_private_schools = neutral
+		law_public_schools = neutral
+	}
+	
+	lawgroup_health_system = {
+		law_charitable_health_system = neutral
+		law_private_health_insurance = neutral
+		law_public_health_insurance = neutral
+	}
+	
+	lawgroup_industry_regulations = {
+		law_pro_consumer_regulations = neutral
+		law_balanced_regulations = neutral
+		law_pro_industry_regulations = neutral
+	}
+	
+	lawgroup_financial_regulations = {
+		law_strong_financial_regulations = neutral
+		law_moderate_financial_regulations = neutral
+		law_weak_financial_regulations = neutral
+	}
+	
+	lawgroup_company_regulations = {
+		law_strong_company_regulations = neutral
+		law_moderate_company_regulations = neutral
+		law_weak_company_regulations = neutral
+	}
+	
+	lawgroup_minimum_wage = {
+		law_no_minimum_wage = disapprove
+		law_low_minimum_wage = approve
+		law_medium_minimum_wage = approve
+		law_high_minimum_wage = disapprove
+	}
+	
+	lawgroup_taxation = {
+		law_taxation_1 = strongly_disapprove
+		law_taxation_2 = approve
+		law_taxation_3 = strongly_approve
+		law_taxation_4 = approve
+		law_taxation_5 = strongly_disapprove
+	}
+	
+	lawgroup_welfare = {
+		law_no_social_security = disapprove
+		law_low_social_security = approve
+		law_medium_social_security = approve
+		law_high_social_security = disapprove
+	}
+	
+	lawgroup_childrens_rights = {
+		law_child_labor_allowed = neutral
+		law_restricted_child_labor = neutral
+		law_compulsory_primary_school = approve
+	}
+	
+	lawgroup_land_ownership = {
+		law_no_private_land_ownership = disapprove
+		law_limited_private_land_ownership = approve
+		law_full_private_land_ownership = disapprove
+	}
+	
+	lawgroup_labor_rights = {
+		law_no_workers_rights = neutral
+		law_regulatory_bodies = approve
+		law_worker_protections = neutral
+	}
+	
+	lawgroup_monetary_system = {
+		law_independent_central_bank = neutral
+		law_non_independent_central_bank = neutral
+	}
+	
+}
+
+ideology_left_economy = {
+	icon = "gfx/interface/icons/ideology_icons/proletarian.dds"
+	
+	#lawgroup_monetary_system = {
+	#	law_gold_standard = disapprove
+	#	law_semi_gold_standard = neutral
+	#	law_fiat_standard = approve
+	#}
+	
+	lawgroup_economic_system = {
+		law_command_economy = disapprove
+		law_semi_command_economy = approve
+		law_cooperative_ownership = approve
+		law_state_capitalism = strongly_approve
+		law_interventionism = disapprove
+		law_social_capitalism = strongly_disapprove
+		law_laissez_faire = strongly_disapprove
+	}
+	
+	lawgroup_education_system = {
+		law_religious_schools = disapprove
+		law_private_schools = disapprove
+		law_public_schools = approve
+	}
+	
+	lawgroup_health_system = {
+		law_charitable_health_system = disapprove
+		law_private_health_insurance = disapprove
+		law_public_health_insurance = approve
+	}
+	
+	lawgroup_industry_regulations = {
+		law_pro_consumer_regulations = approve
+		law_balanced_regulations = neutral
+		law_pro_industry_regulations = disapprove
+	}
+	
+	lawgroup_financial_regulations = {
+		law_strong_financial_regulations = approve
+		law_moderate_financial_regulations = neutral
+		law_weak_financial_regulations = disapprove
+	}
+	
+	lawgroup_company_regulations = {
+		law_strong_company_regulations = approve
+		law_moderate_company_regulations = neutral
+		law_weak_company_regulations = disapprove
+	}
+	
+	lawgroup_minimum_wage = {
+		law_no_minimum_wage = strongly_disapprove
+		law_low_minimum_wage = disapprove
+		law_medium_minimum_wage = strongly_approve
+		law_high_minimum_wage = approve
+	}
+	
+	lawgroup_taxation = {
+		law_taxation_1 = strongly_disapprove
+		law_taxation_2 = disapprove
+		law_taxation_3 = neutral
+		law_taxation_4 = approve
+		law_taxation_5 = strongly_approve
+	}
+	
+	lawgroup_welfare = {
+		law_no_social_security = disapprove
+		law_low_social_security = neutral
+		law_medium_social_security = approve
+		law_high_social_security = strongly_approve
+	}
+	
+	lawgroup_childrens_rights = {
+		law_child_labor_allowed = strongly_disapprove
+		law_restricted_child_labor = disapprove
+		law_compulsory_primary_school = approve
+	}
+	
+	lawgroup_land_ownership = {
+		law_no_private_land_ownership = approve
+		law_limited_private_land_ownership = neutral
+		law_full_private_land_ownership = strongly_disapprove
+	}
+	
+	lawgroup_labor_rights = {
+		law_no_workers_rights = disapprove
+		law_regulatory_bodies = strongly_approve
+		law_worker_protections = approve
+	}
+	
+	lawgroup_monetary_system = {
+		law_independent_central_bank = disapprove
+		law_non_independent_central_bank = approve
+	}
+	
+}
+
+ideology_far_left_economy = {
+	icon = "gfx/interface/icons/ideology_icons/socialist.dds"
+	
+	#lawgroup_monetary_system = {
+	#	law_gold_standard = strongly_disapprove
+	#	law_semi_gold_standard = disapprove
+	#	law_fiat_standard = strongly_approve
+	#}
+	
+	lawgroup_economic_system = {
+		law_command_economy = strongly_approve
+		law_semi_command_economy = approve
+		law_cooperative_ownership = neutral
+		law_state_capitalism = disapprove
+		law_interventionism = strongly_disapprove
+		law_laissez_faire = strongly_disapprove
+	}
+	
+	lawgroup_education_system = {
+		law_religious_schools = strongly_disapprove
+		law_private_schools = strongly_disapprove
+		law_public_schools = strongly_approve
+	}
+	
+	lawgroup_health_system = {
+		law_charitable_health_system = strongly_disapprove
+		law_private_health_insurance = strongly_disapprove
+		law_public_health_insurance = strongly_approve
+	}
+	
+	lawgroup_industry_regulations = {
+		law_pro_consumer_regulations = strongly_approve
+		law_balanced_regulations = disapprove
+		law_pro_industry_regulations = strongly_disapprove
+	}
+	
+	lawgroup_financial_regulations = {
+		law_strong_financial_regulations = strongly_approve
+		law_moderate_financial_regulations = disapprove
+		law_weak_financial_regulations = strongly_disapprove
+	}
+	
+	lawgroup_company_regulations = {
+		law_strong_company_regulations = strongly_approve
+		law_moderate_company_regulations = disapprove
+		law_weak_company_regulations = strongly_disapprove
+	}
+	
+	lawgroup_minimum_wage = {
+		law_no_minimum_wage = strongly_disapprove
+		law_low_minimum_wage = strongly_disapprove
+		law_medium_minimum_wage = approve
+		law_high_minimum_wage = strongly_approve
+	}
+	
+	lawgroup_taxation = {
+		law_taxation_1 = strongly_disapprove
+		law_taxation_2 = strongly_disapprove
+		law_taxation_3 = disapprove
+		law_taxation_4 = approve
+		law_taxation_5 = strongly_approve
+	}
+	
+	lawgroup_welfare = {
+		law_no_social_security = strongly_disapprove
+		law_low_social_security = disapprove
+		law_medium_social_security = approve
+		law_high_social_security = strongly_approve
+	}
+	
+	lawgroup_childrens_rights = {
+		law_child_labor_allowed = strongly_disapprove
+		law_restricted_child_labor = strongly_disapprove
+		law_compulsory_primary_school = strongly_approve
+	}
+	
+	lawgroup_land_ownership = {
+		law_no_private_land_ownership = strongly_approve
+		law_limited_private_land_ownership = disapprove
+		law_full_private_land_ownership = strongly_disapprove
+	}
+	
+	lawgroup_labor_rights = {
+		law_no_workers_rights = strongly_disapprove
+		law_regulatory_bodies = disapprove
+		law_worker_protections = strongly_approve
+	}
+	
+	lawgroup_monetary_system = {
+		law_independent_central_bank = strongly_disapprove
+		law_non_independent_central_bank = strongly_approve
+	}
+	
+}
+
+# Specific Economic Beliefs #
+
+#Economic Specialisation
+ideology_natural_resource_focus = {
+	icon = "gfx/interface/icons/ideology_icons/agrarian.dds"
+	
+	lawgroup_economic_specialisation = {	
+		law_no_economic_specialisation = approve
+		law_natural_resource_focus = strongly_approve
+		law_manufacturing_focus = disapprove
+		law_services_focus = strongly_disapprove
+	}
+	
+}
+ideology_manufacturing_focus = {
+	icon = "gfx/interface/icons/ideology_icons/proletarian.dds"
+	
+	lawgroup_economic_specialisation = {	
+		law_no_economic_specialisation = approve
+		law_natural_resource_focus = disapprove
+		law_manufacturing_focus = strongly_approve
+		law_services_focus = strongly_disapprove
+	}
+	
+}
+ideology_services_focus = {
+	icon = "gfx/interface/icons/ideology_icons/laissez_faire.dds"
+	
+	lawgroup_economic_specialisation = {	
+		law_no_economic_specialisation = approve
+		law_natural_resource_focus = strongly_disapprove
+		law_manufacturing_focus = disapprove
+		law_services_focus = strongly_approve
+	}
+	
+}
+ideology_no_economic_focus = {
+	icon = "gfx/interface/icons/ideology_icons/laissez_faire.dds"
+	
+	lawgroup_economic_specialisation = {	
+		law_no_economic_specialisation = approve
+		law_natural_resource_focus = disapprove
+		law_manufacturing_focus = disapprove
+		law_services_focus = disapprove
+	}
+	
+}
+
+#Environmental Laws
+ideology_anti_environment = {
+	icon = "gfx/interface/icons/ideology_icons/buddhist_moralist.dds"
+	
+	lawgroup_environmental_policy = {
+		law_no_environment_law = strongly_approve
+		law_weak_environment_law = approve
+		law_moderate_environment_law = disapprove
+		law_strong_environment_law = strongly_disapprove
+	}
+	
+}
+ideology_balanced_environment = {
+	icon = "gfx/interface/icons/ideology_icons/buddhist_moralist.dds"
+	
+	lawgroup_environmental_policy = {
+		law_no_environment_law = disapprove
+		law_weak_environment_law = approve
+		law_moderate_environment_law = approve
+		law_strong_environment_law = disapprove
+	}
+	
+}
+ideology_pro_environment = {
+	icon = "gfx/interface/icons/ideology_icons/buddhist_moralist.dds"
+	
+	lawgroup_environmental_policy = {
+		law_no_environment_law = strongly_disapprove
+		law_weak_environment_law = disapprove
+		law_moderate_environment_law = approve
+		law_strong_environment_law = strongly_approve
+	}
+	
+}
+
+#Foreign Economic Policy
+ideology_isolationist = {
+	icon = "gfx/interface/icons/ideology_icons/isolationist.dds"
+	
+	lawgroup_foreign_policy = {
+		law_nationalist_fp = strongly_approve
+		law_regionalist_fp = strongly_disapprove
+		law_globalist_fp = strongly_disapprove
+	}
+	
+	lawgroup_trade_policy = {
+		law_isolationism = strongly_approve
+		law_mercantilism = approve
+		law_protectionism = neutral
+		law_free_trade = strongly_disapprove
+	}
+	
+	lawgroup_colonization = {
+		law_no_colonial_affairs = strongly_approve
+		law_colonial_resettlement = disapprove
+		law_colonial_exploitation = strongly_disapprove
+	}
+	
+	lawgroup_migration = {
+		law_no_migration_controls = strongly_disapprove
+		law_migration_controls = disapprove
+		law_closed_borders = strongly_approve
+	}
+	
+	lawgroup_foreign_investment_policy = {
+		law_no_foreign_investment_policy = strongly_approve
+		law_nationalist_foreign_investment_policy = approve
+		law_full_foreign_investment_policy = disapprove
+	}
+	
+	lawgroup_navy_model = {
+		law_merchant_navy = strongly_approve
+		law_jeune_ecole = approve
+		law_professional_navy = disapprove
+		law_diplomatic_navy = strongly_disapprove
+	}
+	
+}
+ideology_nationalist = {
+	icon = "gfx/interface/icons/ideology_icons/colonialist.dds"
+	
+	lawgroup_foreign_policy = {
+		law_nationalist_fp = strongly_approve
+		law_regionalist_fp = disapprove
+		law_globalist_fp = strongly_disapprove
+	}
+	
+	lawgroup_trade_policy = {
+		law_isolationism = approve
+		law_mercantilism = strongly_approve
+		law_protectionism = approve
+		law_free_trade = disapprove
+	}
+	
+	lawgroup_colonization = {
+		law_no_colonial_affairs = approve
+		law_colonial_resettlement = disapprove
+		law_colonial_exploitation = strongly_disapprove
+	}
+	
+	lawgroup_migration = {
+		law_no_migration_controls = disapprove
+		law_migration_controls = approve
+		law_closed_borders = strongly_approve
+	}
+	
+	lawgroup_foreign_investment_policy = {
+		law_no_foreign_investment_policy = approve
+		law_nationalist_foreign_investment_policy = strongly_approve
+		law_full_foreign_investment_policy = strongly_disapprove
+	}
+	
+	lawgroup_navy_model = {
+		law_merchant_navy = disapprove
+		law_jeune_ecole = approve
+		law_professional_navy = neutral
+		law_diplomatic_navy = disapprove
+	}
+	
+}
+ideology_regionalist = {
+	icon = "gfx/interface/icons/ideology_icons/frontier_expansionist.dds"
+	
+	lawgroup_foreign_policy = {
+		law_nationalist_fp = disapprove
+		law_regionalist_fp = strongly_approve
+		law_globalist_fp = approve
+	}
+	
+	lawgroup_trade_policy = {
+		law_isolationism = disapprove
+		law_mercantilism = approve
+		law_protectionism = strongly_approve
+		law_free_trade = approve
+	}
+	
+	lawgroup_colonization = {
+		law_no_colonial_affairs = disapprove
+		law_colonial_resettlement = approve
+		law_colonial_exploitation = neutral
+	}
+	
+	lawgroup_migration = {
+		law_no_migration_controls = approve
+		law_migration_controls = strongly_approve
+		law_closed_borders = disapprove
+	}
+	
+	lawgroup_foreign_investment_policy = {
+		law_no_foreign_investment_policy = disapprove
+		law_nationalist_foreign_investment_policy = strongly_approve
+		law_full_foreign_investment_policy = approve
+	}
+	
+	lawgroup_navy_model = {
+		law_merchant_navy = disapprove
+		law_jeune_ecole = neutral
+		law_professional_navy = strongly_approve
+		law_diplomatic_navy = approve
+	}
+	
+}
+ideology_globalist = {
+	icon = "gfx/interface/icons/ideology_icons/jingoist.dds"
+	
+	lawgroup_foreign_policy = {
+		law_nationalist_fp = strongly_disapprove
+		law_regionalist_fp = disapprove
+		law_globalist_fp = strongly_approve
+	}
+	
+	lawgroup_trade_policy = {
+		law_isolationism = strongly_disapprove
+		law_mercantilism = approve
+		law_protectionism = disapprove
+		law_free_trade = strongly_approve
+	}
+	
+	lawgroup_colonization = {
+		law_no_colonial_affairs = disapprove
+		law_colonial_resettlement = approve
+		law_colonial_exploitation = strongly_approve
+	}
+	
+	lawgroup_migration = {
+		law_no_migration_controls = strongly_approve
+		law_migration_controls = approve
+		law_closed_borders = disapprove
+	}
+	
+	lawgroup_foreign_investment_policy = {
+		law_no_foreign_investment_policy = strongly_disapprove
+		law_nationalist_foreign_investment_policy = disapprove
+		law_full_foreign_investment_policy = strongly_approve
+	}
+	
+	lawgroup_navy_model = {
+		law_merchant_navy = strongly_disapprove
+		law_jeune_ecole = disapprove
+		law_professional_navy = approve
+		law_diplomatic_navy = strongly_approve
+	}
+	
+}
+
+#### Political Beliefs ####
+
+# General Political Beliefs #
+
+ideology_totalitarian = {
+	icon = "gfx/interface/icons/ideology_icons/caudillismo.dds"
+	
+	lawgroup_free_speech = {
+		law_outlawed_dissent = strongly_approve
+		law_censorship = approve
+		law_limited_free_speech = disapprove
+		law_full_free_speech = strongly_disapprove
+	}
+	
+	lawgroup_internal_security = {
+		law_no_secret_police = disapprove
+		law_secret_police = approve
+	}
+	
+	lawgroup_policing = {
+		law_lenient_policing = strongly_disapprove
+		law_balanced_policing = disapprove
+		law_strict_policing = approve
+		law_draconian_policing = strongly_approve
+	}
+	
+	lawgroup_labour_associations = {
+		law_trade_unions_banned = strongly_approve
+		law_state_trade_unions = approve
+		law_restricted_trade_unions = disapprove
+		law_full_trade_unions = strongly_disapprove
+	}
+	
+	lawgroup_army_model = {
+		law_peasant_levies = strongly_disapprove
+		law_national_militia = disapprove
+		law_professional_army = approve
+		law_mass_conscription = strongly_approve
+	}
+	
+}
+
+ideology_authoritarian = {
+	icon = "gfx/interface/icons/ideology_icons/populist.dds"
+	
+	lawgroup_free_speech = {
+		law_outlawed_dissent = approve
+		law_censorship = strongly_approve
+		law_limited_free_speech = disapprove
+		law_full_free_speech = strongly_disapprove
+	}
+	
+	lawgroup_internal_security = {
+		law_no_secret_police = disapprove
+		law_secret_police = approve
+	}
+	
+	lawgroup_policing = {
+		law_lenient_policing = strongly_disapprove
+		law_balanced_policing = disapprove
+		law_strict_policing = strongly_approve
+		law_draconian_policing = approve
+	}
+	
+	lawgroup_labour_associations = {
+		law_trade_unions_banned = approve
+		law_state_trade_unions = strongly_approve
+		law_restricted_trade_unions = disapprove
+		law_full_trade_unions = strongly_disapprove
+	}
+	
+	lawgroup_army_model = {
+		law_peasant_levies = strongly_disapprove
+		law_national_militia = disapprove
+		law_professional_army = strongly_approve
+		law_mass_conscription = approve
+	}
+	
+}
+
+ideology_communitarian = {
+	icon = "gfx/interface/icons/ideology_icons/paternalistic.dds"
+	
+	lawgroup_free_speech = {
+		law_outlawed_dissent = strongly_disapprove
+		law_censorship = disapprove
+		law_limited_free_speech = strongly_approve
+		law_full_free_speech = approve
+	}
+	
+	lawgroup_internal_security = {
+		law_no_secret_police = approve
+		law_secret_police = disapprove
+	}
+	
+	lawgroup_policing = {
+		law_lenient_policing = approve
+		law_balanced_policing = strongly_approve
+		law_strict_policing = disapprove
+		law_draconian_policing = strongly_disapprove
+	}
+	
+	lawgroup_labour_associations = {
+		law_trade_unions_banned = strongly_disapprove
+		law_state_trade_unions = disapprove
+		law_restricted_trade_unions = strongly_approve
+		law_full_trade_unions = approve
+	}
+	
+	lawgroup_army_model = {
+		law_peasant_levies = disapprove
+		law_national_militia = strongly_approve
+		law_professional_army = approve
+		law_mass_conscription = disapprove
+	}
+	
+}
+
+ideology_individualist = {
+	icon = "gfx/interface/icons/ideology_icons/individualist.dds"
+	
+	lawgroup_free_speech = {
+		law_outlawed_dissent = strongly_disapprove
+		law_censorship = disapprove
+		law_limited_free_speech = approve
+		law_full_free_speech = strongly_approve
+	}
+	
+	lawgroup_internal_security = {
+		law_no_secret_police = approve
+		law_secret_police = disapprove
+	}
+	
+	lawgroup_policing = {
+		law_lenient_policing = strongly_approve
+		law_balanced_policing = approve
+		law_strict_policing = disapprove
+		law_draconian_policing = strongly_disapprove
+	}
+	
+	lawgroup_labour_associations = {
+		law_trade_unions_banned = strongly_disapprove
+		law_state_trade_unions = disapprove
+		law_restricted_trade_unions = approve
+		law_full_trade_unions = strongly_approve
+	}
+	
+	lawgroup_army_model = {
+		law_peasant_levies = strongly_approve
+		law_national_militia = approve
+		law_professional_army = neutral
+		law_mass_conscription = strongly_disapprove
+	}
+	
+}
+
+# Specific Political Beliefs #
+
+ideology_traditionalist = {
+	icon = "gfx/interface/icons/ideology_icons/orthodox_patriarch.dds"
+	
+	lawgroup_rights_of_women = {
+		law_no_womens_rights = strongly_approve
+		law_women_own_property = approve
+		law_women_in_the_workplace = disapprove
+		law_womens_suffrage = strongly_disapprove
+	}
+	
+	lawgroup_social_mobility_0 = {
+		law_social_hierarchy_0_enforced = strongly_approve
+		law_social_hierarchy_0_codified = approve
+		law_social_hierarchy_0_not_enforced = disapprove
+		law_social_hierarchy_0_affirmative_action = strongly_disapprove
+	}
+	
+	lawgroup_caste_hegemony = {
+		law_hindu_caste_enforced = strongly_approve
+		law_hindu_caste_codified = approve
+		law_hindu_caste_not_enforced = disapprove
+		law_affirmative_action = strongly_disapprove
+	}
+	
+	lawgroup_minority_issues = {
+		law_no_minority_issues = strongly_approve
+		law_some_minority_issues = disapprove
+		law_full_minority_issues = strongly_disapprove
+	}
+	
+	lawgroup_gender_issues = {
+		law_no_gender_issues = strongly_approve
+		law_some_gender_issues = disapprove
+		law_full_gender_issues = strongly_disapprove
+	}
+	
+	lawgroup_social_mobility_1 = {
+		law_social_hierarchy_1_enforced = strongly_approve
+		law_social_hierarchy_1_codified = approve
+		law_social_hierarchy_1_not_enforced = disapprove
+		law_social_hierarchy_1_affirmative_action = strongly_disapprove
+	}
+	lawgroup_social_mobility_2 = {
+		law_social_hierarchy_2_enforced = strongly_approve
+		law_social_hierarchy_2_codified = approve
+		law_social_hierarchy_2_not_enforced = disapprove
+		law_social_hierarchy_2_affirmative_action = strongly_disapprove
+	}
+	lawgroup_social_mobility_3 = {
+		law_social_hierarchy_3_enforced = strongly_approve
+		law_social_hierarchy_3_codified = approve
+		law_social_hierarchy_3_not_enforced = disapprove
+		law_social_hierarchy_3_affirmative_action = strongly_disapprove
+	}
+	lawgroup_social_mobility_4 = {
+		law_social_hierarchy_4_enforced = strongly_approve
+		law_social_hierarchy_4_codified = approve
+		law_social_hierarchy_4_not_enforced = disapprove
+		law_social_hierarchy_4_affirmative_action = strongly_disapprove
+	}
+	lawgroup_social_mobility_5 = {
+		law_social_hierarchy_5_enforced = strongly_approve
+		law_social_hierarchy_5_codified = approve
+		law_social_hierarchy_5_not_enforced = disapprove
+		law_social_hierarchy_5_affirmative_action = strongly_disapprove
+	}
+	
+}
+
+ideology_conservative = {
+	icon = "gfx/interface/icons/ideology_icons/pious.dds"
+	
+	lawgroup_rights_of_women = {
+		law_no_womens_rights = disapprove
+		law_women_own_property = approve
+		law_women_in_the_workplace = strongly_approve
+		law_womens_suffrage = strongly_disapprove
+	}
+	
+	lawgroup_social_mobility_0 = {
+		law_social_hierarchy_0_enforced = approve
+		law_social_hierarchy_0_codified = strongly_approve
+		law_social_hierarchy_0_not_enforced = disapprove
+		law_social_hierarchy_0_affirmative_action = strongly_disapprove
+	}
+	
+	lawgroup_caste_hegemony = {
+		law_hindu_caste_enforced = disapprove
+		law_hindu_caste_codified = strongly_approve
+		law_hindu_caste_not_enforced = approve
+		law_affirmative_action = strongly_disapprove
+	}
+	
+	lawgroup_minority_issues = {
+		law_no_minority_issues = approve
+		law_some_minority_issues = strongly_approve
+		law_full_minority_issues = disapprove
+	}
+	
+	lawgroup_gender_issues = {
+		law_no_gender_issues = approve
+		law_some_gender_issues = neutral
+		law_full_gender_issues = disapprove
+	}
+	
+	lawgroup_social_mobility_1 = {
+		law_social_hierarchy_1_enforced = disapprove
+		law_social_hierarchy_1_codified = approve
+		law_social_hierarchy_1_not_enforced = neutral
+		law_social_hierarchy_1_affirmative_action = disapprove
+	}
+	lawgroup_social_mobility_2 = {
+		law_social_hierarchy_2_enforced = disapprove
+		law_social_hierarchy_2_codified = approve
+		law_social_hierarchy_2_not_enforced = neutral
+		law_social_hierarchy_2_affirmative_action = disapprove
+	}
+	lawgroup_social_mobility_3 = {
+		law_social_hierarchy_3_enforced = disapprove
+		law_social_hierarchy_3_codified = approve
+		law_social_hierarchy_3_not_enforced = neutral
+		law_social_hierarchy_3_affirmative_action = disapprove
+	}
+	lawgroup_social_mobility_4 = {
+		law_social_hierarchy_4_enforced = disapprove
+		law_social_hierarchy_4_codified = approve
+		law_social_hierarchy_4_not_enforced = neutral
+		law_social_hierarchy_4_affirmative_action = disapprove
+	}
+	lawgroup_social_mobility_5 = {
+		law_social_hierarchy_5_enforced = disapprove
+		law_social_hierarchy_5_codified = approve
+		law_social_hierarchy_5_not_enforced = neutral
+		law_social_hierarchy_5_affirmative_action = disapprove
+	}
+	
+}
+
+ideology_progressive = {
+	icon = "gfx/interface/icons/ideology_icons/particularist.dds"
+	
+	lawgroup_rights_of_women = {
+		law_no_womens_rights = strongly_disapprove
+		law_women_own_property = strongly_disapprove
+		law_women_in_the_workplace = disapprove
+		law_womens_suffrage = strongly_approve
+	}
+	
+	lawgroup_social_mobility_0 = {
+		law_social_hierarchy_0_enforced = strongly_disapprove
+		law_social_hierarchy_0_codified = disapprove
+		law_social_hierarchy_0_not_enforced = approve
+		law_social_hierarchy_0_affirmative_action = strongly_approve
+	}
+	
+	lawgroup_caste_hegemony = {
+		law_hindu_caste_enforced = strongly_disapprove
+		law_hindu_caste_codified = strongly_disapprove
+		law_hindu_caste_not_enforced = disapprove
+		law_affirmative_action = approve
+	}
+	
+	lawgroup_minority_issues = {
+		law_no_minority_issues = strongly_disapprove
+		law_some_minority_issues = disapprove
+		law_full_minority_issues = approve
+	}
+	
+	lawgroup_gender_issues = {
+		law_no_gender_issues = strongly_disapprove
+		law_some_gender_issues = disapprove
+		law_full_gender_issues = approve
+	}
+	
+	lawgroup_social_mobility_1 = {
+		law_social_hierarchy_1_enforced = strongly_disapprove
+		law_social_hierarchy_1_codified = disapprove
+		law_social_hierarchy_1_not_enforced = approve
+		law_social_hierarchy_1_affirmative_action = strongly_approve
+	}
+	lawgroup_social_mobility_2 = {
+		law_social_hierarchy_2_enforced = strongly_disapprove
+		law_social_hierarchy_2_codified = disapprove
+		law_social_hierarchy_2_not_enforced = approve
+		law_social_hierarchy_2_affirmative_action = strongly_approve
+	}
+	lawgroup_social_mobility_3 = {
+		law_social_hierarchy_3_enforced = strongly_disapprove
+		law_social_hierarchy_3_codified = disapprove
+		law_social_hierarchy_3_not_enforced = approve
+		law_social_hierarchy_3_affirmative_action = strongly_approve
+	}
+	lawgroup_social_mobility_4 = {
+		law_social_hierarchy_4_enforced = strongly_disapprove
+		law_social_hierarchy_4_codified = disapprove
+		law_social_hierarchy_4_not_enforced = approve
+		law_social_hierarchy_4_affirmative_action = strongly_approve
+	}
+	lawgroup_social_mobility_5 = {
+		law_social_hierarchy_5_enforced = strongly_disapprove
+		law_social_hierarchy_5_codified = disapprove
+		law_social_hierarchy_5_not_enforced = approve
+		law_social_hierarchy_5_affirmative_action = strongly_approve
+	}
+	
+}
+
+#### Government Types ####
+
+ideology_monarchist = {
+	icon = "gfx/interface/icons/ideology_icons/junker_paternalistic.dds"
+	
+	lawgroup_governance_principles = {
+		law_HOS_monarch = strongly_approve
+		law_HOS_president = strongly_disapprove
+		law_HOS_religious_leader = approve
+		law_HOS_nationalist_leader = approve
+		law_HOS_communist_leader = strongly_disapprove
+	}
+	
+	lawgroup_church_and_state = {
+		law_state_religion = strongly_approve
+		law_freedom_of_conscience = approve
+		law_total_separation = disapprove
+		law_state_atheism = strongly_disapprove
+	}
+	
+}
+
+ideology_republican = {
+	icon = "gfx/interface/icons/ideology_icons/republican.dds"
+	
+	lawgroup_governance_principles = {
+		law_HOS_monarch = strongly_disapprove
+		law_HOS_president = strongly_approve
+		law_HOS_religious_leader = disapprove
+		law_HOS_nationalist_leader = approve
+		law_HOS_communist_leader = disapprove
+	}
+	
+	lawgroup_church_and_state = {
+		law_state_religion = strongly_disapprove
+		law_freedom_of_conscience = approve
+		law_total_separation = strongly_approve
+		law_state_atheism = disapprove
+	}
+	
+}
+
+ideology_theocrat = {
+	icon = "gfx/interface/icons/ideology_icons/coptic_patriarch.dds"
+	
+	lawgroup_governance_principles = {
+		law_HOS_monarch = approve
+		law_HOS_president = disapprove
+		law_HOS_religious_leader = strongly_approve
+		law_HOS_nationalist_leader = disapprove
+		law_HOS_communist_leader = strongly_disapprove
+	}
+	
+	lawgroup_church_and_state = {
+		law_state_religion = strongly_disapprove
+		law_freedom_of_conscience = disapprove
+		law_total_separation = strongly_disapprove
+		law_state_atheism = strongly_disapprove
+	}
+	
+}
+
+ideology_militarist = {
+	icon = "gfx/interface/icons/ideology_icons/fascist.dds"
+	
+	lawgroup_governance_principles = {
+		law_HOS_monarch = disapprove
+		law_HOS_president = approve
+		law_HOS_religious_leader = disapprove
+		law_HOS_nationalist_leader = strongly_approve
+		law_HOS_communist_leader = neutral
+	}
+	
+	lawgroup_church_and_state = {
+		law_state_religion = strongly_approve
+		law_freedom_of_conscience = approve
+		law_total_separation = disapprove
+		law_state_atheism = strongly_disapprove
+	}
+	
+}
+
+ideology_social_militarist = {
+	icon = "gfx/interface/icons/ideology_icons/patriotic.dds"
+	
+	lawgroup_governance_principles = {
+		law_HOS_monarch = disapprove
+		law_HOS_president = approve
+		law_HOS_religious_leader = disapprove
+		law_HOS_nationalist_leader = strongly_approve
+		law_HOS_communist_leader = neutral
+	}
+	
+	lawgroup_church_and_state = {
+		law_state_religion = strongly_disapprove
+		law_freedom_of_conscience = disapprove
+		law_total_separation = approve
+		law_state_atheism = strongly_approve
+	}
+	
+}
+
+ideology_communist = {
+	icon = "gfx/interface/icons/ideology_icons/socialist.dds"
+	
+	lawgroup_governance_principles = {
+		law_HOS_monarch = strongly_disapprove
+		law_HOS_president = approve
+		law_HOS_religious_leader = strongly_disapprove
+		law_HOS_nationalist_leader = approve
+		law_HOS_communist_leader = strongly_approve
+	}
+	
+	lawgroup_church_and_state = {
+		law_state_religion = strongly_disapprove
+		law_freedom_of_conscience = disapprove
+		law_total_separation = approve
+		law_state_atheism = strongly_approve
+	}
+	
+}
+
+#### Government Form ####
+
+ideology_unitary_executive_supremacy = {
+	icon = "gfx/interface/icons/ideology_icons/authoritarian.dds"
+	
+	lawgroup_centralisation = {
+		law_unitary_state = approve
+		law_devolved_state = disapprove
+		law_federal_state = strongly_disapprove
+	}
+	
+	lawgroup_constitutional_system = {
+		law_executive_supremacy = strongly_approve
+		law_legislative_supremacy = approve
+		law_constitutional_supremacy = disapprove
+	}
+	
+	lawgroup_head_of_government = {
+		law_HOG_none = approve
+		law_HOG_prime_minister = disapprove
+		law_HOG_president_prime_minister = strongly_disapprove
+	}
+	
+	lawgroup_legislative_chambers = {
+		law_unicameralism = approve
+		law_hybrid_chamber = neutral
+		law_bicameralism = disapprove
+	}
+	
+	lawgroup_voting_method = {
+		law_first_past_the_post = strongly_approve
+		law_jefferson_system = strongly_disapprove
+		law_propotional_representation = strongly_disapprove
+	}
+	
+	lawgroup_secession_rights = {
+		law_no_secession_rights = strongly_approve
+		law_limited_secession_rights = disapprove
+		law_full_secession_rights = strongly_disapprove
+	}
+	
+}
+
+ideology_federal_executive_supremacy = {
+	icon = "gfx/interface/icons/ideology_icons/enclavist.dds"
+	
+	lawgroup_centralisation = {
+		law_unitary_state = disapprove
+		law_devolved_state = approve
+		law_federal_state = strongly_approve
+	}
+	
+	lawgroup_constitutional_system = {
+		law_executive_supremacy = strongly_approve
+		law_legislative_supremacy = approve
+		law_constitutional_supremacy = disapprove
+	}
+	
+	lawgroup_head_of_government = {
+		law_HOG_none = strongly_approve
+		law_HOG_prime_minister = disapprove
+		law_HOG_president_prime_minister = approve
+	}
+	
+	lawgroup_legislative_chambers = {
+		law_unicameralism = disapprove
+		law_hybrid_chamber = approve
+		law_bicameralism = strongly_approve
+	}
+	
+	lawgroup_voting_method = {
+		law_first_past_the_post = strongly_approve
+		law_jefferson_system = approve
+		law_propotional_representation = disapprove
+	}
+	
+	lawgroup_secession_rights = {
+		law_no_secession_rights = disapprove
+		law_limited_secession_rights = approve
+		law_full_secession_rights = strongly_approve
+	}
+	
+}
+
+ideology_unitary_legislative_supremacy = {
+	icon = "gfx/interface/icons/ideology_icons/miguelist.dds"
+	
+	lawgroup_centralisation = {
+		law_unitary_state = approve
+		law_devolved_state = disapprove
+		law_federal_state = strongly_disapprove
+	}
+	
+	lawgroup_constitutional_system = {
+		law_executive_supremacy = disapprove
+		law_legislative_supremacy = strongly_approve
+		law_constitutional_supremacy = approve
+	}
+	
+	lawgroup_head_of_government = {
+		law_HOG_none = disapprove
+		law_HOG_prime_minister = strongly_approve
+		law_HOG_president_prime_minister = approve
+	}
+	
+	lawgroup_legislative_chambers = {
+		law_unicameralism = strongly_approve
+		law_hybrid_chamber = approve
+		law_bicameralism = disapprove
+	}
+	
+	lawgroup_voting_method = {
+		law_first_past_the_post = strongly_approve
+		law_jefferson_system = approve
+		law_propotional_representation = disapprove
+	}
+	
+	lawgroup_secession_rights = {
+		law_no_secession_rights = strongly_approve
+		law_limited_secession_rights = disapprove
+		law_full_secession_rights = strongly_disapprove
+	}
+	
+}
+
+ideology_federal_legislative_supremacy = {
+	icon = "gfx/interface/icons/ideology_icons/populist.dds"
+	
+	lawgroup_centralisation = {
+		law_unitary_state = disapprove
+		law_devolved_state = approve
+		law_federal_state = strongly_approve
+	}
+	
+	lawgroup_constitutional_system = {
+		law_executive_supremacy = disapprove
+		law_legislative_supremacy = strongly_approve
+		law_constitutional_supremacy = approve
+	}
+	
+	lawgroup_head_of_government = {
+		law_HOG_none = disapprove
+		law_HOG_prime_minister = strongly_approve
+		law_HOG_president_prime_minister = approve
+	}
+	
+	lawgroup_legislative_chambers = {
+		law_unicameralism = disapprove
+		law_hybrid_chamber = approve
+		law_bicameralism = strongly_approve
+	}
+	
+	lawgroup_voting_method = {
+		law_first_past_the_post = strongly_approve
+		law_jefferson_system = approve
+		law_propotional_representation = disapprove
+	}
+	
+	lawgroup_secession_rights = {
+		law_no_secession_rights = disapprove
+		law_limited_secession_rights = approve
+		law_full_secession_rights = strongly_approve
+	}
+	
+}
+
+ideology_unitary_executive_constitutionalist = {
+	icon = "gfx/interface/icons/ideology_icons/junker_paternalistic.dds"
+	
+	lawgroup_centralisation = {
+		law_unitary_state = approve
+		law_devolved_state = disapprove
+		law_federal_state = strongly_disapprove
+	}
+	
+	lawgroup_constitutional_system = {
+		law_executive_supremacy = strongly_disapprove
+		law_legislative_supremacy = disapprove
+		law_constitutional_supremacy = approve
+	}
+	
+	lawgroup_head_of_government = {
+		law_HOG_none = strongly_approve
+		law_HOG_prime_minister = disapprove
+		law_HOG_president_prime_minister = approve
+	}
+	
+	lawgroup_legislative_chambers = {
+		law_unicameralism = strongly_approve
+		law_hybrid_chamber = approve
+		law_bicameralism = disapprove
+	}
+	
+	lawgroup_voting_method = {
+		law_first_past_the_post = approve
+		law_jefferson_system = strongly_approve
+		law_propotional_representation = disapprove
+	}
+	
+	lawgroup_secession_rights = {
+		law_no_secession_rights = disapprove
+		law_limited_secession_rights = strongly_approve
+		law_full_secession_rights = approve
+	}
+	
+}
+
+ideology_federal_executive_constitutionalist = {
+	icon = "gfx/interface/icons/ideology_icons/republican_paternalistic.dds"
+	
+	lawgroup_centralisation = {
+		law_unitary_state = disapprove
+		law_devolved_state = approve
+		law_federal_state = strongly_approve
+	}
+	
+	lawgroup_constitutional_system = {
+		law_executive_supremacy = strongly_disapprove
+		law_legislative_supremacy = disapprove
+		law_constitutional_supremacy = approve
+	}
+	
+	lawgroup_head_of_government = {
+		law_HOG_none = approve
+		law_HOG_prime_minister = disapprove
+		law_HOG_president_prime_minister = strongly_approve
+	}
+	
+	lawgroup_legislative_chambers = {
+		law_unicameralism = disapprove
+		law_hybrid_chamber = approve
+		law_bicameralism = strongly_approve
+	}
+	
+	lawgroup_voting_method = {
+		law_first_past_the_post = disapprove
+		law_jefferson_system = approve
+		law_propotional_representation = strongly_approve
+	}
+	
+	lawgroup_secession_rights = {
+		law_no_secession_rights = disapprove
+		law_limited_secession_rights = approve
+		law_full_secession_rights = strongly_approve
+	}
+	
+}
+
+ideology_unitary_legislative_constitutionalist = {
+	icon = "gfx/interface/icons/ideology_icons/utilitarian.dds"
+	
+	lawgroup_centralisation = {
+		law_unitary_state = approve
+		law_devolved_state = disapprove
+		law_federal_state = strongly_disapprove
+	}
+	
+	lawgroup_constitutional_system = {
+		law_executive_supremacy = strongly_disapprove
+		law_legislative_supremacy = disapprove
+		law_constitutional_supremacy = approve
+	}
+	
+	lawgroup_head_of_government = {
+		law_HOG_none = disapprove
+		law_HOG_prime_minister = strongly_approve
+		law_HOG_president_prime_minister = approve
+	}
+	
+	lawgroup_legislative_chambers = {
+		law_unicameralism = strongly_approve
+		law_hybrid_chamber = approve
+		law_bicameralism = disapprove
+	}
+	
+	lawgroup_voting_method = {
+		law_first_past_the_post = disapprove
+		law_jefferson_system = strongly_approve
+		law_propotional_representation = approve
+	}
+	
+	lawgroup_secession_rights = {
+		law_no_secession_rights = disapprove
+		law_limited_secession_rights = strongly_approve
+		law_full_secession_rights = approve
+	}
+	
+}
+
+ideology_federal_legislative_constitutionalist = {
+	icon = "gfx/interface/icons/ideology_icons/ilustrado.dds"
+	
+	lawgroup_centralisation = {
+		law_unitary_state = disapprove
+		law_devolved_state = approve
+		law_federal_state = strongly_approve
+	}
+	
+	lawgroup_constitutional_system = {
+		law_executive_supremacy = strongly_disapprove
+		law_legislative_supremacy = disapprove
+		law_constitutional_supremacy = approve
+	}
+	
+	lawgroup_head_of_government = {
+		law_HOG_none = disapprove
+		law_HOG_prime_minister = strongly_approve
+		law_HOG_president_prime_minister = approve
+	}
+	
+	lawgroup_legislative_chambers = {
+		law_unicameralism = disapprove
+		law_hybrid_chamber = approve
+		law_bicameralism = strongly_approve
+	}
+	
+	lawgroup_voting_method = {
+		law_first_past_the_post = disapprove
+		law_jefferson_system = approve
+		law_propotional_representation = strongly_approve
+	}
+	
+	lawgroup_secession_rights = {
+		law_no_secession_rights = disapprove
+		law_limited_secession_rights = approve
+		law_full_secession_rights = strongly_approve
+	}
+	
+}
+
+#### Population Policies ####
+
+ideology_pro_population = {
+	icon = "gfx/interface/icons/generic_icons/employment_not_full_hiring.dds"
+	
+	show_in_list = no
+	
+	lawgroup_pop_growth_policy = {
+		law_pro_pop_growth_policy = approve
+		law_no_pop_growth_policy = neutral
+		law_anti_pop_growth_policy = disapprove
+	}
+	
+}
+
+ideology_neutral_population = {
+	icon = "gfx/interface/icons/generic_icons/employment_not_hiring.dds"
+	
+	show_in_list = no
+	
+	lawgroup_pop_growth_policy = {
+		law_pro_pop_growth_policy = disapprove
+		law_no_pop_growth_policy = approve
+		law_anti_pop_growth_policy = disapprove
+	}
+	
+}
+
+ideology_anti_population = {
+	icon = "gfx/interface/icons/generic_icons/employment_not_full.dds"
+	
+	show_in_list = no
+	
+	lawgroup_pop_growth_policy = {
+		law_pro_pop_growth_policy = disapprove
+		law_no_pop_growth_policy = neutral
+		law_anti_pop_growth_policy = approve
+	}
+	
+}
+
+#### Spending Policies ####
+
+ideology_very_pro_spending = {
+	icon = "gfx/interface/icons/generic_icons/coin_icon_09.dds"
+	
+	show_in_list = no
+	
+	lawgroup_monetary_system = {
+		law_gold_standard = strongly_disapprove
+		law_semi_gold_standard = disapprove
+		law_fiat_standard = strongly_approve
+	}
+	
+}
+
+ideology_pro_spending = {
+	icon = "gfx/interface/icons/generic_icons/coin_icon_08.dds"
+	
+	show_in_list = no
+	
+	lawgroup_monetary_system = {
+		law_gold_standard = disapprove
+		law_semi_gold_standard = neutral
+		law_fiat_standard = approve
+	}
+	
+}
+
+ideology_neutral_spending = {
+	icon = "gfx/interface/icons/generic_icons/coin_icon_07.dds"
+	
+	show_in_list = no
+	
+	lawgroup_monetary_system = {
+		law_gold_standard = neutral
+		law_semi_gold_standard = neutral
+		law_fiat_standard = neutral
+	}
+	
+}
+
+ideology_anti_spending = {
+	icon = "gfx/interface/icons/generic_icons/coin_icon_06.dds"
+	
+	show_in_list = no
+	
+	lawgroup_monetary_system = {
+		law_gold_standard = approve
+		law_semi_gold_standard = neutral
+		law_fiat_standard = disapprove
+	}
+	
+}
+
+ideology_very_anti_spending = {
+	icon = "gfx/interface/icons/generic_icons/coin_icon_05.dds"
+	
+	show_in_list = no
+	
+	lawgroup_monetary_system = {
+		law_gold_standard = strongly_approve
+		law_semi_gold_standard = approve
+		law_fiat_standard = disapprove
+	}
+	
+}
