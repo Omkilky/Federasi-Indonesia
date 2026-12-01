@@ -1,0 +1,46 @@
+namespace = indo_soedirman
+
+# Passing of General Soedirman (January 29, 1950)
+indo_soedirman.1 = {
+	type = country_event
+	placement = root
+
+	title = indo_soedirman.1.t
+	desc = indo_soedirman.1.d
+
+	event_image = { texture = "unspecific_military_parade" }
+	icon = "gfx/interface/icons/event_icons/event_skull.dds"
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	duration = 1
+
+	trigger = {
+		c:IDO ?= this
+		game_date >= 1950.1.29
+		game_date < 1951.1.1
+		NOT = { has_variable = indo_soedirman_passed }
+		any_scope_character = {
+			has_variable = soedirman
+		}
+	}
+
+	immediate = {
+		set_variable = indo_soedirman_passed
+		random_scope_character = {
+			limit = { has_variable = soedirman }
+			kill_character = {
+				hidden = yes
+			}
+		}
+	}
+
+	option = {
+		name = indo_soedirman.1.a
+		default_option = yes
+		add_modifier = {
+			name = indo_soedirman_legacy
+			months = 24
+			is_decaying = yes
+		}
+	}
+}

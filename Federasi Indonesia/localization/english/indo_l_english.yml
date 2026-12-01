@@ -24,9 +24,15 @@
  Mohammad_Hatta_last_name:0 "Hatta"
  Ki_Hajar_Dewantara_first_name:0 "Ki Hajar"
  Ki_Hajar_Dewantara_last_name:0 "Dewantara"
- Soedirman_first_name:0 "Jenderal"
+ Soedirman_first_name:0 "Raden"
  Soedirman_last_name:0 "Soedirman"
  TB_Simatupang_first_name:0 "Tahi Bonar"
  TB_Simatupang_last_name:0 "Simatupang"
  RE_Martadinata_first_name:0 "Raden Eddy"
  RE_Martadinata_last_name:0 "Martadinata"
+
+ # Events & Modifiers
+ indo_soedirman.1.t:0 "Passing of General Soedirman"
+ indo_soedirman.1.d:0 "On January 29, 1950, Commander-in-Chief Raden Soedirman passed away in Magelang at the age of 34 after a long battle with tuberculosis. The young Federal Republic mourns the loss of the hero who led the guerrilla war for independence."
+ indo_soedirman.1.a:0 "Rest in peace, Panglima Besar."
+ indo_soedirman_legacy:0 "Legacy of Panglima Besar Soedirman"

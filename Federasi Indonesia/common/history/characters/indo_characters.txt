@@ -53,7 +53,9 @@ CHARACTERS = {
 				inspirational_orator
 				brave
 				persistent
+				sickly
 			}
+			on_created = { set_variable = soedirman }
 		}
 
 		# T.B. Simatupang - Kepala Staf Angkatan Perang RIS 1950
