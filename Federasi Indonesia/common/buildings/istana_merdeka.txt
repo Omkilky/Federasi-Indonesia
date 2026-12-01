@@ -1,11 +1,11 @@
 ﻿building_istana_merdeka = {
-	building_group = bg_trade
+	building_group = bg_monuments
 	icon = "gfx/interface/icons/building_icons/white_house.dds"
 	expandable = no
 	buildable = no
 	downsizeable = no
 	unique = yes
-	locator = "white_house_locator"
+	#locator = "white_house_locator"
 
 	entity_not_constructed = { }
 	entity_under_construction = { "building_construction_3x3_entity" }
