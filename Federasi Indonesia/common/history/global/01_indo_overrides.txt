@@ -1,0 +1,6 @@
+# Executed after 00_global.txt so CWE's democracy anti-corruption override does not reset Indonesia
+GLOBAL = {
+	c:IDO ?= {
+		activate_law = law_type:law_very_low_anti_corruption
+	}
+}
