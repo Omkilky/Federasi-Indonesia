@@ -26,11 +26,21 @@ COUNTRIES = {
 		
 		effect_starting_politics_semi_gold_system = yes
 		
-		activate_law = law_type:law_no_term_limit
-		activate_law = law_type:indonesia_law_taxation_5
-		
 		#Corruption
 		effect_starting_politics_high_corruption = yes
+		
+		# Explicit 1950 Federasi Indonesia law overrides (applied last so packages don't overwrite them)
+		activate_law = law_type:law_limited_secession_rights
+		activate_law = law_type:law_yes_term_limit
+		activate_law = law_type:law_very_low_anti_corruption
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:indonesia_law_taxation_3
+		activate_law = law_type:law_full_foreign_investment_policy
+		activate_law = law_type:law_charitable_health_system
+		activate_law = law_type:law_no_social_security
+		activate_law = law_type:law_no_minimum_wage
+		activate_law = law_type:law_restricted_child_labor
+		activate_law = law_type:law_no_workers_rights
 		
 		set_institution_investment_level = {
 			institution = institution_schools
