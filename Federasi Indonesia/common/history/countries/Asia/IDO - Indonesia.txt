@@ -41,6 +41,7 @@ COUNTRIES = {
 		activate_law = law_type:law_no_minimum_wage
 		activate_law = law_type:law_restricted_child_labor
 		activate_law = law_type:law_no_workers_rights
+		activate_law = law_type:law_social_hierarchy_0_enforced
 		
 		set_institution_investment_level = {
 			institution = institution_schools
