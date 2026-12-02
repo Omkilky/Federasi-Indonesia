@@ -3,7 +3,11 @@ indo_west_papua_progress_bar = {
 	desc = "indo_west_papua_progress_bar_left_desc"
 	second_desc = "indo_west_papua_progress_bar_right_desc"
 
-	double_sided_gold = yes
+	progress_texture = "gfx/interface/progressbar/progressbar_green.dds"
+	background_texture = "gfx/interface/progressbar/progressbar_bad.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_green_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_green_glow_line.dds"
+	marker = yes
 
 	monthly_progress = {
 		# Indonesia pulls left (-)

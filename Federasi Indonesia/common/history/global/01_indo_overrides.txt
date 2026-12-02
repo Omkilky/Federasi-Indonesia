@@ -30,32 +30,6 @@ GLOBAL = {
 		ig:ig_bureaucrats ?= { add_ruling_interest_group = yes }
 		ig:ig_rural_folk ?= { add_ruling_interest_group = yes }
 		ig:ig_landowners ?= { add_ruling_interest_group = yes }
-
-		# Replace Amir Sjarifuddin (deceased Dec 1948) with S.K. Trimurti for ig_trade_unions
-		ig:ig_trade_unions ?= {
-			leader ?= {
-				kill_character = {
-					hidden = yes
-				}
-			}
-		}
-		create_character = {
-			first_name = "SK_Trimurti_first_name"
-			last_name = "SK_Trimurti_last_name"
-			female = yes
-			ig_leader = yes
-			historical = yes
-			birth_date = 1912.5.11
-			interest_group = ig_trade_unions
-			ideology = ideology_democratic
-			culture = cu:javan
-			religion = rel:sunni
-			traits = {
-				erudite
-				persistent
-				honorable
-			}
-		}
 	}
 
 	# Disable CWE's built-in West Papua events (handled by Federasi Indonesia JE instead)
