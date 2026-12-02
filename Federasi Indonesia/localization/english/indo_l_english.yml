@@ -94,3 +94,15 @@
  indo_soedirman.1.d:0 "On January 29, 1950, Commander-in-Chief Raden Soedirman passed away in Magelang at the age of 34 after a long battle with tuberculosis. The young Federal Republic mourns the loss of the hero who led the guerrilla war for independence."
  indo_soedirman.1.a:0 "Rest in peace, Panglima Besar."
  indo_soedirman_legacy:0 "Legacy of Panglima Besar Soedirman"
+
+ # Decisions & Agitator Events
+ decision_indo_invite_agitator:0 "Invite National Figure as Agitator"
+ decision_indo_invite_agitator_desc:0 "Summon a prominent Indonesian leader or thinker to join the national political stage as an Agitator."
+ indo_agitators.1.t:0 "Invite a National Figure"
+ indo_agitators.1.d:0 "Choose a prominent Indonesian figure to invite into the political arena as an Agitator."
+ indo_agitators.1.a:0 "Invite Mohammad Hatta (Republican - Intelligentsia)"
+ indo_agitators.1.b:0 "Invite Mohammad Yamin (Nationalist - Intelligentsia)"
+ indo_agitators.1.c:0 "Invite Ibrahim Tan Malaka (Communist - Trade Unions)"
+ indo_agitators.1.dd:0 "Invite Buya Hamka (Human Rights - Devout)"
+ indo_agitators.1.e:0 "Invite Ki Hajar Dewantara (Human Rights - Intelligentsia)"
+ indo_agitators.1.f:0 "Not right now."

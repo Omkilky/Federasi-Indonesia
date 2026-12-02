@@ -1,0 +1,137 @@
+namespace = indo_agitators
+
+indo_agitators.1 = {
+	type = country_event
+	placement = root
+
+	title = indo_agitators.1.t
+	desc = indo_agitators.1.d
+
+	event_image = { texture = "unspecific_politicians_arguing" }
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	duration = 1
+
+	# 1. Mohammad Hatta
+	option = {
+		name = indo_agitators.1.a
+		trigger = { NOT = { has_global_variable = indo_invited_hatta } }
+		set_global_variable = indo_invited_hatta
+		create_character = {
+			first_name = "Mohammad_Hatta_first_name"
+			last_name = "Mohammad_Hatta_last_name"
+			is_agitator = yes
+			historical = yes
+			birth_date = 1902.8.12
+			interest_group = ig_intelligentsia
+			ideology = ideology_agitator_republican
+			culture = cu:sumatran
+			religion = rel:sunni
+			traits = {
+				erudite
+				meticulous
+				honorable
+			}
+		}
+	}
+
+	# 2. Mohammad Yamin
+	option = {
+		name = indo_agitators.1.b
+		trigger = { NOT = { has_global_variable = indo_invited_yamin } }
+		set_global_variable = indo_invited_yamin
+		create_character = {
+			first_name = "Mohammad_Yamin_first_name"
+			last_name = "Mohammad_Yamin_last_name"
+			is_agitator = yes
+			historical = yes
+			birth_date = 1903.8.24
+			interest_group = ig_intelligentsia
+			ideology = ideology_agitator_nationalist
+			culture = cu:sumatran
+			religion = rel:sunni
+			traits = {
+				inspirational_orator
+				ambitious
+				erudite
+			}
+		}
+	}
+
+	# 3. Tan Malaka
+	option = {
+		name = indo_agitators.1.c
+		trigger = { NOT = { has_global_variable = indo_invited_tan_malaka } }
+		set_global_variable = indo_invited_tan_malaka
+		create_character = {
+			first_name = "Tan_Malaka_first_name"
+			last_name = "Tan_Malaka_last_name"
+			is_agitator = yes
+			historical = yes
+			birth_date = 1897.6.2
+			interest_group = ig_trade_unions
+			ideology = ideology_agitator_communist
+			culture = cu:sumatran
+			religion = rel:sunni
+			traits = {
+				persistent
+				erudite
+				charismatic
+			}
+		}
+	}
+
+	# 4. Buya Hamka
+	option = {
+		name = indo_agitators.1.dd
+		trigger = { NOT = { has_global_variable = indo_invited_hamka } }
+		set_global_variable = indo_invited_hamka
+		create_character = {
+			first_name = "Buya_Hamka_first_name"
+			last_name = "Buya_Hamka_last_name"
+			is_agitator = yes
+			historical = yes
+			birth_date = 1908.2.17
+			interest_group = ig_devout
+			ideology = ideology_agitator_pro_human_rights
+			culture = cu:sumatran
+			religion = rel:sunni
+			traits = {
+				pious
+				erudite
+				inspirational_orator
+			}
+		}
+	}
+
+	# 5. Ki Hajar Dewantara
+	option = {
+		name = indo_agitators.1.e
+		trigger = { NOT = { has_global_variable = indo_invited_ki_hajar } }
+		set_global_variable = indo_invited_ki_hajar
+		create_character = {
+			first_name = "Ki_Hajar_Dewantara_first_name"
+			last_name = "Ki_Hajar_Dewantara_last_name"
+			is_agitator = yes
+			historical = yes
+			birth_date = 1889.5.2
+			interest_group = ig_intelligentsia
+			ideology = ideology_agitator_pro_human_rights
+			culture = cu:javan
+			religion = rel:sunni
+			traits = {
+				erudite
+				inspirational_orator
+				honorable
+			}
+		}
+	}
+
+	# Cancel
+	option = {
+		name = indo_agitators.1.f
+		default_option = yes
+		remove_variable = indo_invite_agitator_cd
+	}
+}

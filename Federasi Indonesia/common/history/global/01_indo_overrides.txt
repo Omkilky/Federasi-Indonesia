@@ -25,6 +25,7 @@ GLOBAL = {
 		set_variable = aceh_war_IDO_hccw			# Aceh Insurgency - Can adapt later!
 		set_variable = IDO_MSY_war_hiw				# Borneo Confrontation (Konfrontasi) - Can adapt later!
 		set_variable = IDO_ETM_war_hiw				# East Timor Conflict - Can adapt later!
+		set_variable = NAM_PB_form_hae				# Prevent premature 1950 NAM join (pre-Bandung 1955)
 
 		# Ensure Conservative/National coalition (Civil Service + Rural Folk + Landowners) leads government
 		ig:ig_bureaucrats ?= { add_ruling_interest_group = yes }

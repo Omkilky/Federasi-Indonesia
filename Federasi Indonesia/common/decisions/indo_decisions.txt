@@ -1,0 +1,19 @@
+decision_indo_invite_agitator = {
+	is_shown = {
+		c:IDO ?= this
+	}
+
+	possible = {
+		empty_agitator_slots >= 1
+		NOT = { has_variable = indo_invite_agitator_cd }
+	}
+
+	when_taken = {
+		set_variable = { name = indo_invite_agitator_cd months = 6 }
+		trigger_event = { id = indo_agitators.1 popup = yes }
+	}
+
+	ai_chance = {
+		base = 0
+	}
+}
