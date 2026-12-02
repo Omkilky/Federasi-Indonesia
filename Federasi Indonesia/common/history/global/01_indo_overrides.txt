@@ -9,10 +9,20 @@ GLOBAL = {
 			set_ideology = ideology:ideology_populist
 		}
 
+		# Disable CWE's "Dissolution of the United States of Indonesia?" event
+		set_variable = IDO_EID_union_huf
+
+		# Ensure Conservative/National coalition (Civil Service + Rural Folk + Landowners) leads government
+		ig:ig_bureaucrats ?= { add_ruling_interest_group = yes }
+		ig:ig_rural_folk ?= { add_ruling_interest_group = yes }
+		ig:ig_landowners ?= { add_ruling_interest_group = yes }
+
 		# Replace Amir Sjarifuddin (deceased Dec 1948) with S.K. Trimurti for ig_trade_unions
 		ig:ig_trade_unions ?= {
 			leader ?= {
-				retire_character = yes
+				kill_character = {
+					hidden = yes
+				}
 			}
 		}
 		create_character = {
