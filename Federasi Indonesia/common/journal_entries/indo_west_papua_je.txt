@@ -57,14 +57,8 @@ je_indo_west_papua = {
 	}
 
 	fail = {
-		OR = {
-			scope:journal_entry ?= {
-				"scripted_bar_progress(indo_west_papua_progress_bar)" >= 100
-			}
-			AND = {
-				exists = c:WPA
-				c:WPA = { is_direct_subject_of = c:NET }
-			}
+		scope:journal_entry ?= {
+			"scripted_bar_progress(indo_west_papua_progress_bar)" >= 100
 		}
 	}
 

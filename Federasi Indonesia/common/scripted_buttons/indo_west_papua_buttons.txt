@@ -144,8 +144,16 @@ je_net_wp_admin_button = {
 		NOT = { has_variable = net_wp_admin_cd }
 		NOT = { is_at_war_with = c:IDO }
 		OR = {
-			owns_entire_state_region = STATE_WESTERN_NEW_GUINEA
-			owns_entire_state_region = STATE_JAYAPURA
+			s:STATE_WESTERN_NEW_GUINEA = {
+				any_scope_state = {
+					owner = { OR = { this = c:NET is_subject_of = c:NET } }
+				}
+			}
+			s:STATE_JAYAPURA = {
+				any_scope_state = {
+					owner = { OR = { this = c:NET is_subject_of = c:NET } }
+				}
+			}
 		}
 	}
 
@@ -208,8 +216,16 @@ je_net_wp_papua_council_button = {
 		scope:journal_entry ?= {
 			"scripted_bar_progress(indo_west_papua_progress_bar)" >= 80
 		}
-		owns_entire_state_region = STATE_WESTERN_NEW_GUINEA
-		owns_entire_state_region = STATE_JAYAPURA
+		s:STATE_WESTERN_NEW_GUINEA = {
+			any_scope_state = {
+				owner = { OR = { this = c:NET is_subject_of = c:NET } }
+			}
+		}
+		s:STATE_JAYAPURA = {
+			any_scope_state = {
+				owner = { OR = { this = c:NET is_subject_of = c:NET } }
+			}
+		}
 		NOT = { is_at_war_with = c:IDO }
 	}
 

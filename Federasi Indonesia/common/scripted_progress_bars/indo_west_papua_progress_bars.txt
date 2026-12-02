@@ -37,13 +37,23 @@ indo_west_papua_progress_bar = {
 				OR = {
 					s:STATE_WESTERN_NEW_GUINEA = {
 						any_scope_state = {
-							owner = c:NET
+							owner = {
+								OR = {
+									this = c:NET
+									is_subject_of = c:NET
+								}
+							}
 							turmoil >= 0.10
 						}
 					}
 					s:STATE_JAYAPURA = {
 						any_scope_state = {
-							owner = c:NET
+							owner = {
+								OR = {
+									this = c:NET
+									is_subject_of = c:NET
+								}
+							}
 							turmoil >= 0.10
 						}
 					}

@@ -19,10 +19,16 @@ indo_west_papua.1 = {
 		game_date >= 1951.1.1
 		NOT = { has_global_variable = indo_wp_started }
 		exists = c:NET
-		c:NET = {
-			OR = {
-				owns_entire_state_region = STATE_WESTERN_NEW_GUINEA
-				owns_entire_state_region = STATE_JAYAPURA
+		OR = {
+			s:STATE_WESTERN_NEW_GUINEA = {
+				any_scope_state = {
+					owner = { OR = { this = c:NET is_subject_of = c:NET } }
+				}
+			}
+			s:STATE_JAYAPURA = {
+				any_scope_state = {
+					owner = { OR = { this = c:NET is_subject_of = c:NET } }
+				}
 			}
 		}
 	}
@@ -131,12 +137,21 @@ indo_west_papua.3 = {
 	option = {
 		name = indo_west_papua.3.b
 		change_relations = { country = c:IDO value = -50 }
+		s:STATE_WESTERN_NEW_GUINEA = {
+			random_scope_state = {
+				limit = {
+					owner = { OR = { this = c:NET is_subject_of = c:NET } }
+				}
+				save_scope_as = wp_war_target_state
+				owner = { save_scope_as = wp_war_target_country }
+			}
+		}
 		c:IDO ?= {
 			create_diplomatic_play = {
 				name = dp_indo_west_papua
-				target_country = c:NET
+				target_country = scope:wp_war_target_country
 				type = dp_return_state
-				target_state = s:STATE_WESTERN_NEW_GUINEA.region_state:NET
+				target_state = scope:wp_war_target_state
 			}
 		}
 		ai_chance = {
@@ -160,23 +175,19 @@ indo_west_papua.4 = {
 	duration = 1
 
 	immediate = {
-		if = {
-			limit = {
-				s:STATE_WESTERN_NEW_GUINEA = {
-					any_scope_state = { owner = c:NET }
+		s:STATE_WESTERN_NEW_GUINEA = {
+			every_scope_state = {
+				limit = {
+					owner = { OR = { this = c:NET is_subject_of = c:NET } }
 				}
-			}
-			s:STATE_WESTERN_NEW_GUINEA.region_state:NET ?= {
 				set_state_owner = c:IDO
 			}
 		}
-		if = {
-			limit = {
-				s:STATE_JAYAPURA = {
-					any_scope_state = { owner = c:NET }
+		s:STATE_JAYAPURA = {
+			every_scope_state = {
+				limit = {
+					owner = { OR = { this = c:NET is_subject_of = c:NET } }
 				}
-			}
-			s:STATE_JAYAPURA.region_state:NET ?= {
 				set_state_owner = c:IDO
 			}
 		}
