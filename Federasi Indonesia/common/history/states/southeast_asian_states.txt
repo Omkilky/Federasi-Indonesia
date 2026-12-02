@@ -73,7 +73,7 @@ STATES = {
 		create_state = {
 			country = c:NET
 			state_type = unincorporated
-			owned_provinces = { x1650EE x300043 x43C265 xCC9AB1 x4BE0B0 x35E1AE x97A569 x9CD217 x9D6313 x4013C3 x3F6260 x4FF4F9 xB324A4 x3E2E8C xC0D7B0 xE87A71 xBAE381 xB41206 x9E801B x9B4105 xD34DF4 x8611C3 x17B500 xC28486 x059DEC xDF8B88 x8A6BB0 x51BE37 xB4F5FA x706C6E x5C88B7 x66C85A x30EFC8 x5541DA x459264 x8EFC0A xA8E93D x95939C xDBA9DB x4FDEFE xCD7250 x0A9EBC x3ECEED xE8222C xA5F7BC xC7965B x83923F x5A8ABF x817083 x822774 xC153E3 xFC62DC x9769DB xC6416E }
+			owned_provinces = { x1650EE x300043 x43C265 xCC9AB1 x4BE0B0 x35E1AE x97A569 x9CD217 x9D6313 x4013C3 x3F6260 x4FF4F9 xB324A4 x3E2E8C xC0D7B0 xE87A71 xBAE381 xB41206 x9E801B x9B4105 xD34DF4 x8611C3 x17B500 xC28486 x059DEC xDF8B88 x8A6BB0 x51BE37 xB4F5FA x706C6E x5C88B7 x66C85A x30EFC8 x5541DA x459264 x8EFC0A xA8E93D x95939C xDBA9DB x4FDEFE xCD7250 xE8222C xA5F7BC xC7965B x83923F x5A8ABF x817083 x822774 xC153E3 xFC62DC x9769DB xC6416E x51FF7F xB4FAF7 }
 		}
 		
 		add_claim = c:WPA add_homeland = cu:west_papuan
@@ -83,29 +83,49 @@ STATES = {
 		create_state = {
 			country = c:NET
 			state_type = unincorporated
-			owned_provinces = { x0DC0D2 x12A1F1 x185D9A x1C9F62 x1EFBC7 x39DD3B x42EB5E x524F67 x54B094 x918FAF xA2083C xAFF001 xB40E08 xB4957C xBA1AF0 xC8615D xC8A7EB xD3B54D xD729BB }
+			owned_provinces = { x0DC0D2 x12A1F1 x185D9A x1C9F62 x1EFBC7 x39DD3B x42EB5E x524F67 x54B094 x918FAF xA2083C xAFF001 xB40E08 xB4957C xBA1AF0 xC8615D xC8A7EB xD3B54D xD729BB x3ECEED x0A9EBC }
 		}
 
 		add_claim = c:WPA add_homeland = cu:west_papuan
 		add_claim = c:IDO add_homeland = cu:indonesian
 	}
-	s:STATE_MOLUCCAS = {
+	s:STATE_NORTH_MOLUCCAS = {
 		create_state = {
-			country = c:EID
-			owned_provinces = { xF88172 xD3A69B xAF6607 x3CEE2E xC1DDAE x51EA06 x079110 x0D5E42 x91B395 xD986F1 x22A870 xD02FE9 xB346EB x7A7A6E xF0CE19 xF94D86 }
+			country = c:CMC
+			owned_provinces = { xD02FE9 x22A870 xB346EB x7A7A6E xF0CE19 xF94D86 }
 		}
 		
 		add_claim = c:SMK add_homeland = cu:moluccan
 		add_claim = c:IDO add_homeland = cu:indonesian
 	}
-	s:STATE_CELEBES = {
+	s:STATE_SOUTH_MOLUCCAS = {
 		create_state = {
-			country = c:EID
-			owned_provinces = { x7A4D9B x5585BD x7AA69B x5D959D xBF46E7 xB3682E xE2401F x9A5C23 xC00170 x0CA6B2 x10547F xE82A26 x79D69A xA22F3F xD12748 x7BD240 x08BE67 xB67D4D x507A4B x613129 xFEA2EE x7EF242 x58A658 xEDDB5F x4DA1DC x886F1C x63E362 xB14D58 x0C7820 x8080F0 xC04B6D xF0B767 x908010 x7A4DF4 }
+			country = c:CMC
+			owned_provinces = { x079110 x0D5E42 x3CEE2E x51EA06 x91B395 xAF6607 xC1DDAE xD3A69B xD986F1 xF88172 }
+		}
+		
+		add_claim = c:SMK add_homeland = cu:moluccan
+		add_claim = c:IDO add_homeland = cu:indonesian
+	}
+
+	s:STATE_NORTH_CELEBES = {
+		create_state = {
+			country = c:CLC
+			owned_provinces = { x9A5C23 xC00170 x0CA6B2 x10547F xE82A26 x79D69A xA22F3F xD12748 x7BD240 x08BE67 x4DA1DC x886F1C x0C7820 x8080F0 xC04B6D x7A4DF4 }
 		}
 		
 		add_claim = c:IDO add_homeland = cu:indonesian add_homeland = cu:moluccan
 	}
+
+	s:STATE_SOUTH_CELEBES = {
+		create_state = {
+			country = c:CLC
+			owned_provinces = { x63E362 x7A4D9B x5585BD x7AA69B xB14D58 x5D959D xBF46E7 xB3682E xE2401F xB67D4D x507A4B x613129 xFEA2EE x7EF242 x58A658 xEDDB5F xF0B767 x908010 }
+		}
+		
+		add_claim = c:IDO add_homeland = cu:indonesian add_homeland = cu:moluccan
+	}
+
 	s:STATE_WEST_BORNEO = {	
 		create_state = {
 			country = c:DYK
@@ -124,18 +144,32 @@ STATES = {
 		add_claim = c:KLM add_homeland = cu:kalimantan
 		add_claim = c:IDO add_homeland = cu:indonesian add_homeland = cu:bornean add_homeland = cu:dayak
 	}
-	s:STATE_SUNDA_ISLANDS = {
+	s:STATE_EASTERN_SUNDA_ISLANDS = {
 		create_state = {
 			country = c:POR # ETM later
 			state_type = unincorporated
 			owned_provinces = { x4EE71E x3CCE91 x7F4592 }
 		}
 		create_state = {
-			country = c:EID
-			owned_provinces = { x900090 x108090 x4CFCE1 x28EC3F x699245 xCF8A98 x5F978F  xE90740 x5ABA94 x100090 x908090 x929145 x7D205E }
+			country = c:NTT
+			owned_provinces = { x108090 x4CFCE1 x28EC3F x699245 xCF8A98 x5F978F  xE90740 x5ABA94 x908090 x929145 x7D205E }
 		}
 		
 		add_claim = c:ETM add_homeland = cu:timorese
+	}
+
+	s:STATE_WESTERN_SUNDA_ISLANDS = {
+		create_state = {
+			country = c:NTT
+			owned_provinces = { x900090 x100090 }
+		}
+		add_claim = c:IDO add_homeland = cu:indonesian add_homeland = cu:balinese
+	}
+	s:STATE_BALI = {
+		create_state = {
+			country = c:NTT
+			owned_provinces = { x5ABA94 }
+		}
 		add_claim = c:IDO add_homeland = cu:indonesian add_homeland = cu:balinese
 	}
 	

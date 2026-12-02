@@ -314,7 +314,7 @@ STATE_ACEH = {
 STATE_WESTERN_NEW_GUINEA = {
     id = 548
     subsistence_building = "building_subsistence_farm"
-    provinces = { "x059DEC" "x0A9EBC" "x1650EE" "x17B500" "x300043" "x30EFC8" "x35E1AE" "x3E2E8C" "x3ECEED" "x3F6260" "x4013C3" "x43C265" "x459264" "x4BE0B0" "x4FDEFE" "x4FF4F9" "x51BE37" "x51FF7F" "x5541DA" "x5A8ABF" "x5C88B7" "x66C85A" "x706C6E" "x817083" "x822774" "x83923F" "x8611C3" "x8A6BB0" "x8EFC0A" "x95939C" "x9769DB" "x97A569" "x9B4105" "x9CD217" "x9D6313" "x9E801B" "xA5F7BC" "xA8E93D" "xB324A4" "xB41206" "xB4F5FA" "xB4FAF7" "xBAE381" "xC0D7B0" "xC153E3" "xC28486" "xC6416E" "xC7965B" "xCC9AB1" "xCD7250" "xD34DF4" "xDBA9DB" "xDF8B88" "xE8222C" "xE87A71" "xFC62DC" }
+    provinces = { "x059DEC" "x0A9EBC" "x1650EE" "x17B500" "x300043" "x30EFC8" "x35E1AE" "x3E2E8C" "x3F6260" "x4013C3" "x43C265" "x459264" "x4BE0B0" "x4FDEFE" "x4FF4F9" "x51BE37" "x51FF7F" "x5541DA" "x5A8ABF" "x5C88B7" "x66C85A" "x706C6E" "x817083" "x822774" "x83923F" "x8611C3" "x8A6BB0" "x8EFC0A" "x95939C" "x9769DB" "x97A569" "x9B4105" "x9CD217" "x9D6313" "x9E801B" "xA5F7BC" "xA8E93D" "xB324A4" "xB41206" "xB4F5FA" "xB4FAF7" "xBAE381" "xC0D7B0" "xC153E3" "xC28486" "xC6416E" "xC7965B" "xCC9AB1" "xCD7250" "xD34DF4" "xDBA9DB" "xDF8B88" "xE8222C" "xE87A71" "xFC62DC" }
     traits = { "state_trait_severe_malaria" }
     city = ""
     port = ""
@@ -351,7 +351,7 @@ STATE_WESTERN_NEW_GUINEA = {
 STATE_JAYAPURA = {
     id = 4068
     subsistence_building = "building_subsistence_farm"
-    provinces = { "x0DC0D2" "x12A1F1" "x185D9A" "x1C9F62" "x1EFBC7" "x39DD3B" "x42EB5E" "x524F67" "x54B094" "x918FAF" "xA2083C" "xAFF001" "xB40E08" "xB4957C" "xBA1AF0" "xC8615D" "xC8A7EB" "xD3B54D" "xD729BB" }
+    provinces = { "x0DC0D2" "x12A1F1" "x185D9A" "x1C9F62" "x1EFBC7" "x39DD3B" "x42EB5E" "x524F67" "x54B094" "x918FAF" "xA2083C" "xAFF001" "xB40E08" "xB4957C" "xBA1AF0" "xC8615D" "xC8A7EB" "xD3B54D" "xD729BB" "x3ECEED" "x0A9EBC" }
     traits = { "state_trait_severe_malaria" }
     city = ""
     port = "x39DD3B"
@@ -386,20 +386,43 @@ STATE_JAYAPURA = {
     }
 }
 
-STATE_MOLUCCAS = {
+STATE_SOUTH_MOLUCCAS = {
     id = 549
     subsistence_building = "building_subsistence_fishing_village"
-    provinces = { "x079110" "x0D5E42" "x22A870" "x3CEE2E" "x51EA06" "x7A7A6E" "x91B395" "xAF6607" "xB346EB" "xC1DDAE" "xD02FE9" "xD3A69B" "xD986F1" "xF0CE19" "xF88172" "xF94D86" }
+    provinces = { "x079110" "x0D5E42" "x3CEE2E" "x51EA06" "x91B395" "xAF6607" "xC1DDAE" "xD3A69B" "xD986F1" "xF88172" }
     city = "xAF6607"
-    port = "xB346EB"
+    port = ""
     farm = "xD3A69B"
-    mine = "xB346EB"
+    mine = ""
     wood = "xD986F1"
     arable_land = 20
     arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_coffee_plantation" "building_dye_plantation" "building_tea_plantation" "building_tobacco_plantation" "building_banana_plantation" }
     capped_resources = {
         building_logging_camp = 4
-        building_fishing_wharf = 6
+        building_fishing_wharf = 3
+        building_iron_mine = 10
+    }
+    resource = {
+        type = "building_rubber_plantation"
+        undiscovered_amount = 4
+    }
+    naval_exit_id = 3125
+}
+STATE_NORTH_MOLUCCAS = {
+    id = 4072
+    subsistence_building = "building_subsistence_fishing_village"
+    provinces = { "xD02FE9" "x22A870" "xB346EB" "x7A7A6E" "xF0CE19" "xF94D86" }
+    city = ""
+    port = "xB346EB"
+    farm = ""
+    mine = "xB346EB"
+    wood = ""
+    arable_land = 15
+    arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_coffee_plantation" "building_dye_plantation" "building_tea_plantation" "building_tobacco_plantation" "building_banana_plantation" }
+    capped_resources = {
+        building_logging_camp = 4
+        building_fishing_wharf = 3
+        building_gold_mine = 4
     }
     resource = {
         type = "building_rubber_plantation"
@@ -408,26 +431,49 @@ STATE_MOLUCCAS = {
     naval_exit_id = 3125
 }
 
-STATE_CELEBES = {
+STATE_NORTH_CELEBES = {
     id = 913
     subsistence_building = "building_subsistence_rice_farm"
-    provinces = { "x08BE67" "x0C7820" "x0CA6B2" "x10547F" "x4DA1DC" "x507A4B" "x5585BD" "x58A658" "x5D959D" "x613129" "x63E362" "x79D69A" "x7A4D9B" "x7A4DF4" "x7AA69B" "x7BD240" "x7EF242" "x8080F0" "x886F1C" "x908010" "x9A5C23" "xA22F3F" "xB14D58" "xB3682E" "xB67D4D" "xBF46E7" "xC00170" "xC04B6D" "xD12748" "xE2401F" "xE82A26" "xEDDB5F" "xF0B767" "xFEA2EE" }
+    provinces = { "x08BE67" "x0C7820" "x0CA6B2" "x10547F" "x4DA1DC" "x79D69A" "x7A4DF4" "x7BD240" "x8080F0" "x886F1C" "x9A5C23" "xA22F3F" "xC00170" "xC04B6D" "xD12748" "xE82A26" }
     traits = { "state_trait_malaria" }
-    city = "x63E362"
+    city = ""
     port = "x0C7820"
-    farm = "x63E362"
-    mine = "x5585BD"
-    wood = "xF0B767"
-    arable_land = 40
+    farm = ""
+    mine = ""
+    wood = ""
+    arable_land = 20
     arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_coffee_plantation" "building_dye_plantation" "building_tea_plantation" "building_tobacco_plantation" "building_banana_plantation" }
     capped_resources = {
-        building_iron_mine = 27
-        building_logging_camp = 14
-        building_fishing_wharf = 4
+        building_iron_mine = 12
+        building_logging_camp = 7
+        building_fishing_wharf = 2
     }
     resource = {
         type = "building_rubber_plantation"
-        undiscovered_amount = 4
+        undiscovered_amount = 2
+    }
+    naval_exit_id = 3125
+}
+STATE_SOUTH_CELEBES = {
+    id = 4071
+    subsistence_building = "building_subsistence_rice_farm"
+    provinces = { "x63E362" "x7A4D9B" "x5585BD" "x7AA69B" "xB14D58" "x5D959D" "xBF46E7" "xB3682E" "xE2401F" "xB67D4D" "x507A4B" "x613129" "xFEA2EE" "x7EF242" "x58A658" "xEDDB5F" "xF0B767" "x908010" }
+    traits = { "state_trait_malaria" }
+    city = "x63E362"
+    port = ""
+    farm = "x63E362"
+    mine = "x5585BD"
+    wood = "xF0B767"
+    arable_land = 20
+    arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_coffee_plantation" "building_dye_plantation" "building_tea_plantation" "building_tobacco_plantation" "building_banana_plantation" }
+    capped_resources = {
+        building_iron_mine = 15
+        building_logging_camp = 7
+        building_fishing_wharf = 2
+    }
+    resource = {
+        type = "building_rubber_plantation"
+        undiscovered_amount = 2
     }
     naval_exit_id = 3125
 }
@@ -462,28 +508,80 @@ STATE_EASTERN_NEW_GUINEA = {
     naval_exit_id = 3129
 }
 
-STATE_SUNDA_ISLANDS = {
+STATE_EASTERN_SUNDA_ISLANDS = {
     id = 551
     subsistence_building = "building_subsistence_rice_farm"
-    provinces = { "x100090" "x108090" "x28EC3F" "x3CCE91" "x4CFCE1" "x4EE71E" "x5ABA94" "x5F978F" "x699245" "x7D205E" "x7F4592" "x900090" "x908090" "x929145" "xCF8A98" "xE90740" }
-    prime_land = { "x5ABA94" "x100090" }
+    provinces = { "x108090" "x28EC3F" "x3CCE91" "x4CFCE1" "x4EE71E" "x5F978F" "x699245" "x7D205E" "x7F4592"  "x908090" "x929145" "xCF8A98" "xE90740" }
     city = "xCF8A98"
-    port = "x5ABA94"
-    farm = "x100090"
-    mine = "x900090"
+    port = ""
+    farm = ""
+    mine = ""
     wood = "x3CCE91"
-    arable_land = 60
+    arable_land = 30
     arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_coffee_plantation" "building_dye_plantation" "building_tea_plantation" "building_tobacco_plantation" "building_banana_plantation" }
     capped_resources = {
-        building_iron_mine = 24
-        building_sulfur_mine = 40
+        building_iron_mine = 17
+        building_sulfur_mine = 20
         building_copper_mine = 6
-        building_logging_camp = 17
-        building_fishing_wharf = 10
+        building_logging_camp = 8
+        building_fishing_wharf = 4
     }
     resource = {
         type = "building_rubber_plantation"
-        undiscovered_amount = 8
+        undiscovered_amount = 6
+    }
+    naval_exit_id = 3052
+    blockade_locator = {
+        position = { 6726 0 1314 }
+        yaw = -3
+    }
+}
+STATE_BALI = {
+    id = 4069
+    subsistence_building = "building_subsistence_rice_farm"
+    provinces = { "x5ABA94" }
+    prime_land = { "x5ABA94" }
+    city = ""
+    port = "x5ABA94"
+    farm = ""
+    mine = ""
+    wood = ""
+    arable_land = 10
+    arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_coffee_plantation" "building_dye_plantation" "building_tea_plantation" "building_tobacco_plantation" "building_banana_plantation" }
+    capped_resources = {
+        building_iron_mine = 2
+        building_sulfur_mine = 5
+        building_logging_camp = 2
+        building_fishing_wharf = 2
+    }
+    naval_exit_id = 3052
+    blockade_locator = {
+        position = { 6726 0 1314 }
+        yaw = -3
+    }
+}
+
+STATE_WESTERN_SUNDA_ISLANDS = {
+    id = 4070
+    subsistence_building = "building_subsistence_rice_farm"
+    provinces = { "x900090"  "x100090" }
+    prime_land = { "x100090" }
+    city = ""
+    port = ""
+    farm = "x100090"
+    mine = ""
+    wood = "x900090"
+    arable_land = 20
+    arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_coffee_plantation" "building_dye_plantation" "building_tea_plantation" "building_tobacco_plantation" "building_banana_plantation" }
+    capped_resources = {
+        building_iron_mine = 5
+        building_sulfur_mine = 15
+        building_logging_camp = 7
+        building_fishing_wharf = 4
+    }
+    resource = {
+        type = "building_rubber_plantation"
+        undiscovered_amount = 2
     }
     naval_exit_id = 3052
     blockade_locator = {

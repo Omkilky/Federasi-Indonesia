@@ -239,6 +239,39 @@ IDO = {
 	cultures = { indonesian balinese batak bornean dayak javan moluccan sumatran }
 	capital = STATE_JAKARTA
 }
+# Nusa tenggara
+NTT = {
+	color = { 66 129 97 }
+
+	country_type = recognized
+
+	tier = principality
+
+	cultures = { balinese moluccan }
+	capital = STATE_WESTERN_SUNDA_ISLANDS
+}
+# Sulawesi
+CLC = {
+	color = { 26 109 57 }
+
+	country_type = recognized
+
+	tier = principality
+
+	cultures = { moluccan }
+	Capital = STATE_SOUTH_CELEBES
+}
+
+CMC = {
+	color = { 36 99 67 }
+
+	country_type = recognized
+
+	tier = principality
+
+	cultures = { moluccan }
+	capital = STATE_NORTH_MOLUCCAS
+}
 
 # Kalimantan
 KLM = {

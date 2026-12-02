@@ -1,3 +1,47 @@
 ﻿l_english:
  STATE_JAKARTA:0 "Jakarta"
- STATE_JAYAPURA:0 "Jayapura"
+ STATE_JAYAPURA:0 "West Papua"
+ STATE_WESTERN_NEW_GUINEA:0 "Papua"
+ STATE_BALI:0 "Bali"
+ STATE_WESTERN_SUNDA_ISLANDS:0 "Western Sunda Island"
+ STATE_EASTERN_SUNDA_ISLANDS:0 "Eastern Sunda Island"
+ STATE_NORTH_CELEBES:0 "Northern Celebes"
+ STATE_SOUTH_CELEBES:0 "Southern Celebes"
+ STATE_NORTH_MOLUCCAS:0 "Northern Moluccas"
+ STATE_SOUTH_MOLUCCAS:0 "Southern Moluccas"
+
+ #Negara bagian
+ NTT:0 "Sunda Islands"
+ NTT_ADJ:0 "Sunda Islands"
+ CLC:0 "Celebes"
+ CLC_ADJ:0 "Celebes"
+ CMC:0 "Maluku"
+ CMC_ADJ:0 "Maluku"
+ 
+#Jayapura
+  HUB_NAME_STATE_JAYAPURA_city: "Fakfak"
+  HUB_NAME_STATE_JAYAPURA_port: "Sorong"
+  HUB_NAME_STATE_JAYAPURA_mine: "Biak"
+  HUB_NAME_STATE_JAYAPURA_farm: "Manokwari"
+  #Jakarta
+  HUB_NAME_STATE_JAKARTA_city: "Jakarta"
+  HUB_NAME_STATE_JAKARTA_mine: "Serang"
+
+#changing hub name
+    HUB_NAME_STATE_WEST_JAVA_city: ""
+    HUB_NAME_STATE_WEST_JAVA_port: "Cirebon"
+    HUB_NAME_STATE_WEST_JAVA_mine: ""
+    HUB_NAME_STATE_WEST_JAVA_farm: "Bandung"
+    HUB_NAME_STATE_WEST_JAVA_wood: "Banjar"
+    HUB_NAME_STATE_WESTERN_NEW_GUINEA_city: ""
+    HUB_NAME_STATE_WESTERN_NEW_GUINEA_port: ""
+    HUB_NAME_STATE_WESTERN_NEW_GUINEA_farm: ""
+    HUB_NAME_STATE_WESTERN_NEW_GUINEA_wood: "Numbay"
+    HUB_NAME_STATE_WESTERN_NEW_GUINEA_mine: ""
+
+    #sunda island
+    HUB_NAME_STATE_EASTERN_SUNDA_ISLANDS_city: "Kupang"
+    HUB_NAME_STATE_BALI_port: "Denpasar"
+    HUB_NAME_STATE_WESTERN_SUNDA_ISLANDS_mine: "Bima"
+    HUB_NAME_STATE_WESTERN_SUNDA_ISLANDS_farm: "Mataram"
+    HUB_NAME_STATE_EASTERN_SUNDA_ISLANDS_wood: "Dili"

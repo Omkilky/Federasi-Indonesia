@@ -297,7 +297,7 @@
 		region_state:NET = {
 			create_pop = {
 				culture = west_papuan
-				size = 1o60147
+				size = 1060147
 			}
 			create_pop = {
 				culture = moluccan
@@ -309,8 +309,8 @@
 			}
 		}
 	}
-	s:STATE_MOLUCCAS = {
-		region_state:EID = {
+	s:STATE_NORTH_MOLUCCAS = {
+		region_state:CMC = {
 			create_pop = {
 				culture = moluccan
 				size = 494863
@@ -330,15 +330,48 @@
 			}
 		}
 	}
-	s:STATE_CELEBES = {
-		region_state:EID = {
+	s:STATE_SOUTH_MOLUCCAS = {
+		region_state:CMC = {
 			create_pop = {
 				culture = moluccan
-				size = 4438101
+				size = 494863
+			}
+			create_pop = {
+				culture = dutch
+				size = 6025
 			}
 			create_pop = {
 				culture = melanesian
-				size = 746755
+				size = 236122
+			}
+			create_pop = {
+				culture = moluccan
+				religion = protestant
+				size = 26485
+			}
+		}
+	}
+	s:STATE_NORTH_CELEBES = {
+		region_state:CLC = {
+			create_pop = {
+				culture = moluccan
+				size = 2038101
+			}
+			create_pop = {
+				culture = melanesian
+				size = 396755
+			}
+		}
+	}
+	s:STATE_SOUTH_CELEBES = {
+		region_state:CLC = {
+			create_pop = {
+				culture = moluccan
+				size = 2438101
+			}
+			create_pop = {
+				culture = melanesian
+				size = 346755
 			}
 		}
 	}
@@ -360,20 +393,20 @@
 			}
 		}
 	}
-	s:STATE_SUNDA_ISLANDS = {
-		region_state:EID = {
+	s:STATE_EASTERN_SUNDA_ISLANDS = {
+		region_state:NTT = {
 			create_pop = {
 				culture = balinese
 				religion = hindu
-				size = 1875260
+				size = 400260
 			}
 			create_pop = {
 				culture = balinese
-				size = 625908
+				size = 5908
 			}
 			create_pop = {
 				culture = moluccan
-				size = 1407150
+				size = 607150
 			}
 		}
 		region_state:POR = {
@@ -399,6 +432,40 @@
 				culture = moluccan
 				religion = catholic
 				size = 28391
+			}
+		}
+	}
+	s:STATE_WESTERN_SUNDA_ISLANDS = {
+		region_state:NTT = {
+			create_pop = {
+				culture = balinese
+				religion = hindu
+				size = 400260
+			}
+			create_pop = {
+				culture = balinese
+				size = 200000
+			}
+			create_pop = {
+				culture = moluccan
+				size = 607150
+			}
+		}
+	}
+	s:STATE_BALI = {
+		region_state:NTT = {
+			create_pop = {
+				culture = balinese
+				religion = hindu
+				size = 1075260
+			}
+			create_pop = {
+				culture = balinese
+				size = 400000
+			}
+			create_pop = {
+				culture = moluccan
+				size = 207150
 			}
 		}
 	}

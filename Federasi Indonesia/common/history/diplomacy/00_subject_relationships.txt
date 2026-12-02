@@ -1,4 +1,4 @@
-DIPLOMACY = {
+﻿DIPLOMACY = {
 	
 	#USA
 	c:USA = {
@@ -422,7 +422,17 @@ DIPLOMACY = {
 	#	}
 	#}
 	
-	#Netherlands-Indonesia Confederal Union removed (Indonesia is fully independent)
+	#Netherlands
+	c:NET = {
+	
+		#Netherlands-Indonesia Confederal Union (1949 to 1956)
+		create_diplomatic_pact = {
+			country = c:IDO
+			type = confederal_state
+		}
+		
+	}
+	
 	c:NET = {
 		create_diplomatic_pact = {
 			country = c:TGZ
@@ -523,7 +533,7 @@ DIPLOMACY = {
 	#Indonesia
 	c:IDO = {
 		create_diplomatic_pact = {
-			country = c:EID
+			country = c:NTT
 			type = special_administrative_region
 		}
 		create_diplomatic_pact = {
@@ -532,6 +542,14 @@ DIPLOMACY = {
 		}
 		create_diplomatic_pact = {
 			country = c:YOG
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:CLC
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:CMC
 			type = special_administrative_region
 		}
 	}

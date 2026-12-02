@@ -213,6 +213,27 @@ BUILDINGS = {
 			effect_starting_extra_military = yes
 		}
 	}
+	c:NTT = {
+		every_scope_state = { limit = { state_has_sufficient_population = yes }
+			effect_starting_buildings_large_agricultural = yes
+			effect_starting_buildings_1 = yes
+			effect_starting_extra_military = yes
+		}
+	}
+	c:CLC = {
+		every_scope_state = { limit = { state_has_sufficient_population = yes }
+			effect_starting_buildings_large_agricultural = yes
+			effect_starting_buildings_1 = yes
+			effect_starting_extra_military = yes
+		}
+	}
+	c:CMC = {
+		every_scope_state = { limit = { state_has_sufficient_population = yes }
+			effect_starting_buildings_large_agricultural = yes
+			effect_starting_buildings_1 = yes
+			effect_starting_extra_military = yes
+		}
+	}
 	s:STATE_JAKARTA ={
 			region_state:IDO={
 				create_building={
