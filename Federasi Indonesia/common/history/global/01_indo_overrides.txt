@@ -9,8 +9,22 @@ GLOBAL = {
 			set_ideology = ideology:ideology_populist
 		}
 
-		# Disable CWE's "Dissolution of the United States of Indonesia?" event
-		set_variable = IDO_EID_union_huf
+		# Disable CWE historical Indonesia events (to be replaced/adapted for Federasi Indonesia lore)
+		set_variable = IDO_EID_union_huf			# Dissolution of USI (1950) - DO NOT USE
+		set_variable = NET_IDO_hud					# Netherlands-Indonesia Union dissolution - DO NOT USE
+		set_variable = NET_IDO_union_huf			# Netherlands-Indonesia Union formation - DO NOT USE
+		set_variable = IDO_1959_hgc					# Guided Democracy (1959) - DO NOT USE
+		set_variable = IDO_1968_hgc					# 1968 Coup / New Order - DO NOT USE
+		set_variable = IDO_massacre_1965_hdu		# 1965-66 Mass Killings - DO NOT USE
+		set_variable = IDO_1998_riots_hdu			# May 1998 Riots - DO NOT USE
+		set_variable = IDO_1998_hgc					# 1998 Democratisation - DO NOT USE
+		set_variable = IDO_2001_hgc					# 2001 Papua Special Autonomy - DO NOT USE
+		set_variable = IDO_2005_hgc					# 2005 Aceh Helsinki Agreement - DO NOT USE
+		set_variable = IDO_Bali_attack_2002_hdu		# 2002 Bali Bombing - Optional/Future
+		set_variable = maluku_war_IDO_hccw			# South Maluku Uprising (RMS 1950) - Can adapt later!
+		set_variable = aceh_war_IDO_hccw			# Aceh Insurgency - Can adapt later!
+		set_variable = IDO_MSY_war_hiw				# Borneo Confrontation (Konfrontasi) - Can adapt later!
+		set_variable = IDO_ETM_war_hiw				# East Timor Conflict - Can adapt later!
 
 		# Ensure Conservative/National coalition (Civil Service + Rural Folk + Landowners) leads government
 		ig:ig_bureaucrats ?= { add_ruling_interest_group = yes }
