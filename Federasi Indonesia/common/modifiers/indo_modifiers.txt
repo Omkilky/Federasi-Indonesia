@@ -1,5 +1,0 @@
-indo_soedirman_legacy = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	country_prestige_mult = 0.05
-	country_loyalists_from_legitimacy_mult = 0.10
-}

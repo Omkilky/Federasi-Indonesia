@@ -1,0 +1,228 @@
+# Indonesia Buttons (pull left -)
+je_indo_wp_lobby_un_button = {
+	name = "je_indo_wp_lobby_un_button"
+	desc = "je_indo_wp_lobby_un_button_desc"
+
+	visible = {
+		c:IDO ?= this
+	}
+
+	possible = {
+		NOT = { has_variable = indo_wp_lobby_cd }
+		NOT = { is_at_war_with = c:USA }
+	}
+
+	effect = {
+		set_variable = { name = indo_wp_lobby_cd months = 12 }
+		add_modifier = { name = indo_wp_lobby_cost months = 6 }
+		c:USA ?= {
+			change_relations = { country = c:IDO value = 10 }
+		}
+		if = {
+			limit = {
+				exists = c:USA
+				c:USA = { relations:c:IDO >= 30 }
+			}
+			every_country = {
+				limit = { has_journal_entry = je_indo_west_papua }
+				add_journal_entry_progress = {
+					journal_entry = je_indo_west_papua
+					progress_bar = indo_west_papua_progress_bar
+					value = -15
+				}
+			}
+		}
+		else = {
+			every_country = {
+				limit = { has_journal_entry = je_indo_west_papua }
+				add_journal_entry_progress = {
+					journal_entry = je_indo_west_papua
+					progress_bar = indo_west_papua_progress_bar
+					value = -10
+				}
+			}
+		}
+	}
+}
+
+je_indo_wp_bilateral_talks_button = {
+	name = "je_indo_wp_bilateral_talks_button"
+	desc = "je_indo_wp_bilateral_talks_button_desc"
+
+	visible = {
+		c:IDO ?= this
+		exists = c:NET
+	}
+
+	possible = {
+		NOT = { has_variable = indo_wp_talks_cd }
+		NOT = { is_at_war_with = c:NET }
+	}
+
+	effect = {
+		set_variable = { name = indo_wp_talks_cd months = 18 }
+		c:NET ?= {
+			trigger_event = { id = indo_west_papua.2 popup = yes }
+		}
+	}
+}
+
+je_indo_wp_nationalize_dutch_button = {
+	name = "je_indo_wp_nationalize_dutch_button"
+	desc = "je_indo_wp_nationalize_dutch_button_desc"
+
+	visible = {
+		c:IDO ?= this
+		NOT = { has_global_variable = indo_wp_nationalized_dutch }
+	}
+
+	possible = {
+		scope:journal_entry ?= {
+			"scripted_bar_progress(indo_west_papua_progress_bar)" <= 60
+		}
+	}
+
+	effect = {
+		set_global_variable = indo_wp_nationalized_dutch
+		c:NET ?= {
+			change_relations = { country = c:IDO value = -40 }
+		}
+		# TODO: also apply indo_wp_nationalization_bonus to constituent states once federal subjects are finalized
+		add_modifier = {
+			name = indo_wp_nationalization_bonus
+			months = 24
+		}
+		every_country = {
+			limit = { has_journal_entry = je_indo_west_papua }
+			add_journal_entry_progress = {
+				journal_entry = je_indo_west_papua
+				progress_bar = indo_west_papua_progress_bar
+				value = -15
+			}
+		}
+	}
+}
+
+je_indo_wp_trikora_button = {
+	name = "je_indo_wp_trikora_button"
+	desc = "je_indo_wp_trikora_button_desc"
+
+	visible = {
+		c:IDO ?= this
+		NOT = { has_modifier = indo_wp_trikora_mobilization }
+	}
+
+	possible = {
+		OR = {
+			game_date >= 1953.1.1
+			has_global_variable = indo_wp_talks_rejected
+			scope:journal_entry ?= {
+				"scripted_bar_progress(indo_west_papua_progress_bar)" <= 45
+			}
+		}
+		NOT = { has_truce_with = c:NET }
+	}
+
+	effect = {
+		add_modifier = {
+			name = indo_wp_trikora_mobilization
+			months = 60
+		}
+	}
+}
+
+# Netherlands Buttons (pull right +)
+je_net_wp_admin_button = {
+	name = "je_net_wp_admin_button"
+	desc = "je_net_wp_admin_button_desc"
+
+	visible = {
+		c:NET ?= this
+	}
+
+	possible = {
+		NOT = { has_variable = net_wp_admin_cd }
+		NOT = { is_at_war_with = c:IDO }
+		OR = {
+			owns_entire_state_region = STATE_WESTERN_NEW_GUINEA
+			owns_entire_state_region = STATE_JAYAPURA
+		}
+	}
+
+	effect = {
+		set_variable = { name = net_wp_admin_cd months = 24 }
+		add_modifier = { name = net_wp_admin_cost months = 6 }
+		every_country = {
+			limit = { has_journal_entry = je_indo_west_papua }
+			add_journal_entry_progress = {
+				journal_entry = je_indo_west_papua
+				progress_bar = indo_west_papua_progress_bar
+				value = 8
+			}
+		}
+	}
+}
+
+je_net_wp_lobby_allies_button = {
+	name = "je_net_wp_lobby_allies_button"
+	desc = "je_net_wp_lobby_allies_button_desc"
+
+	visible = {
+		c:NET ?= this
+	}
+
+	possible = {
+		NOT = { has_variable = net_wp_lobby_cd }
+		exists = c:USA
+		exists = c:GBR
+		c:USA = { relations:c:NET >= 30 }
+		c:GBR = { relations:c:NET >= 30 }
+		NOT = { is_at_war_with = c:USA }
+		NOT = { is_at_war_with = c:GBR }
+	}
+
+	effect = {
+		set_variable = { name = net_wp_lobby_cd months = 24 }
+		add_modifier = { name = net_wp_lobby_cost months = 6 }
+		every_country = {
+			limit = { has_journal_entry = je_indo_west_papua }
+			add_journal_entry_progress = {
+				journal_entry = je_indo_west_papua
+				progress_bar = indo_west_papua_progress_bar
+				value = 8
+			}
+		}
+	}
+}
+
+je_net_wp_papua_council_button = {
+	name = "je_net_wp_papua_council_button"
+	desc = "je_net_wp_papua_council_button_desc"
+
+	visible = {
+		c:NET ?= this
+		NOT = { has_global_variable = net_wp_council_formed }
+	}
+
+	possible = {
+		scope:journal_entry ?= {
+			"scripted_bar_progress(indo_west_papua_progress_bar)" >= 80
+		}
+		owns_entire_state_region = STATE_WESTERN_NEW_GUINEA
+		owns_entire_state_region = STATE_JAYAPURA
+		NOT = { is_at_war_with = c:IDO }
+	}
+
+	effect = {
+		set_global_variable = net_wp_council_formed
+		add_modifier = { name = net_wp_council_cost months = 6 }
+		every_country = {
+			limit = { has_journal_entry = je_indo_west_papua }
+			add_journal_entry_progress = {
+				journal_entry = je_indo_west_papua
+				progress_bar = indo_west_papua_progress_bar
+				value = 10
+			}
+		}
+	}
+}

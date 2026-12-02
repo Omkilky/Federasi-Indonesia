@@ -1,0 +1,65 @@
+﻿l_english:
+ # Journal Entry & Progress Bar
+ je_indo_west_papua:0 "The West Papua Dispute"
+ je_indo_west_papua_reason:0 "The 1949 Round Table Conference postponed the political status of West New Guinea for one year. With the deadline expired, the Federal Republic of Indonesia and the Kingdom of the Netherlands now vie for control over West Papua through diplomacy, international pressure, and confrontation."
+ indo_west_papua_progress_bar_name:0 "West Papua Leverage"
+ indo_west_papua_progress_bar_left_desc:0 "Indonesian Leverage (0 = Transfer to Indonesia)"
+ indo_west_papua_progress_bar_right_desc:0 "Dutch Leverage (100 = Dutch Mandate)"
+
+ # Monthly Drift
+ indo_wp_drift_unga:0 "Indonesian UNGA Membership"
+ indo_wp_drift_usa_sympathy:0 "US Sympathy for Indonesia"
+ indo_wp_drift_papua_turmoil:0 "Unrest in West Papua"
+ indo_wp_drift_trikora:0 "Operation Trikora Mobilization"
+ indo_wp_drift_nato_support:0 "Full US & UK Backing for the Netherlands"
+
+ # Indonesia Buttons
+ je_indo_wp_lobby_un_button:0 "Lobby the UN & Washington"
+ je_indo_wp_lobby_un_button_desc:0 "Send diplomatic envoys to rally United Nations and American support for Indonesian sovereignty over West Papua. Costs 200 Influence for 6 months."
+ je_indo_wp_bilateral_talks_button:0 "Propose Bilateral Negotiations"
+ je_indo_wp_bilateral_talks_button_desc:0 "Invite the Netherlands to resume Round Table talks on West Papua. If they refuse, domestic pressure for confrontation will surge."
+ je_indo_wp_nationalize_dutch_button:0 "Nationalize & Boycott Dutch Assets"
+ je_indo_wp_nationalize_dutch_button_desc:0 "Seize Dutch economic interests across the federation to force concessions on West Papua, reducing building nationalization costs by 35% for 24 months."
+ je_indo_wp_trikora_button:0 "Declare Operation Trikora"
+ je_indo_wp_trikora_button_desc:0 "Mobilize the armed forces for the liberation of West Papua, accelerating pressure and unlocking a final ultimatum when leverage reaches 20 or lower."
+
+ # Netherlands Buttons
+ je_net_wp_admin_button:0 "Strengthen Papua Administration"
+ je_net_wp_admin_button_desc:0 "Expand Dutch colonial administration and infrastructure in Hollandia to stabilize control over West New Guinea."
+ je_net_wp_lobby_allies_button:0 "Lobby Western Allies"
+ je_net_wp_lobby_allies_button_desc:0 "Leverage NATO ties with Washington and London to defend Dutch administration in West New Guinea."
+ je_net_wp_papua_council_button:0 "Establish the Papua Council"
+ je_net_wp_papua_council_button_desc:0 "Prepare an autonomous Papuan council to steer West New Guinea toward a Dutch-aligned mandate."
+
+ # Modifiers
+ indo_wp_lobby_cost:0 "West Papua Diplomatic Lobbying"
+ indo_wp_confrontation_spirit:0 "Spirit of Confrontation"
+ indo_wp_nationalization_bonus:0 "Dutch Asset Nationalization Drive"
+ indo_wp_trikora_mobilization:0 "Operation Trikora Mobilization"
+ net_wp_admin_cost:0 "Papua Administrative Expansion"
+ net_wp_lobby_cost:0 "Western Alliance Lobbying"
+ net_wp_council_cost:0 "Papua Council Preparations"
+
+ # Events
+ indo_west_papua.1.t:0 "The KMB Deadline Expires"
+ indo_west_papua.1.d:0 "One year has passed since the Round Table Conference postponed the question of West Papua. With Dutch authorities refusing to transfer the territory, the dispute now enters a decisive phase."
+ indo_west_papua.1.a:0 "West Papua belongs to the Federation!"
+
+ indo_west_papua.2.t:0 "Indonesian Proposal on West Papua"
+ indo_west_papua.2.d:0 "Jakarta has formally invited The Hague to resume bilateral negotiations regarding the transfer of West New Guinea."
+ indo_west_papua.2.a:0 "Open negotiations in good faith."
+ indo_west_papua.2.b:0 "West New Guinea remains under Dutch sovereignty."
+
+ indo_west_papua.3.t:0 "The Trikora Ultimatum"
+ indo_west_papua.3.d:0 "With Indonesian forces mobilized and international pressure mounting, Jakarta has issued a final ultimatum demanding the immediate transfer of West Papua."
+ indo_west_papua.3.a:0 "Agree to a negotiated handover."
+ indo_west_papua.3.b:0 "Reject the ultimatum and prepare for war!"
+
+ indo_west_papua.4.t:0 "The Liberation of West Papua"
+ indo_west_papua.4.d:0 "Dutch administration in West New Guinea has ended, and the territories of Western New Guinea and Jayapura have been handed over to the Federal Republic of Indonesia. How shall Papua be governed?"
+ indo_west_papua.4.a:0 "Establish the State of Papua under Wali Negara Frans Kaisiepo."
+ indo_west_papua.4.b:0 "Administer West Papua directly from Jakarta."
+
+ indo_west_papua.5.t:0 "Autonomous West Papua Established"
+ indo_west_papua.5.d:0 "Having consolidated international backing and local administration, the Netherlands has formally established West Papua as an autonomous mandate under Dutch protection."
+ indo_west_papua.5.a:0 "A new administration takes shape in Hollandia."

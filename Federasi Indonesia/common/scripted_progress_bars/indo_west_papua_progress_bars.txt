@@ -1,0 +1,90 @@
+indo_west_papua_progress_bar = {
+	name = "indo_west_papua_progress_bar_name"
+	desc = "indo_west_papua_progress_bar_left_desc"
+	second_desc = "indo_west_papua_progress_bar_right_desc"
+
+	double_sided_gold = yes
+
+	monthly_progress = {
+		# Indonesia pulls left (-)
+		if = {
+			limit = {
+				c:IDO ?= {
+					has_modifier = unga_member
+					is_at_war = no
+				}
+			}
+			add = {
+				desc = "indo_wp_drift_unga"
+				value = -1
+			}
+		}
+		if = {
+			limit = {
+				exists = c:USA
+				exists = c:IDO
+				c:USA = {
+					relations:c:IDO >= 20
+				}
+			}
+			add = {
+				desc = "indo_wp_drift_usa_sympathy"
+				value = -1
+			}
+		}
+		if = {
+			limit = {
+				OR = {
+					s:STATE_WESTERN_NEW_GUINEA = {
+						any_scope_state = {
+							owner = c:NET
+							turmoil >= 0.10
+						}
+					}
+					s:STATE_JAYAPURA = {
+						any_scope_state = {
+							owner = c:NET
+							turmoil >= 0.10
+						}
+					}
+				}
+			}
+			add = {
+				desc = "indo_wp_drift_papua_turmoil"
+				value = -1
+			}
+		}
+		if = {
+			limit = {
+				c:IDO ?= {
+					has_modifier = indo_wp_trikora_mobilization
+				}
+			}
+			add = {
+				desc = "indo_wp_drift_trikora"
+				value = -2
+			}
+		}
+
+		# Netherlands pulls right (+)
+		if = {
+			limit = {
+				exists = c:NET
+				exists = c:USA
+				exists = c:GBR
+				c:NET = {
+					relations:c:USA >= 40
+					relations:c:GBR >= 40
+				}
+			}
+			add = {
+				desc = "indo_wp_drift_nato_support"
+				value = 1
+			}
+		}
+	}
+
+	start_value = 50
+	min_value = 0
+	max_value = 100
+}

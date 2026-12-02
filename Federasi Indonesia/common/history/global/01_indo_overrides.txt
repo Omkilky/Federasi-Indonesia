@@ -33,4 +33,10 @@ GLOBAL = {
 			}
 		}
 	}
+
+	# Disable CWE's built-in West Papua events (handled by Federasi Indonesia JE instead)
+	c:NET ?= {
+		set_variable = dutch_west_papua_sgc
+		set_variable = dutch_west_papua_htt
+	}
 }

@@ -1,0 +1,47 @@
+indo_soedirman_legacy = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
+	country_prestige_mult = 0.05
+	country_loyalists_from_legitimacy_mult = 0.10
+}
+
+indo_wp_lobby_cost = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_negative.dds
+	country_influence_add = -200
+}
+
+indo_wp_confrontation_spirit = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_fist_positive.dds
+	country_authority_add = 100
+	unit_offense_mult = 0.10
+	country_infamy_generation_mult = -0.15
+}
+
+indo_wp_nationalization_bonus = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_coins_positive.dds
+	building_nationalization_cost_mult = -0.35
+	building_nationalization_radicals_mult = -0.25
+}
+
+indo_wp_trikora_mobilization = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_positive.dds
+	unit_offense_mult = 0.15
+	country_military_goods_cost_mult = 0.10
+	country_authority_add = 50
+}
+
+net_wp_admin_cost = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_negative.dds
+	country_bureaucracy_add = -150
+	state_tax_collection_mult = -0.10
+}
+
+net_wp_lobby_cost = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_negative.dds
+	country_influence_add = -250
+}
+
+net_wp_council_cost = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_negative.dds
+	country_bureaucracy_add = -200
+	country_influence_add = -150
+}

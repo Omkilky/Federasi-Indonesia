@@ -1,0 +1,84 @@
+je_indo_west_papua = {
+	icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+	group = je_group_foreign_affairs
+
+	scripted_progress_bar = indo_west_papua_progress_bar
+
+	scripted_button = je_indo_wp_lobby_un_button
+	scripted_button = je_indo_wp_bilateral_talks_button
+	scripted_button = je_indo_wp_nationalize_dutch_button
+	scripted_button = je_indo_wp_trikora_button
+	scripted_button = je_net_wp_admin_button
+	scripted_button = je_net_wp_lobby_allies_button
+	scripted_button = je_net_wp_papua_council_button
+
+	on_monthly_pulse = {
+		effect = {
+			if = {
+				limit = {
+					c:IDO ?= this
+					has_modifier = indo_wp_trikora_mobilization
+					NOT = { has_global_variable = indo_wp_trikora_ultimatum_sent }
+					scope:journal_entry ?= {
+						"scripted_bar_progress(indo_west_papua_progress_bar)" <= 20
+					}
+				}
+				set_global_variable = indo_wp_trikora_ultimatum_sent
+				c:NET ?= {
+					trigger_event = { id = indo_west_papua.3 popup = yes }
+				}
+			}
+		}
+	}
+
+	complete = {
+		OR = {
+			scope:journal_entry ?= {
+				"scripted_bar_progress(indo_west_papua_progress_bar)" <= 0
+			}
+			AND = {
+				c:IDO ?= {
+					owns_entire_state_region = STATE_WESTERN_NEW_GUINEA
+					owns_entire_state_region = STATE_JAYAPURA
+				}
+			}
+		}
+	}
+
+	on_complete = {
+		if = {
+			limit = {
+				c:IDO ?= this
+				NOT = { has_global_variable = indo_wp_resolved }
+			}
+			set_global_variable = indo_wp_resolved
+			trigger_event = { id = indo_west_papua.4 popup = yes }
+		}
+	}
+
+	fail = {
+		OR = {
+			scope:journal_entry ?= {
+				"scripted_bar_progress(indo_west_papua_progress_bar)" >= 100
+			}
+			AND = {
+				exists = c:WPA
+				c:WPA = { is_direct_subject_of = c:NET }
+			}
+		}
+	}
+
+	on_fail = {
+		if = {
+			limit = {
+				c:NET ?= this
+				NOT = { has_global_variable = indo_wp_resolved }
+			}
+			set_global_variable = indo_wp_resolved
+			trigger_event = { id = indo_west_papua.5 popup = yes }
+		}
+	}
+
+	weight = 1000
+	should_be_pinned_by_default = yes
+}

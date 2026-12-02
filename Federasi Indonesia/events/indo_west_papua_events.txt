@@ -1,0 +1,277 @@
+namespace = indo_west_papua
+
+# 1. Opening Event (Jan 1, 1951 - 1-year KMB deadline expires)
+indo_west_papua.1 = {
+	type = country_event
+	placement = root
+
+	title = indo_west_papua.1.t
+	desc = indo_west_papua.1.d
+
+	event_image = { texture = "unspecific_signed_contract" }
+	icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	duration = 1
+
+	trigger = {
+		c:IDO ?= this
+		game_date >= 1951.1.1
+		NOT = { has_global_variable = indo_wp_started }
+		exists = c:NET
+		c:NET = {
+			OR = {
+				owns_entire_state_region = STATE_WESTERN_NEW_GUINEA
+				owns_entire_state_region = STATE_JAYAPURA
+			}
+		}
+	}
+
+	immediate = {
+		set_global_variable = indo_wp_started
+	}
+
+	option = {
+		name = indo_west_papua.1.a
+		default_option = yes
+		c:IDO ?= {
+			add_journal_entry = { type = je_indo_west_papua }
+		}
+		c:NET ?= {
+			add_journal_entry = { type = je_indo_west_papua }
+		}
+	}
+}
+
+# 2. Bilateral Talks (Netherlands response)
+indo_west_papua.2 = {
+	type = country_event
+	placement = root
+
+	title = indo_west_papua.2.t
+	desc = indo_west_papua.2.d
+
+	event_image = { texture = "unspecific_diplomats_talking" }
+	icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	duration = 1
+
+	option = {
+		name = indo_west_papua.2.a
+		change_relations = { country = c:IDO value = 15 }
+		every_country = {
+			limit = { has_journal_entry = je_indo_west_papua }
+			add_journal_entry_progress = {
+				journal_entry = je_indo_west_papua
+				progress_bar = indo_west_papua_progress_bar
+				value = -15
+			}
+		}
+		ai_chance = {
+			base = 30
+		}
+	}
+
+	option = {
+		name = indo_west_papua.2.b
+		default_option = yes
+		set_global_variable = indo_wp_talks_rejected
+		change_relations = { country = c:IDO value = -15 }
+		c:IDO ?= {
+			add_modifier = {
+				name = indo_wp_confrontation_spirit
+				months = 12
+			}
+		}
+		every_country = {
+			limit = { has_journal_entry = je_indo_west_papua }
+			add_journal_entry_progress = {
+				journal_entry = je_indo_west_papua
+				progress_bar = indo_west_papua_progress_bar
+				value = -5
+			}
+		}
+		ai_chance = {
+			base = 70
+		}
+	}
+}
+
+# 3. Trikora Ultimatum (Netherlands response)
+indo_west_papua.3 = {
+	type = country_event
+	placement = root
+
+	title = indo_west_papua.3.t
+	desc = indo_west_papua.3.d
+
+	event_image = { texture = "unspecific_military_parade" }
+	icon = "gfx/interface/icons/event_icons/event_military.dds"
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	duration = 1
+
+	option = {
+		name = indo_west_papua.3.a
+		default_option = yes
+		every_country = {
+			limit = { has_journal_entry = je_indo_west_papua }
+			add_journal_entry_progress = {
+				journal_entry = je_indo_west_papua
+				progress_bar = indo_west_papua_progress_bar
+				value = -25
+			}
+		}
+		ai_chance = {
+			base = 75
+		}
+	}
+
+	option = {
+		name = indo_west_papua.3.b
+		change_relations = { country = c:IDO value = -50 }
+		c:IDO ?= {
+			create_diplomatic_play = {
+				name = dp_indo_west_papua
+				target_country = c:NET
+				type = dp_return_state
+				target_state = s:STATE_WESTERN_NEW_GUINEA.region_state:NET
+			}
+		}
+		ai_chance = {
+			base = 25
+		}
+	}
+}
+
+# 4. Indonesia Victory - Handover & Governance Choice
+indo_west_papua.4 = {
+	type = country_event
+	placement = root
+
+	title = indo_west_papua.4.t
+	desc = indo_west_papua.4.d
+
+	event_image = { texture = "unspecific_signed_contract" }
+	icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	duration = 1
+
+	immediate = {
+		if = {
+			limit = {
+				s:STATE_WESTERN_NEW_GUINEA = {
+					any_scope_state = { owner = c:NET }
+				}
+			}
+			s:STATE_WESTERN_NEW_GUINEA.region_state:NET ?= {
+				set_state_owner = c:IDO
+			}
+		}
+		if = {
+			limit = {
+				s:STATE_JAYAPURA = {
+					any_scope_state = { owner = c:NET }
+				}
+			}
+			s:STATE_JAYAPURA.region_state:NET ?= {
+				set_state_owner = c:IDO
+			}
+		}
+	}
+
+	option = {
+		name = indo_west_papua.4.a
+		default_option = yes
+		if = {
+			limit = { NOT = { exists = c:WPA } }
+			create_country = {
+				tag = WPA
+				origin = c:IDO
+				state = s:STATE_WESTERN_NEW_GUINEA.region_state:IDO
+			}
+			s:STATE_JAYAPURA.region_state:IDO ?= {
+				set_state_owner = c:WPA
+			}
+			c:IDO ?= {
+				create_diplomatic_pact = {
+					country = c:WPA
+					type = special_administrative_region
+				}
+			}
+			c:WPA ?= {
+				effect_starting_politics_semi_presidential_republic = yes
+				effect_starting_politics_democratic = yes
+				create_character = {
+					first_name = "Frans_Kaisiepo_first_name"
+					last_name = "Frans_Kaisiepo_last_name"
+					ruler = yes
+					ig_leader = yes
+					historical = yes
+					birth_date = 1921.10.10
+					interest_group = ig_rural_folk
+					ideology = ideology_democratic
+					culture = cu:west_papuan
+					religion = rel:protestant
+					traits = {
+						brave
+						persistent
+						honorable
+					}
+				}
+			}
+		}
+	}
+
+	option = {
+		name = indo_west_papua.4.b
+		s:STATE_WESTERN_NEW_GUINEA.region_state:IDO ?= {
+			add_radicals_in_state = {
+				culture = cu:west_papuan
+				value = small_radicals
+			}
+		}
+	}
+}
+
+# 5. Netherlands Victory - Autonomous West Papua Mandate
+indo_west_papua.5 = {
+	type = country_event
+	placement = root
+
+	title = indo_west_papua.5.t
+	desc = indo_west_papua.5.d
+
+	event_image = { texture = "unspecific_signed_contract" }
+	icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	duration = 1
+
+	option = {
+		name = indo_west_papua.5.a
+		default_option = yes
+		if = {
+			limit = {
+				NOT = { exists = c:WPA }
+				owns_entire_state_region = STATE_WESTERN_NEW_GUINEA
+			}
+			create_country = {
+				tag = WPA
+				origin = c:NET
+				state = s:STATE_WESTERN_NEW_GUINEA.region_state:NET
+			}
+			s:STATE_JAYAPURA.region_state:NET ?= {
+				set_state_owner = c:WPA
+			}
+			c:NET ?= {
+				create_diplomatic_pact = {
+					country = c:WPA
+					type = mandate
+				}
+			}
+		}
+	}
+}
