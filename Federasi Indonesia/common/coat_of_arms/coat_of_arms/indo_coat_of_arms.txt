@@ -164,12 +164,12 @@ CMC = {
 		instance = { position = { 0.5 0.875 } scale = { 1.0 0.25 } }
 	}
 
-	# Pedang putih digeser ke atas
+	# Pedang putih lebih besar dan lebih ke tengah
 	colored_emblem = {
 		texture = "ce_sword_tulwar_bend.dds"
 		color1 = "white"
 		color2 = "white"
-		instance = { position = { 0.5 0.25 } scale = { 0.72 0.72 } }
+		instance = { position = { 0.5 0.34 } scale = { 0.70 0.70 } }
 	}
 }
 
