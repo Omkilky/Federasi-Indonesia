@@ -261,7 +261,7 @@ STATES = {
 		}
 		create_state = {
 			country = c:CMC
-			state_type = unincorporated
+			state_type = incorporated
 			owned_provinces = { 
 				x6e4206
 			}

@@ -686,7 +686,7 @@
 		}
 		region_state:CMC = {
 			create_pop = {
-				culture = micronesian
+				culture = moluccan
 				size = 12500
 			}
 		}
