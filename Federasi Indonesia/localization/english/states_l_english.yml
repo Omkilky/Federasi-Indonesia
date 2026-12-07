@@ -9,6 +9,12 @@
  STATE_SOUTH_CELEBES:0 "Southern Celebes"
  STATE_NORTH_MOLUCCAS:0 "Northern Moluccas"
  STATE_SOUTH_MOLUCCAS:0 "Southern Moluccas"
+ STATE_LAMPUNG:0 "Lampung"
+ STATE_RIAU:0 "Riau"
+ STATE_PADANG:0 "Padang"
+ STATE_NORTH_SUMATRA:0 "Northern Sumatra"
+ STATE_YOGYAKARTA:0 "Yogyakarta"
+ STATE_SOUTH_BORNEO:0 "Southern Borneo"
 
  #Negara bagian
  NTT:0 "Sunda Islands"
@@ -17,6 +23,20 @@
  CLC_ADJ:0 "Celebes"
  CMC:0 "Maluku"
  CMC_ADJ:0 "Maluku"
+ SNN:0 "Notrh Sumatra"
+ SNN_ADJ:0 "North Sumatra"
+ SCC:0 "Central Sumatra"
+ SCC_ADJ:0 "Central Sumatra"
+ SSC:0 "South Sumatra"
+ SSC_ADJ:0 "South Sumatra"
+ JCI:0 "Central Java"
+ JCI_ADJ:0 "Central Java"
+ JEI:0 "East Java"
+ JEI_ADJ:0 "East Java"
+ KLM:0 "Kalimantan"
+ KLM_ADJ:0 "Kalimantan"
+ IDO:0 "Indonesia"
+ IDO_ADJ:0 "Indonesia"
  
 #Jayapura
   HUB_NAME_STATE_JAYAPURA_city: "Fakfak"

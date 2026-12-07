@@ -552,6 +552,30 @@
 			country = c:CMC
 			type = special_administrative_region
 		}
+		create_diplomatic_pact = {
+			country = c:SNN
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:SCC
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:SSC
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:KLM
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:JEI
+			type = special_administrative_region
+		}
+		create_diplomatic_pact = {
+			country = c:JCI
+			type = special_administrative_region
+		}
 	}
 	
 	#Jordan
