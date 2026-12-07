@@ -1,0 +1,213 @@
+# Scripted Coat of Arms for Federasi Indonesia Constituent States & West Papua
+
+JEI = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+
+	colored_emblem = {
+		texture = "ce_bicolor_bottom.dds"
+		color1 = "white"
+		color2 = "white"
+	}
+
+	colored_emblem = {
+		texture = "ce_sun.dds"
+		color1 = "yellow"
+		color2 = "yellow"
+		instance = { position = { 0.5 0.5 } scale = { 0.55 0.55 } }
+	}
+}
+
+JCI = {
+	pattern = "pattern_solid.tga"
+	color1 = "white"
+
+	# Canton merah-putih di kiri atas
+	colored_emblem = {
+		texture = "ce_canton.dds"
+		color1 = "red"
+		color2 = "red"
+	}
+	colored_emblem = {
+		texture = "ce_bicolor_bottom.dds"
+		color1 = "white"
+		color2 = "white"
+		instance = { position = { 0.25 0.25 } scale = { 0.5 0.5 } }
+	}
+
+	# Keris hitam
+	colored_emblem = {
+		texture = "ce_crossed_kris_daggers_mataram.dds"
+		color1 = "black"
+		color2 = "black"
+		instance = { position = { 0.68 0.55 } scale = { 0.52 0.52 } }
+	}
+}
+
+SNN = {
+	pattern = "pattern_solid.tga"
+	color1 = "red"
+
+	colored_emblem = {
+		texture = "ce_tricolor_horizontal.dds"
+		color1 = "green"
+		color2 = "black"
+	}
+
+	colored_emblem = {
+		texture = "ce_crescent_star_05.dds"
+		color1 = "white"
+		color2 = "white"
+		instance = { position = { 0.5 0.5 } scale = { 0.34 0.34 } }
+	}
+}
+
+SCC = {
+	pattern = "pattern_solid.tga"
+	color1 = "black"
+
+	colored_emblem = {
+		texture = "ce_tricolor_horizontal.dds"
+		color1 = "red"
+		color2 = "yellow"
+	}
+
+	colored_emblem = {
+		texture = "ce_crescent_star_05.dds"
+		color1 = "white"
+		color2 = "white"
+		instance = { position = { 0.5 0.5 } scale = { 0.34 0.34 } }
+	}
+}
+
+SSC = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue_dark"
+
+	colored_emblem = {
+		texture = "ce_stripes_03_center.dds"
+		color1 = "yellow"
+		color2 = "yellow"
+	}
+
+	colored_emblem = {
+		texture = "ce_lotus.dds"
+		color1 = "white"
+		color2 = "white"
+		instance = { position = { 0.5 0.5 } scale = { 0.45 0.45 } }
+	}
+}
+
+KLM = {
+	pattern = "pattern_solid.tga"
+	color1 = "green"
+
+	colored_emblem = {
+		texture = "ce_bend_dexter_fimbriated.dds"
+		color1 = "red"
+		color2 = "yellow"
+	}
+
+	colored_emblem = {
+		texture = "ce_coa_saf_shield.dds"
+		color1 = "yellow"
+		color2 = "black"
+		instance = { position = { 0.5 0.5 } scale = { 0.45 0.45 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_crossed_kris_daggers.dds"
+		color1 = "white"
+		color2 = "white"
+		instance = { position = { 0.5 0.5 } scale = { 0.32 0.32 } }
+	}
+}
+
+CLC = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+
+	colored_emblem = {
+		texture = "ce_tricolor_horizontal.dds"
+		color1 = "green"
+		color2 = "red"
+	}
+
+	colored_emblem = {
+		texture = "ce_crescent_star_05.dds"
+		color1 = "white"
+		color2 = "white"
+		instance = { position = { 0.5 0.5 } scale = { 0.34 0.34 } }
+	}
+}
+
+CMC = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+
+	# 4 garis horizontal: biru - putih - hijau - merah
+	colored_emblem = {
+		texture = "ce_bicolor_bottom.dds"
+		color1 = "white"
+		color2 = "white"
+		instance = { position = { 0.5 0.625 } scale = { 1.0 0.75 } }
+	}
+	colored_emblem = {
+		texture = "ce_bicolor_bottom.dds"
+		color1 = "green"
+		color2 = "green"
+		instance = { position = { 0.5 0.75 } scale = { 1.0 0.50 } }
+	}
+	colored_emblem = {
+		texture = "ce_bicolor_bottom.dds"
+		color1 = "red"
+		color2 = "red"
+		instance = { position = { 0.5 0.875 } scale = { 1.0 0.25 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_sword_tulwar_bend.dds"
+		color1 = "black"
+		color2 = "black"
+		instance = { position = { 0.5 0.5 } scale = { 0.55 0.55 } }
+	}
+}
+
+NTT = {
+	pattern = "pattern_checkers_01.tga"
+	color1 = "black"
+	color2 = "white"
+
+	colored_emblem = {
+		texture = "ce_star_05.dds"
+		color1 = "yellow"
+		color2 = "yellow"
+		instance = { position = { 0.5 0.5 } scale = { 0.45 0.45 } }
+	}
+}
+
+WPA = {
+	pattern = "pattern_solid.tga"
+	color1 = "blue"
+
+	colored_emblem = {
+		texture = "ce_stripes_07.dds"
+		color1 = "white"
+		color2 = "white"
+	}
+
+	# Bidang merah di tengah
+	colored_emblem = {
+		texture = "ce_bicolor_left_third.dds"
+		color1 = "red"
+		color2 = "red"
+		instance = { position = { 0.67 0.5 } scale = { 1.0 1.0 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_star_05.dds"
+		color1 = "white"
+		color2 = "white"
+		instance = { position = { 0.5 0.5 } scale = { 0.36 0.36 } }
+	}
+}
