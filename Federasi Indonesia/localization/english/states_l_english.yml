@@ -65,5 +65,69 @@
     HUB_NAME_STATE_EASTERN_SUNDA_ISLANDS_city: "Kupang"
     HUB_NAME_STATE_BALI_port: "Denpasar"
     HUB_NAME_STATE_WESTERN_SUNDA_ISLANDS_mine: "Bima"
+
+ #Yogyakarta
+ HUB_NAME_STATE_YOGYAKARTA_city:0 "Yogyakarta"
+ HUB_NAME_STATE_YOGYAKARTA_port:0 "Cilacap"
+ HUB_NAME_STATE_YOGYAKARTA_farm:0 "Bantul"
+ HUB_NAME_STATE_YOGYAKARTA_mine:0 "Gunungkidul"
+ HUB_NAME_STATE_YOGYAKARTA_wood:0 "Kulon Progo"
+
+ #Lampung
+ HUB_NAME_STATE_LAMPUNG_city:0 "Bandar Lampung"
+ HUB_NAME_STATE_LAMPUNG_port:0 "Panjang"
+ HUB_NAME_STATE_LAMPUNG_farm:0 "Metro"
+ HUB_NAME_STATE_LAMPUNG_mine:0 "Kalianda"
+ HUB_NAME_STATE_LAMPUNG_wood:0 "Kotabumi"
+
+ #West Sumatra (Padang)
+ HUB_NAME_STATE_PADANG_city:0 "Padang"
+ HUB_NAME_STATE_PADANG_port:0 "Teluk Bayur"
+ HUB_NAME_STATE_PADANG_farm:0 "Bukittinggi"
+ HUB_NAME_STATE_PADANG_mine:0 "Sawahlunto"
+ HUB_NAME_STATE_PADANG_wood:0 "Payakumbuh"
+
+ #Riau
+ HUB_NAME_STATE_RIAU_city:0 "Pekanbaru"
+ HUB_NAME_STATE_RIAU_port:0 "Dumai"
+ HUB_NAME_STATE_RIAU_farm:0 "Siak"
+ HUB_NAME_STATE_RIAU_mine:0 "Tanjungpinang"
+ HUB_NAME_STATE_RIAU_wood:0 "Rengat"
+
+ #South Kalimantan
+ HUB_NAME_STATE_SOUTH_BORNEO_city:0 "Banjarmasin"
+ HUB_NAME_STATE_SOUTH_BORNEO_port:0 "Kotabaru"
+ HUB_NAME_STATE_SOUTH_BORNEO_farm:0 "Martapura"
+ HUB_NAME_STATE_SOUTH_BORNEO_mine:0 "Sampit"
+ HUB_NAME_STATE_SOUTH_BORNEO_wood:0 "Palangkaraya"
+
+ #North Sulawesi
+ HUB_NAME_STATE_NORTH_CELEBES_city:0 "Manado"
+ HUB_NAME_STATE_NORTH_CELEBES_port:0 "Bitung"
+ HUB_NAME_STATE_NORTH_CELEBES_farm:0 "Gorontalo"
+ HUB_NAME_STATE_NORTH_CELEBES_mine:0 "Tondano"
+ HUB_NAME_STATE_NORTH_CELEBES_wood:0 "Palu"
+
+ #South Sulawesi
+ HUB_NAME_STATE_SOUTH_CELEBES_city:0 "Makassar"
+ HUB_NAME_STATE_SOUTH_CELEBES_port:0 "Parepare"
+ HUB_NAME_STATE_SOUTH_CELEBES_farm:0 "Bone"
+ HUB_NAME_STATE_SOUTH_CELEBES_mine:0 "Soroako"
+ HUB_NAME_STATE_SOUTH_CELEBES_wood:0 "Kendari"
+
+ #North Maluku
+ HUB_NAME_STATE_NORTH_MOLUCCAS_city:0 "Ternate"
+ HUB_NAME_STATE_NORTH_MOLUCCAS_port:0 "Tidore"
+ HUB_NAME_STATE_NORTH_MOLUCCAS_farm:0 "Jailolo"
+ HUB_NAME_STATE_NORTH_MOLUCCAS_mine:0 "Halmahera"
+ HUB_NAME_STATE_NORTH_MOLUCCAS_wood:0 "Tobelo"
+
+ #South Maluku
+ HUB_NAME_STATE_SOUTH_MOLUCCAS_city:0 "Ambon"
+ HUB_NAME_STATE_SOUTH_MOLUCCAS_port:0 "Tual"
+ HUB_NAME_STATE_SOUTH_MOLUCCAS_farm:0 "Masohi"
+ HUB_NAME_STATE_SOUTH_MOLUCCAS_mine:0 "Buru"
+ HUB_NAME_STATE_SOUTH_MOLUCCAS_wood:0 "Saumlaki"
+
     HUB_NAME_STATE_WESTERN_SUNDA_ISLANDS_farm: "Mataram"
     HUB_NAME_STATE_EASTERN_SUNDA_ISLANDS_wood: "Dili"

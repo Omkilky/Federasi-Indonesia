@@ -147,10 +147,6 @@ DIPLOMACY = {
 			type = currency_union
 		}
 		create_diplomatic_pact = {
-			country = c:DYK
-			type = currency_union
-		}
-		create_diplomatic_pact = {
 			country = c:YOG
 			type = currency_union
 		}
