@@ -22,25 +22,19 @@ JCI = {
 	pattern = "pattern_solid.tga"
 	color1 = "white"
 
-	# Canton merah-putih di kiri atas
+	# Loreng merah-putih (Gula Kelapa / Mataram)
 	colored_emblem = {
-		texture = "ce_canton.dds"
+		texture = "ce_stripes_07.dds"
 		color1 = "red"
 		color2 = "red"
 	}
-	colored_emblem = {
-		texture = "ce_bicolor_bottom.dds"
-		color1 = "white"
-		color2 = "white"
-		instance = { position = { 0.25 0.25 } scale = { 0.5 0.5 } }
-	}
 
-	# Keris hitam
+	# Keris hitam besar di tengah
 	colored_emblem = {
 		texture = "ce_crossed_kris_daggers_mataram.dds"
 		color1 = "black"
 		color2 = "black"
-		instance = { position = { 0.68 0.55 } scale = { 0.52 0.52 } }
+		instance = { position = { 0.5 0.5 } scale = { 0.72 0.72 } }
 	}
 }
 
@@ -58,31 +52,32 @@ SNN = {
 		texture = "ce_crescent_star_05.dds"
 		color1 = "white"
 		color2 = "white"
-		instance = { position = { 0.5 0.5 } scale = { 0.34 0.34 } }
+		instance = { position = { 0.5 0.5 } scale = { 0.52 0.52 } }
 	}
 }
 
 SCC = {
 	pattern = "pattern_solid.tga"
-	color1 = "black"
+	color1 = "red"
 
 	colored_emblem = {
 		texture = "ce_tricolor_horizontal.dds"
-		color1 = "red"
+		color1 = "black"
 		color2 = "yellow"
 	}
 
+	# Bulan sabit besar di tengah tanpa bintang
 	colored_emblem = {
-		texture = "ce_crescent_star_05.dds"
+		texture = "ce_crescent_large.dds"
 		color1 = "white"
 		color2 = "white"
-		instance = { position = { 0.5 0.5 } scale = { 0.34 0.34 } }
+		instance = { position = { 0.5 0.5 } scale = { 0.52 0.52 } }
 	}
 }
 
 SSC = {
 	pattern = "pattern_solid.tga"
-	color1 = "blue_dark"
+	color1 = "blue"
 
 	colored_emblem = {
 		texture = "ce_stripes_03_center.dds"
@@ -93,8 +88,8 @@ SSC = {
 	colored_emblem = {
 		texture = "ce_lotus.dds"
 		color1 = "white"
-		color2 = "white"
-		instance = { position = { 0.5 0.5 } scale = { 0.45 0.45 } }
+		color2 = "blue"
+		instance = { position = { 0.5 0.5 } scale = { 0.48 0.48 } }
 	}
 }
 
@@ -102,24 +97,27 @@ KLM = {
 	pattern = "pattern_solid.tga"
 	color1 = "green"
 
+	# Diagonal kuning saja
 	colored_emblem = {
-		texture = "ce_bend_dexter_fimbriated.dds"
-		color1 = "red"
+		texture = "ce_bend_dexter.dds"
+		color1 = "yellow"
 		color2 = "yellow"
 	}
 
+	# Perisai merah-putih lebih besar
 	colored_emblem = {
 		texture = "ce_coa_saf_shield.dds"
-		color1 = "yellow"
-		color2 = "black"
-		instance = { position = { 0.5 0.5 } scale = { 0.45 0.45 } }
+		color1 = "red"
+		color2 = "white"
+		instance = { position = { 0.5 0.5 } scale = { 0.62 0.62 } }
 	}
 
+	# Pedang hitam lebih besar
 	colored_emblem = {
-		texture = "ce_crossed_kris_daggers.dds"
-		color1 = "white"
-		color2 = "white"
-		instance = { position = { 0.5 0.5 } scale = { 0.32 0.32 } }
+		texture = "ce_sword_tulwar_bend.dds"
+		color1 = "black"
+		color2 = "black"
+		instance = { position = { 0.5 0.5 } scale = { 0.52 0.52 } }
 	}
 }
 
@@ -137,7 +135,7 @@ CLC = {
 		texture = "ce_crescent_star_05.dds"
 		color1 = "white"
 		color2 = "white"
-		instance = { position = { 0.5 0.5 } scale = { 0.34 0.34 } }
+		instance = { position = { 0.5 0.5 } scale = { 0.52 0.52 } }
 	}
 }
 
@@ -165,24 +163,31 @@ CMC = {
 		instance = { position = { 0.5 0.875 } scale = { 1.0 0.25 } }
 	}
 
+	# Pedang putih digeser ke atas
 	colored_emblem = {
 		texture = "ce_sword_tulwar_bend.dds"
-		color1 = "black"
-		color2 = "black"
-		instance = { position = { 0.5 0.5 } scale = { 0.55 0.55 } }
+		color1 = "white"
+		color2 = "white"
+		instance = { position = { 0.5 0.25 } scale = { 0.52 0.52 } }
 	}
 }
 
 NTT = {
-	pattern = "pattern_checkers_01.tga"
-	color1 = "black"
-	color2 = "white"
+	pattern = "pattern_solid.tga"
+	color1 = "white"
+
+	# Loreng hitam-putih
+	colored_emblem = {
+		texture = "ce_stripes_07.dds"
+		color1 = "black"
+		color2 = "black"
+	}
 
 	colored_emblem = {
 		texture = "ce_star_05.dds"
 		color1 = "yellow"
 		color2 = "yellow"
-		instance = { position = { 0.5 0.5 } scale = { 0.45 0.45 } }
+		instance = { position = { 0.5 0.5 } scale = { 0.50 0.50 } }
 	}
 }
 
@@ -196,12 +201,12 @@ WPA = {
 		color2 = "white"
 	}
 
-	# Bidang merah di tengah
+	# Bidang merah tepat di tengah
 	colored_emblem = {
 		texture = "ce_bicolor_left_third.dds"
 		color1 = "red"
 		color2 = "red"
-		instance = { position = { 0.67 0.5 } scale = { 1.0 1.0 } }
+		instance = { position = { 0.833 0.5 } scale = { 1.0 1.0 } }
 	}
 
 	colored_emblem = {
