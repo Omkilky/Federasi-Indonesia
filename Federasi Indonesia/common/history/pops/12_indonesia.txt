@@ -83,7 +83,7 @@
 		}
 	}
 	s:STATE_WEST_BORNEO = {
-		region_state:DYK = {
+		region_state:KLM = {
 			create_pop = {
 				culture = bornean
 				size = 1142143
@@ -104,23 +104,44 @@
 		}
 	}
 	s:STATE_EAST_BORNEO = {
-		region_state:DYK = {
+		region_state:KLM = {
 			create_pop = {
 				culture = bornean
-				size = 1725511
+				size = 1225511
 			}
 			create_pop = {
 				culture = dayak
-				size = 403901
+				size = 313901
 			}
 			create_pop = {
 				culture = dayak
 				religion = sunni
-				size = 149934
+				size = 109934
 			}
 			create_pop = {
 				culture = yue
-				size = 221913
+				size = 231913
+			}
+		}
+	}
+	s:STATE_SOUTH_BORNEO = {
+		region_state:KLM = {
+			create_pop = {
+				culture = bornean
+				size = 525511
+			}
+			create_pop = {
+				culture = dayak
+				size = 93901
+			}
+			create_pop = {
+				culture = dayak
+				religion = sunni
+				size = 49934
+			}
+			create_pop = {
+				culture = yue
+				size = 91913
 			}
 		}
 	}
@@ -157,7 +178,7 @@
 		}
 	}
 	s:STATE_EAST_JAVA = {
-		region_state:IDO = {
+		region_state:JEI = {
 			create_pop = {
 				culture = javan
 				size = 4879840
@@ -179,7 +200,7 @@
 		}
 	}
 	s:STATE_CENTRAL_JAVA = {
-		region_state:IDO = {
+		region_state:JCI = {
 			create_pop = {
 				culture = javan
 				size = 6385309
@@ -193,91 +214,174 @@
 				size = 221913
 			}
 		}
+	}
+	s:STATE_YOGYAKARTA = {
 		region_state:YOG = {
 			create_pop = {
 				culture = javan
-				size = 200000
+				size = 900000
 			}
 		}
 	}
-	s:STATE_NORTH_SUMATRA = {
-		region_state:IDO = {
+	s:STATE_RIAU = {
+		region_state:SCC = {
 			create_pop = {
 				culture = sumatran
-				size = 3851739
+				size = 2001739
 			}
 			create_pop = {
 				culture = dutch
-				size = 154735
+				size = 100735
 			}
 			create_pop = {
 				culture = batak
-				size = 444256
+				size = 244256
 			}
 			create_pop = {
 				culture = batak
 				religion = sunni
-				size = 199801
+				size = 99801
 			}
 			create_pop = {
 				culture = batak
 				religion = protestant
-				size = 125004
+				size = 65004
 			}
 			create_pop = {
 				culture = yue
-				size = 254635
+				size = 154635
+			}
+		}
+	}
+		s:STATE_PADANG = {
+		region_state:SCC = {
+			create_pop = {
+				culture = sumatran
+				size = 1851739
+			}
+			create_pop = {
+				culture = dutch
+				size = 54735
+			}
+			create_pop = {
+				culture = batak
+				size = 244256
+			}
+			create_pop = {
+				culture = batak
+				religion = sunni
+				size = 99801
+			}
+			create_pop = {
+				culture = batak
+				religion = protestant
+				size = 65004
+			}
+			create_pop = {
+				culture = yue
+				size = 104635
 			}
 		}
 	}
 	s:STATE_SOUTH_SUMATRA = {
-		region_state:IDO = {
+		region_state:SSC = {
 			create_pop = {
 				culture = sumatran
-				size = 4191792
+				size = 3191792
 			}
 			create_pop = {
 				culture = dutch
-				size = 254540
+				size = 104540
 			}
 			create_pop = {
 				culture = batak
-				size = 356125
+				size = 156125
 			}
 			create_pop = {
 				culture = batak
 				religion = sunni
-				size = 150038
+				size = 70038
 			}
 			create_pop = {
 				culture = batak
 				religion = protestant
-				size = 31165
+				size = 21165
 			}
 			create_pop = {
 				culture = yue
-				size = 173266
+				size = 93266
 			}
 		}
 	}
-	s:STATE_ACEH = {
-		region_state:IDO = {
+	s:STATE_LAMPUNG = {
+		region_state:SSC = {
 			create_pop = {
 				culture = sumatran
-				size = 3116614
+				size = 1191792
 			}
 			create_pop = {
-				culture = yue
-				size = 875397
+				culture = dutch
+				size = 224540
 			}
 			create_pop = {
 				culture = batak
-				size = 244349
+				size = 196125
 			}
 			create_pop = {
 				culture = batak
 				religion = sunni
-				size = 134990
+				size = 70038
+			}
+			create_pop = {
+				culture = batak
+				religion = protestant
+				size = 16165
+			}
+			create_pop = {
+				culture = yue
+				size = 98266
+			}
+		}
+	}
+	s:STATE_ACEH = {
+		region_state:SNN = {
+			create_pop = {
+				culture = sumatran
+				size = 1616614
+			}
+			create_pop = {
+				culture = yue
+				size = 475397
+			}
+			create_pop = {
+				culture = batak
+				size = 124349
+			}
+			create_pop = {
+				culture = batak
+				religion = sunni
+				size = 74990
+			}
+		}
+	}
+	s:STATE_NORTH_SUMATRA = {
+		region_state:SNN = {
+			create_pop = {
+				culture = sumatran
+				size = 1616614
+			}
+			create_pop = {
+				culture = yue
+				size = 475397
+			}
+			create_pop = {
+				culture = batak
+				size = 124349
+			}
+			create_pop = {
+				culture = batak
+				religion = sunni
+				size = 74990
 			}
 		}
 	}
@@ -297,7 +401,7 @@
 		region_state:NET = {
 			create_pop = {
 				culture = west_papuan
-				size = 1o60147
+				size = 1060147
 			}
 			create_pop = {
 				culture = moluccan
@@ -309,8 +413,8 @@
 			}
 		}
 	}
-	s:STATE_MOLUCCAS = {
-		region_state:EID = {
+	s:STATE_NORTH_MOLUCCAS = {
+		region_state:CMC = {
 			create_pop = {
 				culture = moluccan
 				size = 494863
@@ -330,15 +434,48 @@
 			}
 		}
 	}
-	s:STATE_CELEBES = {
-		region_state:EID = {
+	s:STATE_SOUTH_MOLUCCAS = {
+		region_state:CMC = {
 			create_pop = {
 				culture = moluccan
-				size = 4438101
+				size = 494863
+			}
+			create_pop = {
+				culture = dutch
+				size = 6025
 			}
 			create_pop = {
 				culture = melanesian
-				size = 746755
+				size = 236122
+			}
+			create_pop = {
+				culture = moluccan
+				religion = protestant
+				size = 26485
+			}
+		}
+	}
+	s:STATE_NORTH_CELEBES = {
+		region_state:CLC = {
+			create_pop = {
+				culture = moluccan
+				size = 2038101
+			}
+			create_pop = {
+				culture = melanesian
+				size = 396755
+			}
+		}
+	}
+	s:STATE_SOUTH_CELEBES = {
+		region_state:CLC = {
+			create_pop = {
+				culture = moluccan
+				size = 2438101
+			}
+			create_pop = {
+				culture = melanesian
+				size = 346755
 			}
 		}
 	}
@@ -360,20 +497,20 @@
 			}
 		}
 	}
-	s:STATE_SUNDA_ISLANDS = {
-		region_state:EID = {
+	s:STATE_EASTERN_SUNDA_ISLANDS = {
+		region_state:NTT = {
 			create_pop = {
 				culture = balinese
 				religion = hindu
-				size = 1875260
+				size = 400260
 			}
 			create_pop = {
 				culture = balinese
-				size = 625908
+				size = 5908
 			}
 			create_pop = {
 				culture = moluccan
-				size = 1407150
+				size = 607150
 			}
 		}
 		region_state:POR = {
@@ -399,6 +536,40 @@
 				culture = moluccan
 				religion = catholic
 				size = 28391
+			}
+		}
+	}
+	s:STATE_WESTERN_SUNDA_ISLANDS = {
+		region_state:NTT = {
+			create_pop = {
+				culture = balinese
+				religion = hindu
+				size = 400260
+			}
+			create_pop = {
+				culture = balinese
+				size = 200000
+			}
+			create_pop = {
+				culture = moluccan
+				size = 607150
+			}
+		}
+	}
+	s:STATE_BALI = {
+		region_state:NTT = {
+			create_pop = {
+				culture = balinese
+				religion = hindu
+				size = 1075260
+			}
+			create_pop = {
+				culture = balinese
+				size = 400000
+			}
+			create_pop = {
+				culture = moluccan
+				size = 207150
 			}
 		}
 	}

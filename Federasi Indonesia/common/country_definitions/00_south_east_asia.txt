@@ -239,6 +239,39 @@ IDO = {
 	cultures = { indonesian balinese batak bornean dayak javan moluccan sumatran }
 	capital = STATE_JAKARTA
 }
+# Nusa tenggara
+NTT = {
+	color = { 66 129 97 }
+
+	country_type = recognized
+
+	tier = principality
+
+	cultures = { balinese moluccan }
+	capital = STATE_WESTERN_SUNDA_ISLANDS
+}
+# Sulawesi
+CLC = {
+	color = { 26 109 57 }
+
+	country_type = recognized
+
+	tier = principality
+
+	cultures = { moluccan }
+	capital = STATE_SOUTH_CELEBES
+}
+
+CMC = {
+	color = { 36 99 67 }
+
+	country_type = recognized
+
+	tier = principality
+
+	cultures = { moluccan }
+	capital = STATE_NORTH_MOLUCCAS
+}
 
 # Kalimantan
 KLM = {
@@ -246,7 +279,7 @@ KLM = {
 	
 	country_type = recognized
 	
-	tier = kingdom
+	tier = principality
 	
 	cultures = { kalimantan bornean dayak }
 	
@@ -276,6 +309,7 @@ ACE = {
 	is_named_from_capital = yes
 }
 
+
 # Yogyakarta
 YOG = {
 	color = { 201  28  54 }
@@ -285,7 +319,27 @@ YOG = {
 	tier = principality
 
 	cultures = { javan }
+	capital = STATE_YOGYAKARTA
+}
+
+JCI = {
+	color = { 21  196  68 }
+
+	country_type = recognized
+
+	tier = principality
+
+	cultures = { javan }
 	capital = STATE_CENTRAL_JAVA
+}
+
+JEI = {
+	color = { 73  152  76 }
+
+	country_type = principality
+
+	cultures = { javan }
+	capital = STATE_EAST_JAVA
 }
 
 # Sumatra
@@ -321,6 +375,39 @@ BAL = {
 	
 	cultures = { balinese moluccan }
 	capital = STATE_SUNDA_ISLANDS
+}
+
+SNN = {
+	color = { 73  152  76 }
+
+	country_type = recognized
+
+	tier = principality
+
+	capital = STATE_ACEH 
+	cultures = { sumatran batak }
+}
+
+SCC = {
+	color = { 201  97  74 }
+
+	country_type = recognized
+
+	tier = principality
+
+	capital = STATE_RIAU
+	cultures = { sumatran batak }
+}
+
+SSC =  {
+	capital = { 164 217 127 }
+	
+	tier = principality
+
+	capital = STATE_LAMPUNG
+
+	capital = STATE_LAMPUNG
+	cultures = { sumatran batak }
 }
 
 # East Timor

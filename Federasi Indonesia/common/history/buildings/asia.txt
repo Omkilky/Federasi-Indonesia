@@ -213,6 +213,62 @@ BUILDINGS = {
 			effect_starting_extra_military = yes
 		}
 	}
+	c:NTT = {
+		every_scope_state = { limit = { state_has_sufficient_population = yes }
+			effect_starting_buildings_large_agricultural = yes
+			effect_starting_buildings_1 = yes
+			effect_starting_extra_military = yes
+		}
+	}
+	c:CLC = {
+		every_scope_state = { limit = { state_has_sufficient_population = yes }
+			effect_starting_buildings_large_agricultural = yes
+			effect_starting_buildings_1 = yes
+			effect_starting_extra_military = yes
+		}
+	}
+	c:CMC = {
+		every_scope_state = { limit = { state_has_sufficient_population = yes }
+			effect_starting_buildings_large_agricultural = yes
+			effect_starting_buildings_1 = yes
+			effect_starting_extra_military = yes
+		}
+	}
+	c:SNN = {
+		every_scope_state = { limit = { state_has_sufficient_population = yes }
+			effect_starting_buildings_large_agricultural = yes
+			effect_starting_buildings_1 = yes
+			effect_starting_extra_military = yes
+		}
+	}
+	c:SCC = {
+		every_scope_state = { limit = { state_has_sufficient_population = yes }
+			effect_starting_buildings_large_agricultural = yes
+			effect_starting_buildings_1 = yes
+			effect_starting_extra_military = yes
+		}
+	}
+	c:SSC = {
+		every_scope_state = { limit = { state_has_sufficient_population = yes }
+			effect_starting_buildings_large_agricultural = yes
+			effect_starting_buildings_1 = yes
+			effect_starting_extra_military = yes
+		}
+	}
+	c:JEI = {
+		every_scope_state = { limit = { state_has_sufficient_population = yes }
+			effect_starting_buildings_large_agricultural = yes
+			effect_starting_buildings_1 = yes
+			effect_starting_extra_military = yes
+		}
+	}
+	c:JCI = {
+		every_scope_state = { limit = { state_has_sufficient_population = yes }
+			effect_starting_buildings_large_agricultural = yes
+			effect_starting_buildings_1 = yes
+			effect_starting_extra_military = yes
+		}
+	}
 	s:STATE_JAKARTA ={
 			region_state:IDO={
 				create_building={
@@ -234,7 +290,7 @@ BUILDINGS = {
 		}
 	}
 	
-	c:DYK = {
+	c:KLM = {
 		every_scope_state = { limit = { state_has_sufficient_population = yes }
 			effect_starting_buildings_large_agricultural = yes
 			effect_starting_buildings_1 = yes
@@ -243,7 +299,7 @@ BUILDINGS = {
 	
 	c:YOG = {
 		every_scope_state = { limit = { state_has_sufficient_population = yes }
-			effect_starting_buildings_1 = yes
+			effect_starting_buildings_2 = yes
 		}
 	}
 	
