@@ -20,7 +20,7 @@ je_indo_west_papua = {
 					has_modifier = indo_wp_trikora_mobilization
 					NOT = { has_global_variable = indo_wp_trikora_ultimatum_sent }
 					scope:journal_entry ?= {
-						"scripted_bar_progress(indo_west_papua_progress_bar)" <= 20
+						"scripted_bar_progress(indo_west_papua_progress_bar)" >= 80
 					}
 				}
 				set_global_variable = indo_wp_trikora_ultimatum_sent
@@ -34,7 +34,7 @@ je_indo_west_papua = {
 	complete = {
 		OR = {
 			scope:journal_entry ?= {
-				"scripted_bar_progress(indo_west_papua_progress_bar)" <= 0
+				"scripted_bar_progress(indo_west_papua_progress_bar)" >= 100
 			}
 			AND = {
 				c:IDO ?= {
@@ -58,7 +58,7 @@ je_indo_west_papua = {
 
 	fail = {
 		scope:journal_entry ?= {
-			"scripted_bar_progress(indo_west_papua_progress_bar)" >= 100
+			"scripted_bar_progress(indo_west_papua_progress_bar)" <= 0
 		}
 	}
 

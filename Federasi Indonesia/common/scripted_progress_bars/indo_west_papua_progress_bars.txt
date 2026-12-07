@@ -10,7 +10,7 @@ indo_west_papua_progress_bar = {
 	marker = yes
 
 	monthly_progress = {
-		# Indonesia pulls left (-)
+		# Indonesia pulls right (+)
 		if = {
 			limit = {
 				c:IDO ?= {
@@ -20,7 +20,7 @@ indo_west_papua_progress_bar = {
 			}
 			add = {
 				desc = "indo_wp_drift_unga"
-				value = -1
+				value = 1
 			}
 		}
 		if = {
@@ -33,7 +33,7 @@ indo_west_papua_progress_bar = {
 			}
 			add = {
 				desc = "indo_wp_drift_usa_sympathy"
-				value = -1
+				value = 1
 			}
 		}
 		if = {
@@ -65,7 +65,7 @@ indo_west_papua_progress_bar = {
 			}
 			add = {
 				desc = "indo_wp_drift_papua_turmoil"
-				value = -1
+				value = 1
 			}
 		}
 		if = {
@@ -76,11 +76,11 @@ indo_west_papua_progress_bar = {
 			}
 			add = {
 				desc = "indo_wp_drift_trikora"
-				value = -2
+				value = 2
 			}
 		}
 
-		# Netherlands pulls right (+)
+		# Netherlands pulls left (-)
 		if = {
 			limit = {
 				exists = c:NET
@@ -93,7 +93,7 @@ indo_west_papua_progress_bar = {
 			}
 			add = {
 				desc = "indo_wp_drift_nato_support"
-				value = 1
+				value = -1
 			}
 		}
 	}

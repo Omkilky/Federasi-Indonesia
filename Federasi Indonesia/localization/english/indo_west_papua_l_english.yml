@@ -3,8 +3,8 @@
  je_indo_west_papua:0 "The West Papua Dispute"
  je_indo_west_papua_reason:0 "The 1949 Round Table Conference postponed the political status of West New Guinea for one year. With the deadline expired, the Federal Republic of Indonesia and the Kingdom of the Netherlands now vie for control over West Papua through diplomacy, international pressure, and confrontation."
  indo_west_papua_progress_bar_name:0 "West Papua Leverage"
- indo_west_papua_progress_bar_left_desc:0 "Indonesian Leverage (0 = Transfer to Indonesia)"
- indo_west_papua_progress_bar_right_desc:0 "Dutch Leverage (100 = Dutch Mandate)"
+ indo_west_papua_progress_bar_left_desc:0 "Netherlands (0)"
+ indo_west_papua_progress_bar_right_desc:0 "Indonesia (100)"
 
  # Monthly Drift
  indo_wp_drift_unga:0 "Indonesian UNGA Membership"
@@ -21,7 +21,14 @@
  je_indo_wp_nationalize_dutch_button:0 "Nationalize & Boycott Dutch Assets"
  je_indo_wp_nationalize_dutch_button_desc:0 "Seize Dutch economic interests across the federation to force concessions on West Papua, reducing building nationalization costs by 35% for 24 months."
  je_indo_wp_trikora_button:0 "Declare Operation Trikora"
- je_indo_wp_trikora_button_desc:0 "Mobilize the armed forces for the liberation of West Papua, accelerating pressure and unlocking a final ultimatum when leverage reaches 20 or lower."
+ je_indo_wp_trikora_button_desc:0 "Mobilize the armed forces for the liberation of West Papua, accelerating pressure (+2/month) and unlocking a final ultimatum when leverage reaches 80 or higher."
+
+ # Custom Tooltips
+ je_indo_wp_lobby_cd_tt:0 "Has not lobbied the UN & Washington within the last 12 months"
+ je_indo_wp_talks_cd_tt:0 "Has not proposed bilateral negotiations within the last 18 months"
+ je_indo_wp_talks_rejected_tt:0 "The Netherlands has previously rejected bilateral negotiations"
+ je_net_wp_admin_cd_tt:0 "Has not expanded Papua administration within the last 24 months"
+ je_net_wp_lobby_cd_tt:0 "Has not lobbied Western allies within the last 24 months"
 
  # Netherlands Buttons
  je_net_wp_admin_button:0 "Strengthen Papua Administration"
@@ -63,3 +70,11 @@
  indo_west_papua.5.t:0 "Autonomous West Papua Established"
  indo_west_papua.5.d:0 "Having consolidated international backing and local administration, the Netherlands has formally established West Papua as an autonomous mandate under Dutch protection."
  indo_west_papua.5.a:0 "A new administration takes shape in Hollandia."
+
+ indo_west_papua.6.t:0 "The Hague Agrees to Negotiations"
+ indo_west_papua.6.d:0 "The Dutch government has responded positively to Jakarta's proposal to reopen bilateral talks on the future of West New Guinea."
+ indo_west_papua.6.a:0 "A welcome step toward peaceful resolution."
+
+ indo_west_papua.7.t:0 "The Hague Rejects Negotiations"
+ indo_west_papua.7.d:0 "The Dutch government has flatly rejected Indonesia's invitation to resume bilateral talks, insisting that West New Guinea remains under Dutch sovereignty. Public outrage surges across the Federation."
+ indo_west_papua.7.a:0 "If diplomacy fails, we will prepare for confrontation!"
