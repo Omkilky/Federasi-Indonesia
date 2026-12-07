@@ -1,0 +1,68 @@
+je_indo_federal_states = {
+	icon = "gfx/interface/icons/lens_toolbar_icons/da_appoint_subject_ruler.dds"
+	group = je_group_political_organs
+
+	is_shown_when_inactive = {
+		c:IDO ?= this
+	}
+
+	possible = {
+		c:IDO ?= this
+		has_law_or_variant = law_type:law_federal_state
+		any_subject_or_below = {
+			is_subject_type = subject_type_special_administrative_region
+		}
+	}
+
+	status_desc = {
+		first_valid = {
+			triggered_desc = {
+				desc = je_indo_federal_states_status
+				trigger = { always = yes }
+			}
+		}
+	}
+
+	immediate = {
+		set_variable = { name = indo_federal_states_count value = 0 }
+		set_variable = { name = indo_federal_avg_liberty_desire value = 0 }
+		every_subject_or_below = {
+			limit = { is_subject_type = subject_type_special_administrative_region }
+			c:IDO = {
+				change_variable = { name = indo_federal_states_count add = 1 }
+				change_variable = { name = indo_federal_avg_liberty_desire add = prev.liberty_desire }
+			}
+		}
+		if = {
+			limit = { var:indo_federal_states_count > 0 }
+			change_variable = { name = indo_federal_avg_liberty_desire divide = var:indo_federal_states_count }
+		}
+	}
+
+	on_monthly_pulse = {
+		effect = {
+			set_variable = { name = indo_federal_states_count value = 0 }
+			set_variable = { name = indo_federal_avg_liberty_desire value = 0 }
+			every_subject_or_below = {
+				limit = { is_subject_type = subject_type_special_administrative_region }
+				c:IDO = {
+					change_variable = { name = indo_federal_states_count add = 1 }
+					change_variable = { name = indo_federal_avg_liberty_desire add = prev.liberty_desire }
+				}
+			}
+			if = {
+				limit = { var:indo_federal_states_count > 0 }
+				change_variable = { name = indo_federal_avg_liberty_desire divide = var:indo_federal_states_count }
+			}
+		}
+	}
+
+	complete = {
+		NOT = { has_law_or_variant = law_type:law_federal_state }
+	}
+
+	weight = 100
+	should_be_pinned_by_default = no
+	transferable = no
+	progressbar = no
+}

@@ -334,9 +334,11 @@ JCI = {
 }
 
 JEI = {
-	color = { 73  152  76 }
+	color = { 42  168  135 }
 
-	country_type = principality
+	country_type = recognized
+
+	tier = principality
 
 	cultures = { javan }
 	capital = STATE_EAST_JAVA

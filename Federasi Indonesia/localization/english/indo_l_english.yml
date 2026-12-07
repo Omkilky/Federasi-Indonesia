@@ -106,3 +106,8 @@
  indo_agitators.1.dd:0 "Invite Buya Hamka (Human Rights - Devout)"
  indo_agitators.1.e:0 "Invite Ki Hajar Dewantara (Human Rights - Intelligentsia)"
  indo_agitators.1.f:0 "Not right now."
+
+ # Federal States JE (United States of Indonesia)
+ je_indo_federal_states:0 "Constituent States of the Federation"
+ je_indo_federal_states_reason:0 "Under the 1949 Constitution of the United States of Indonesia, the Republic is organized as a federation of autonomous constituent states (Negara Bagian) and special autonomous regions. Maintaining their loyalty and cohesion is vital to holding the Federation together."
+ je_indo_federal_states_status:0 "Active Constituent States: [GetPlayer.MakeScope.Var('indo_federal_states_count').GetValue|0]\nAverage Liberty Desire: [GetPlayer.MakeScope.Var('indo_federal_avg_liberty_desire').GetValue|1]"

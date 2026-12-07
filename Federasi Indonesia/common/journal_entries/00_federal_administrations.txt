@@ -1,0 +1,196 @@
+je_federal_administration = {
+	icon = "gfx/interface/icons/lens_toolbar_icons/da_appoint_subject_ruler.dds"
+
+	group = je_group_political_organs
+
+	is_shown_when_inactive = {
+		
+	}
+
+	possible = {
+		
+		has_law_or_variant = law_type:law_federal_state
+		NOT = { c:IDO ?= this }
+		#is_a_democracy = yes
+		
+		#is_at_war = no
+		
+		hidden_trigger = { NOT = { has_variable = block_constitutional_monarchy_generation } }
+		
+		any_scope_state = {
+			is_incorporated = yes
+			count > 1
+		}
+		
+	}
+
+	immediate = {
+		
+		#Generate representatives
+		if = {
+			limit = { NOT = { has_variable = block_representative_generation } }
+			hidden_effect = { generate_representatives_for_country_federal = yes }
+		}
+		
+	}
+	
+	outcome = {
+		conclusion_desc = je_standard_failure_conclusion_desc
+		flags = { hidden invalid_outcome }
+		trigger = {
+			NAND = {
+				has_law_or_variant = law_type:law_federal_state
+		NOT = { c:IDO ?= this } 
+				#is_a_democracy = yes
+				any_scope_state = {
+					is_incorporated = yes
+					count > 1
+				}
+			}
+		}
+		effect = {
+		
+			#Remove all representatives
+			hidden_effect = { 
+				every_scope_character = {
+					limit = { has_role = character_role_representative }
+					remove_character_role = character_role_representative
+				}
+			}
+			
+			#Clear variables
+			remove_variable = representatives_quota
+			remove_variable = representatives_count
+			remove_variable = representative_state
+			remove_variable = federal_state_disobedience
+			remove_variable = federal_state_disobedience_display
+		
+		}
+	}
+	
+	outcome = {
+		header = je_standard_failure_header
+		effect_header = je_standard_on_effect_character_list_header
+		conclusion_desc = je_standard_failure_conclusion_desc
+		color = "blue_negative"
+		trigger = {
+			hidden_trigger = { always = no }
+		}
+		effect = {
+			if = {
+				limit = {
+					is_a_federation_of_cultures = yes
+					is_a_communist_government = yes
+				}
+				every_scope_character = {
+					limit = {
+						has_role = character_role_representative
+					}
+					save_scope_as = representative_character
+					custom_tooltip = SSR_representative_character_label.tt
+				}
+			}
+			else_if = {
+				limit = {
+					is_a_federation_of_cultures = yes
+				}
+				every_scope_character = {
+					limit = {
+						has_role = character_role_representative
+					}
+					save_scope_as = representative_character
+					custom_tooltip = representative_character_label.tt
+				}
+			}
+			else = {
+				every_scope_character = {
+					limit = {
+						has_role = character_role_representative
+					}
+					save_scope_as = representative_character
+					custom_tooltip = federal_representative_character_label.tt
+				}
+			}
+		}
+	}
+	
+	on_monthly_pulse = {
+	
+		random_events = {
+			2 = 0
+			1 = warlord_state_system.3
+		}
+		
+		effect = {
+			
+			#Calculate Devolved State Disobedience
+			set_variable = {
+				name = federal_state_disobedience
+				value = 0
+			}
+			every_scope_character = {
+				limit = { has_role = character_role_representative }
+				save_scope_as = THIS_character
+				owner ?= {
+					change_variable = {
+						name = federal_state_disobedience
+						add = scope:THIS_character.loyalty
+					}
+				}
+			}
+			change_variable = {
+				name = federal_state_disobedience
+				divide = 100
+			}
+			change_variable = {
+				name = federal_state_disobedience
+				divide = var:representatives_count
+			}
+			change_variable = {
+				name = federal_state_disobedience
+				subtract = 1
+			}
+			change_variable = {
+				name = federal_state_disobedience
+				multiply = -1
+			}
+			set_variable = {
+				name = federal_state_disobedience_display
+				value = var:federal_state_disobedience
+			}
+			change_variable = {
+				name = federal_state_disobedience_display
+				multiply = 100
+			}
+			
+		}
+		
+	}
+	
+	on_yearly_pulse = {
+	
+		effect = {
+			
+			generate_representatives_for_country_federal = yes
+			
+		}
+		
+	}
+	
+	# zero or more blocks, each applying a static modifier while the Journal Entry is active with its effects multiplied by a script value
+	scaling_modifiers_while_active = {
+		modifier = federal_state_system
+		value = {
+			value = var:federal_state_disobedience
+			min = 0
+		}
+	}
+
+	weight = 50
+
+	should_be_pinned_by_default_uninvolved_or_context = no
+
+	transferable = no
+
+	progressbar = no
+}
