@@ -400,11 +400,11 @@ SCC = {
 }
 
 SSC =  {
-	capital = { 164 217 127 }
-	
-	tier = principality
+	color = { 164 217 127 }
 
-	capital = STATE_LAMPUNG
+	country_type = recognized
+
+	tier = principality
 
 	capital = STATE_LAMPUNG
 	cultures = { sumatran batak }
