@@ -684,6 +684,12 @@
 				size = 1604
 			}
 		}
+		region_state:CMC = {
+			create_pop = {
+				culture = micronesian
+				size = 12500
+			}
+		}
 	}
 	s:STATE_SOLOMON_ISLANDS = {
 		region_state:GBR = {

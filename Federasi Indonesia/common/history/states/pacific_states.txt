@@ -260,7 +260,7 @@ STATES = {
 			}
 		}
 		create_state = {
-			country = c:USA
+			country = c:CMC
 			state_type = unincorporated
 			owned_provinces = { 
 				x6e4206
