@@ -361,8 +361,18 @@
 
  indo_rebellions.2.t:0 "The Andi Azis Uprising in Makassar"
  indo_rebellions.2.d:0 "Former KNIL Captain Andi Azis and his troops have seized Makassar, protesting the deployment of federal APRIS forces and rising central pressure on Sulawesi."
- indo_rebellions.2.a:0 "Issue a 4x24-hour ultimatum and restore order."
- indo_rebellions.2.b:0 "Negotiate a temporary stand-down with Makassar."
+ indo_rebellions.2.a:0 "Back Andi Azis to resist central troop deployment!"
+ indo_rebellions.2.b:0 "Restrain the rebels and calm tensions with Jakarta."
+
+ indo_rebellions.21.t:0 "Andi Azis Seizes Makassar"
+ indo_rebellions.21.d:0 "Captain Andi Azis has launched an armed uprising in Makassar against federal APRIS troops in Sulawesi."
+ indo_rebellions.21.a:0 "Issue a 4x24-hour ultimatum and restore order."
+ indo_rebellions.21.b:0 "Negotiate a temporary stand-down with Makassar."
+
+ indo_rebellions.10.t:0 "Westerling's APRA Plot in Bandung"
+ indo_rebellions.10.d:0 "Reports from Bandung reveal that Raymond Westerling's APRA has launched a raid, with rumors linking federalist circles in Kalimantan to the conspiracy."
+ indo_rebellions.10.a:0 "Distance Kalimantan from Westerling's coup attempt."
+ indo_rebellions.10.b:0 "Covertly sympathize with federalist demands."
 
  indo_rebellions.3.t:0 "The South Maluku Separatist Crisis"
  indo_rebellions.3.d:0 "With tensions boiling in Ambon, Chris Soumokil and hardline factions are pressuring the Maluku government to proclaim an independent Republic of South Maluku (RMS)."
@@ -382,6 +392,15 @@
  indo_rebellions.6.d:0 "Dissatisfied with heavy central taxation and restricted autonomy, regional military and civilian councils in Sumatra and Sulawesi have issued an ultimatum demanding broad fiscal decentralization."
  indo_rebellions.6.a:0 "Mobilize the armed forces to assert central authority."
  indo_rebellions.6.b:0 "Grant autonomy and decentralize fiscal authority."
+
+ indo_rebellions.51.t:0 "Darul Islam Activity in the Region"
+ indo_rebellions.51.d:0 "Religious and regionalist unrest has sparked Darul Islam mobilization within our borders."
+ indo_rebellions.51.a:0 "Contain the unrest locally."
+
+ indo_rebellions.61.t:0 "The PRRI / Permesta Ultimatum"
+ indo_rebellions.61.d:0 "Regional councils in Sumatra and Sulawesi have rallied behind demands for broad fiscal decentralization and greater regional autonomy from Jakarta."
+ indo_rebellions.61.a:0 "Press Jakarta for greater regional autonomy."
+
 
 
 

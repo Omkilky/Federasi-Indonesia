@@ -6,8 +6,14 @@ je_indo_internal_security = {
 	scripted_button = je_indo_conciliate_regions_button
 
 	possible = {
-		c:IDO ?= this
 		game_date >= 1950.1.1
+		OR = {
+			c:IDO ?= this
+			AND = {
+				is_subject_of = c:IDO
+				is_subject_type = subject_type_special_administrative_region
+			}
+		}
 	}
 
 	complete = {

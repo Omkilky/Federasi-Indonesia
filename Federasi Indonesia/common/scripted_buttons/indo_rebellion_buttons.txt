@@ -33,7 +33,13 @@ je_indo_conciliate_regions_button = {
 	desc = "je_indo_conciliate_regions_button_desc"
 
 	visible = {
-		c:IDO ?= this
+		OR = {
+			c:IDO ?= this
+			AND = {
+				is_subject_of = c:IDO
+				is_subject_type = subject_type_special_administrative_region
+			}
+		}
 		NOT = { has_variable = indo_ditii_conciliated }
 	}
 
@@ -51,10 +57,17 @@ je_indo_conciliate_regions_button = {
 		set_variable = { name = indo_conciliate_cd months = 24 }
 		set_variable = indo_ditii_conciliated
 		add_modifier = { name = indo_wp_lobby_cost months = 6 }
-		every_subject_or_below = {
-			limit = { is_subject_type = subject_type_special_administrative_region }
+		if = {
+			limit = { c:IDO ?= this }
+			every_subject_or_below = {
+				limit = { is_subject_type = subject_type_special_administrative_region }
+				add_liberty_desire = -8
+				c:IDO = { change_relations = { country = prev value = 10 } }
+			}
+		}
+		else = {
 			add_liberty_desire = -8
-			c:IDO = { change_relations = { country = prev value = 10 } }
+			c:IDO ?= { change_relations = { country = root value = 10 } }
 		}
 	}
 }

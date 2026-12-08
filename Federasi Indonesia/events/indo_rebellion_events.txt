@@ -35,6 +35,12 @@ indo_rebellions.1 = {
 
 	immediate = {
 		set_variable = indo_apra_happened
+		c:KLM ?= {
+			if = {
+				limit = { is_ai = no }
+				trigger_event = { id = indo_rebellions.10 popup = yes }
+			}
+		}
 	}
 
 	option = {
@@ -61,7 +67,7 @@ indo_rebellions.1 = {
 	}
 }
 
-# 2. Andi Azis Uprising in Makassar (Apr 1950+)
+# 2. Andi Azis Uprising in Makassar (Triggers on CLC first, notifies IDO)
 # Preventable by keeping CLC liberty_desire < 30, relations >= 25, and no tax hike / autonomy penalty
 indo_rebellions.2 = {
 	type = country_event
@@ -77,45 +83,73 @@ indo_rebellions.2 = {
 	duration = 1
 
 	trigger = {
-		c:IDO ?= this
+		c:CLC ?= this
 		game_date >= 1950.4.5
 		game_date < 1952.1.1
-		NOT = { has_variable = indo_andi_azis_happened }
-		c:CLC ?= {
-			is_subject_of = c:IDO
-			is_subject_type = subject_type_special_administrative_region
-			OR = {
-				liberty_desire >= 30
-				relations:c:IDO < 25
-				has_modifier = indo_federal_tax_hike_mod
-				has_modifier = indo_federal_autonomy_penalty_mod
-			}
+		NOT = { has_global_variable = indo_andi_azis_happened }
+		is_subject_of = c:IDO
+		is_subject_type = subject_type_special_administrative_region
+		OR = {
+			liberty_desire >= 30
+			relations:c:IDO < 25
+			has_modifier = indo_federal_tax_hike_mod
+			has_modifier = indo_federal_autonomy_penalty_mod
 		}
 	}
 
 	immediate = {
-		set_variable = indo_andi_azis_happened
+		set_global_variable = indo_andi_azis_happened
 	}
 
 	option = {
 		name = indo_rebellions.2.a
 		default_option = yes
-		c:CLC ?= {
-			add_liberty_desire = -15
-			s:STATE_SOUTH_CELEBES = {
-				every_scope_state = {
-					limit = { owner = { this = c:CLC } }
-					add_radicals_in_state = { value = 0.08 }
-				}
+		add_liberty_desire = 15
+		s:STATE_SOUTH_CELEBES = {
+			every_scope_state = {
+				limit = { owner = { this = c:CLC } }
+				add_radicals_in_state = { value = 0.08 }
 			}
 		}
-		add_modifier = { name = indo_wp_lobby_cost months = 6 }
+		c:IDO ?= {
+			trigger_event = { id = indo_rebellions.21 popup = yes }
+		}
+		ai_chance = { base = 70 }
 	}
 
 	option = {
 		name = indo_rebellions.2.b
+		add_liberty_desire = -10
+		c:IDO ?= { change_relations = { country = c:CLC value = 10 } }
+		ai_chance = { base = 30 }
+	}
+}
+
+# 21. IDO Response to Andi Azis Uprising
+indo_rebellions.21 = {
+	type = country_event
+	placement = root
+
+	title = indo_rebellions.21.t
+	desc = indo_rebellions.21.d
+
+	event_image = { texture = "unspecific_military_parade" }
+	icon = "gfx/interface/icons/event_icons/event_military.dds"
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	duration = 1
+
+	option = {
+		name = indo_rebellions.21.a
+		default_option = yes
+		c:CLC ?= { add_liberty_desire = -15 }
+		add_modifier = { name = indo_wp_lobby_cost months = 6 }
+	}
+
+	option = {
+		name = indo_rebellions.21.b
 		c:CLC ?= {
-			add_liberty_desire = 15
+			add_liberty_desire = 10
 			c:IDO = { change_relations = { country = prev value = 10 } }
 		}
 	}
@@ -253,6 +287,18 @@ indo_rebellions.5 = {
 
 	immediate = {
 		set_variable = indo_ditii_happened
+		c:SNN ?= {
+			if = {
+				limit = { is_ai = no }
+				trigger_event = { id = indo_rebellions.51 popup = yes }
+			}
+		}
+		c:CLC ?= {
+			if = {
+				limit = { is_ai = no }
+				trigger_event = { id = indo_rebellions.51 popup = yes }
+			}
+		}
 	}
 
 	option = {
@@ -316,6 +362,13 @@ indo_rebellions.6 = {
 
 	immediate = {
 		set_variable = indo_prri_happened
+		every_subject_or_below = {
+			limit = {
+				is_ai = no
+				OR = { c:SCC ?= this c:SNN ?= this c:CLC ?= this }
+			}
+			trigger_event = { id = indo_rebellions.61 popup = yes }
+		}
 	}
 
 	option = {
@@ -339,3 +392,76 @@ indo_rebellions.6 = {
 		}
 	}
 }
+
+# 10. KLM Player Notification: APRA Plot
+indo_rebellions.10 = {
+	type = country_event
+	placement = root
+
+	title = indo_rebellions.10.t
+	desc = indo_rebellions.10.d
+
+	event_image = { texture = "unspecific_military_parade" }
+	icon = "gfx/interface/icons/event_icons/event_military.dds"
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	duration = 1
+
+	option = {
+		name = indo_rebellions.10.a
+		default_option = yes
+		add_liberty_desire = -5
+		c:IDO ?= { change_relations = { country = c:KLM value = 10 } }
+	}
+
+	option = {
+		name = indo_rebellions.10.b
+		add_liberty_desire = 10
+		c:IDO ?= { change_relations = { country = c:KLM value = -15 } }
+	}
+}
+
+# 51. Regional Constituent State Notification: Darul Islam
+indo_rebellions.51 = {
+	type = country_event
+	placement = root
+
+	title = indo_rebellions.51.t
+	desc = indo_rebellions.51.d
+
+	event_image = { texture = "unspecific_military_parade" }
+	icon = "gfx/interface/icons/event_icons/event_military.dds"
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	duration = 1
+
+	option = {
+		name = indo_rebellions.51.a
+		default_option = yes
+		capital ?= {
+			add_radicals_in_state = { value = 0.05 }
+		}
+	}
+}
+
+# 61. Regional Constituent State Notification: PRRI / Permesta
+indo_rebellions.61 = {
+	type = country_event
+	placement = root
+
+	title = indo_rebellions.61.t
+	desc = indo_rebellions.61.d
+
+	event_image = { texture = "unspecific_military_parade" }
+	icon = "gfx/interface/icons/event_icons/event_military.dds"
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	duration = 1
+
+	option = {
+		name = indo_rebellions.61.a
+		default_option = yes
+		add_liberty_desire = 10
+	}
+}
+
