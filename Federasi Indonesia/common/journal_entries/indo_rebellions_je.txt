@@ -1,0 +1,22 @@
+je_indo_internal_security = {
+	icon = "gfx/interface/icons/event_icons/event_military.dds"
+	group = je_group_internal_affairs
+
+	scripted_button = je_indo_purge_knil_button
+	scripted_button = je_indo_conciliate_regions_button
+
+	possible = {
+		c:IDO ?= this
+		game_date >= 1950.1.1
+	}
+
+	complete = {
+		game_date >= 1960.1.1
+		NOT = { is_at_war = yes }
+	}
+
+	weight = 900
+	should_be_pinned_by_default = no
+	transferable = no
+	progressbar = no
+}

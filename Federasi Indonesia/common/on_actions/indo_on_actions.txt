@@ -6,5 +6,10 @@ on_monthly_pulse_country = {
 		indo_eras.2
 		indo_eras.3
 		indo_election.1
+		indo_rebellions.1
+		indo_rebellions.2
+		indo_rebellions.3
+		indo_rebellions.5
+		indo_rebellions.6
 	}
 }

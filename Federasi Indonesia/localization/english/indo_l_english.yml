@@ -343,6 +343,47 @@
  indo_election.6.d:0 "All ballots have been counted! [SCOPE.sCountry('indo_election_winner').GetName] has won the Federal Presidential Election with [GetGlobalVariable('indo_last_winner_votes').GetValue|0] population-weighted votes.\n\nIf a Constituent State won the election, please swap countries with the IDO player manually in the Multiplayer lobby."
  indo_election.6.a:0 "Long live the Federation!"
 
+ # Internal Security & Historical Rebellions JE / Buttons
+ je_indo_internal_security:0 "Federal Internal Security (1950–1960)"
+ je_indo_internal_security_reason:0 "Following independence, the United States of Indonesia faces armed holdouts, regional autonomy disputes, and ideological insurgencies—including APRA in West Java, Andi Azis in Sulawesi, the RMS in Maluku, Darul Islam, and PRRI/Permesta. Proactive security sweeps, regional conciliation, and keeping Constituent State Liberty Desire low can prevent these crises before they erupt."
+ je_indo_purge_knil_button:0 "Purge KNIL Holdouts in West Java"
+ je_indo_purge_knil_button_desc:0 "Disarm remaining colonial-era troops and Westerling's network around Bandung to prevent an APRA coup attempt."
+ je_indo_purge_knil_auth_tt:0 "Has at least 50 Authority"
+ je_indo_conciliate_regions_button:0 "Conciliate Regional & Religious Leaders"
+ je_indo_conciliate_regions_button_desc:0 "Open dialogue with regional Islamic and civic leaders to lower Liberty Desire (-8) across all Constituent States and prevent a Darul Islam uprising."
+ je_indo_conciliate_cd_tt:0 "Has not conciliated regional leaders within the last 24 months"
+
+ # Rebellion Events
+ indo_rebellions.1.t:0 "The APRA Incident in Bandung"
+ indo_rebellions.1.d:0 "Raymond Westerling's Legion of Ratu Adil (APRA) has launched an armed raid in Bandung, attempting to intimidate the Federal Government into preserving autonomous colonial military structures."
+ indo_rebellions.1.a:0 "Deploy federal forces to crush APRA!"
+ indo_rebellions.1.b:0 "De-escalate and make concessions to federalist demands."
+
+ indo_rebellions.2.t:0 "The Andi Azis Uprising in Makassar"
+ indo_rebellions.2.d:0 "Former KNIL Captain Andi Azis and his troops have seized Makassar, protesting the deployment of federal APRIS forces and rising central pressure on Sulawesi."
+ indo_rebellions.2.a:0 "Issue a 4x24-hour ultimatum and restore order."
+ indo_rebellions.2.b:0 "Negotiate a temporary stand-down with Makassar."
+
+ indo_rebellions.3.t:0 "The South Maluku Separatist Crisis"
+ indo_rebellions.3.d:0 "With tensions boiling in Ambon, Chris Soumokil and hardline factions are pressuring the Maluku government to proclaim an independent Republic of South Maluku (RMS)."
+ indo_rebellions.3.a:0 "Break from the Federation and proclaim the RMS!"
+ indo_rebellions.3.b:0 "Reject separatism and maintain loyalty to the Federation."
+
+ indo_rebellions.4.t:0 "Proclamation of the Republic of South Maluku"
+ indo_rebellions.4.d:0 "Separatists in Ambon have severed Maluku's constituent ties with the United States of Indonesia. Jakarta must decide how to respond to the Maluku crisis."
+ indo_rebellions.4.a:0 "Prepare federal action to bring Maluku back into the fold."
+
+ indo_rebellions.5.t:0 "The Darul Islam Insurgency"
+ indo_rebellions.5.d:0 "Widespread unrest and alienation among religious factions in West Java, Aceh, and South Sulawesi have ignited the Darul Islam (DI/TII) armed movement."
+ indo_rebellions.5.a:0 "Launch counter-insurgency operations."
+ indo_rebellions.5.b:0 "Bring Islamic leaders into the governing coalition to calm tensions."
+
+ indo_rebellions.6.t:0 "The PRRI / Permesta Regional Crisis"
+ indo_rebellions.6.d:0 "Dissatisfied with heavy central taxation and restricted autonomy, regional military and civilian councils in Sumatra and Sulawesi have issued an ultimatum demanding broad fiscal decentralization."
+ indo_rebellions.6.a:0 "Mobilize the armed forces to assert central authority."
+ indo_rebellions.6.b:0 "Grant autonomy and decentralize fiscal authority."
+
+
 
 
 
