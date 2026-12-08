@@ -197,6 +197,25 @@ indo_rebellions.3 = {
 		name = indo_rebellions.3.a
 		default_option = yes
 		add_liberty_desire = 25
+		# Only South Maluku breaks away as RMS; North Maluku & Micronesia remain loyal to the Federation
+		s:STATE_NORTH_MOLUCCAS = {
+			every_scope_state = {
+				limit = { owner = { this = c:CMC } }
+				set_state_owner = c:IDO
+			}
+		}
+		s:STATE_WEST_MICRONESIA = {
+			every_scope_state = {
+				limit = { owner = { this = c:CMC } }
+				set_state_owner = c:IDO
+			}
+		}
+		s:STATE_SOUTH_MOLUCCAS = {
+			every_scope_state = {
+				limit = { owner = { this = c:CMC } }
+				add_radicals_in_state = { value = 0.15 }
+			}
+		}
 		c:IDO ?= {
 			remove_diplomatic_pact = { country = c:CMC type = special_administrative_region }
 			create_diplomatic_pact = { country = c:CMC type = puppet }
@@ -438,8 +457,23 @@ indo_rebellions.51 = {
 	option = {
 		name = indo_rebellions.51.a
 		default_option = yes
-		capital ?= {
-			add_radicals_in_state = { value = 0.05 }
+		if = {
+			limit = { c:SNN ?= this }
+			s:STATE_ACEH = {
+				every_scope_state = {
+					limit = { owner = { this = c:SNN } }
+					add_radicals_in_state = { value = 0.08 }
+				}
+			}
+		}
+		else_if = {
+			limit = { c:CLC ?= this }
+			s:STATE_SOUTH_CELEBES = {
+				every_scope_state = {
+					limit = { owner = { this = c:CLC } }
+					add_radicals_in_state = { value = 0.08 }
+				}
+			}
 		}
 	}
 }
@@ -462,6 +496,33 @@ indo_rebellions.61 = {
 		name = indo_rebellions.61.a
 		default_option = yes
 		add_liberty_desire = 10
+		if = {
+			limit = { c:SCC ?= this }
+			s:STATE_PADANG = {
+				every_scope_state = {
+					limit = { owner = { this = c:SCC } }
+					add_radicals_in_state = { value = 0.08 }
+				}
+			}
+		}
+		else_if = {
+			limit = { c:SNN ?= this }
+			s:STATE_NORTH_SUMATRA = {
+				every_scope_state = {
+					limit = { owner = { this = c:SNN } }
+					add_radicals_in_state = { value = 0.08 }
+				}
+			}
+		}
+		else_if = {
+			limit = { c:CLC ?= this }
+			s:STATE_NORTH_CELEBES = {
+				every_scope_state = {
+					limit = { owner = { this = c:CLC } }
+					add_radicals_in_state = { value = 0.08 }
+				}
+			}
+		}
 	}
 }
 
