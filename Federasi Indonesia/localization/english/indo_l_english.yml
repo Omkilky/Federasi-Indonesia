@@ -172,3 +172,9 @@
  I_Gusti_Ketut_Pudja_first_name:0 "I Gusti Ketut"
  I_Gusti_Ketut_Pudja_last_name:0 "Pudja"
 
+ # Constituent State Government Type & Ruler Title
+ gov_indo_constituent_state:0 "Constituent State"
+ gov_indo_constituent_state_desc:0 "An autonomous constituent state (Negara Bagian) within the United States of Indonesia, governed by a State Governor and regional cabinet."
+ RULER_TITLE_STATE_GOVERNOR:0 "State Governor"
+
+
