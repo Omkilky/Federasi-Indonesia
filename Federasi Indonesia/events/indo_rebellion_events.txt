@@ -1,5 +1,43 @@
 namespace = indo_rebellions
 
+# 0. Opening Federal Security Briefing (Jan 1950 Pop-up for all non-AI players)
+indo_rebellions.0 = {
+	type = country_event
+	placement = root
+
+	title = indo_rebellions.0.t
+	desc = indo_rebellions.0.d
+
+	event_image = { texture = "unspecific_signed_contract" }
+	icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	duration = 1
+
+	trigger = {
+		is_ai = no
+		game_date >= 1950.1.1
+		game_date < 1950.3.1
+		NOT = { has_variable = indo_security_briefing_shown }
+		OR = {
+			c:IDO ?= this
+			AND = {
+				is_subject_of = c:IDO
+				is_subject_type = subject_type_special_administrative_region
+			}
+		}
+	}
+
+	immediate = {
+		set_variable = indo_security_briefing_shown
+	}
+
+	option = {
+		name = indo_rebellions.0.a
+		default_option = yes
+	}
+}
+
 # 1. APRA Rebellion in Bandung (Jan-Feb 1950)
 # Preventable via je_indo_purge_knil_button OR keeping KLM liberty_desire < 25 and relations >= 30
 indo_rebellions.1 = {

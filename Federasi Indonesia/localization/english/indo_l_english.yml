@@ -354,6 +354,10 @@
  je_indo_conciliate_cd_tt:0 "Has not conciliated regional leaders within the last 24 months"
 
  # Rebellion Events
+ indo_rebellions.0.t:0 "State of the Federation (1950)"
+ indo_rebellions.0.d:0 "The newly independent United States of Indonesia faces critical early challenges: KNIL holdouts in Bandung (APRA), unrest in Makassar and Ambon, and future regional/religious tensions.\n\nKeep an eye on the pinned Journal Entries (Federal Internal Security & Constituent States of the Federation) to prevent crises through subsidies, autonomy adjustments, and security sweeps."
+ indo_rebellions.0.a:0 "We will safeguard the Federation."
+
  indo_rebellions.1.t:0 "The APRA Incident in Bandung"
  indo_rebellions.1.d:0 "Raymond Westerling's Legion of Ratu Adil (APRA) has launched an armed raid in Bandung, attempting to intimidate the Federal Government into preserving autonomous colonial military structures."
  indo_rebellions.1.a:0 "Deploy federal forces to crush APRA!"
