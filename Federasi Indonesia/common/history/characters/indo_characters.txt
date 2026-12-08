@@ -201,5 +201,23 @@ CHARACTERS = {
 				honorable
 			}
 		}
+
+		# Ismail Marzuki - Komponis & Tokoh Budaya Nasional
+		create_character = {
+			first_name = "Ismail_Marzuki_first_name"
+			last_name = "Ismail_Marzuki_last_name"
+			is_agitator = yes
+			historical = yes
+			birth_date = 1914.5.11
+			interest_group = ig_petty_bourgeoisie
+			ideology = ideology_populist
+			culture = cu:javan
+			religion = rel:sunni
+			traits = {
+				charismatic
+				inspirational_orator
+				honorable
+			}
+		}
 	}
 }

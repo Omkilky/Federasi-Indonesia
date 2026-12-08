@@ -227,5 +227,40 @@
  El_Tari_first_name:0 "El"
  El_Tari_last_name:0 "Tari"
 
+ # IDO Era Characters (1955-1990)
+ Djuanda_Kartawidjaja_first_name:0 "Djuanda"
+ Djuanda_Kartawidjaja_last_name:0 "Kartawidjaja"
+ DN_Aidit_first_name:0 "D.N."
+ DN_Aidit_last_name:0 "Aidit"
+ Subandrio_first_name:0 "Subandrio"
+ Subandrio_last_name:0 "Subandrio"
+ Ahmad_Yani_first_name:0 "Ahmad"
+ Ahmad_Yani_last_name:0 "Yani"
+ Widjojo_Nitisastro_first_name:0 "Widjojo"
+ Widjojo_Nitisastro_last_name:0 "Nitisastro"
+ Ali_Moertopo_first_name:0 "Ali"
+ Ali_Moertopo_last_name:0 "Moertopo"
+ Sudomo_first_name:0 "Sudomo"
+ Sudomo_last_name:0 "Sudomo"
+ Emil_Salim_first_name:0 "Emil"
+ Emil_Salim_last_name:0 "Salim"
+ Nurcholish_Madjid_first_name:0 "Nurcholish"
+ Nurcholish_Madjid_last_name:0 "Madjid"
+ Agus_Sudono_first_name:0 "Agus"
+ Agus_Sudono_last_name:0 "Sudono"
+
+ indo_eras.1.t:0 "A New Generation of Indonesian Leaders"
+ indo_eras.1.d:0 "As the Republic enters the mid-1950s, a new generation of administrators, party ideologues, and military commanders steps onto the national stage: Djuanda Kartawidjaja, D.N. Aidit, Subandrio, and General Ahmad Yani."
+ indo_eras.1.a:0 "The nation moves forward."
+
+ indo_eras.2.t:0 "Technocrats and Commanders of the Late 1960s"
+ indo_eras.2.d:0 "New economic planners and security commanders rise to prominence in Jakarta, led by Widjojo Nitisastro, Ali Moertopo, and Admiral Sudomo."
+ indo_eras.2.a:0 "A new chapter in national leadership."
+
+ indo_eras.3.t:0 "Reformers and Thinkers of the 1970s"
+ indo_eras.3.d:0 "A fresh wave of intellectuals, Islamic modernists, and labor leaders emerges across Indonesia, including Emil Salim, Nurcholish Madjid, and Agus Sudono."
+ indo_eras.3.a:0 "New voices shape the Republic."
+
+
 
 

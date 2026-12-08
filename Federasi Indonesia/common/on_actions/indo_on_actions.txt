@@ -2,5 +2,8 @@ on_monthly_pulse_country = {
 	events = {
 		indo_soedirman.1
 		indo_west_papua.1
+		indo_eras.1
+		indo_eras.2
+		indo_eras.3
 	}
 }
