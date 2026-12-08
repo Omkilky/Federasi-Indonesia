@@ -114,6 +114,22 @@ CHARACTERS = {
 				charismatic
 			}
 		}
+		create_character = {
+			first_name = "Wahab_Chasbullah_first_name"
+			last_name = "Wahab_Chasbullah_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1888.3.31
+			interest_group = ig_rural_folk
+			ideology = ideology_populist
+			culture = cu:javan
+			religion = rel:sunni
+			traits = {
+				pious
+				charismatic
+				persistent
+			}
+		}
 	}
 
 	# 2. Jawa Tengah (JCI)
@@ -232,6 +248,22 @@ CHARACTERS = {
 				tactful
 			}
 		}
+		create_character = {
+			first_name = "Gatot_Subroto_first_name"
+			last_name = "Gatot_Subroto_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1907.10.10
+			interest_group = ig_armed_forces
+			ideology = ideology_moderate
+			culture = cu:javan
+			religion = rel:sunni
+			traits = {
+				brave
+				honorable
+				direct
+			}
+		}
 	}
 
 	# 3. Sumatera Utara (SNN)
@@ -333,6 +365,38 @@ CHARACTERS = {
 				direct
 			}
 		}
+		create_character = {
+			first_name = "TD_Pardede_first_name"
+			last_name = "TD_Pardede_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1916.10.16
+			interest_group = ig_industrialists
+			ideology = ideology_liberal
+			culture = cu:batak
+			religion = rel:protestant
+			traits = {
+				innovative
+				ambitious
+				meticulous
+			}
+		}
+		create_character = {
+			first_name = "Selamat_Ginting_first_name"
+			last_name = "Selamat_Ginting_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1922.4.22
+			interest_group = ig_rural_folk
+			ideology = ideology_populist
+			culture = cu:batak
+			religion = rel:protestant
+			traits = {
+				brave
+				persistent
+				charismatic
+			}
+		}
 	}
 
 	# 4. Sumatera Tengah (SCC)
@@ -419,6 +483,54 @@ CHARACTERS = {
 				direct
 			}
 		}
+		create_character = {
+			first_name = "Sutan_Mohammad_Rasjid_first_name"
+			last_name = "Sutan_Mohammad_Rasjid_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1911.11.19
+			interest_group = ig_landowners
+			ideology = ideology_moderate
+			culture = cu:sumatran
+			religion = rel:sunni
+			traits = {
+				honorable
+				tactful
+				persistent
+			}
+		}
+		create_character = {
+			first_name = "Hasyim_Ning_first_name"
+			last_name = "Hasyim_Ning_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1916.8.22
+			interest_group = ig_industrialists
+			ideology = ideology_liberal
+			culture = cu:sumatran
+			religion = rel:sunni
+			traits = {
+				innovative
+				ambitious
+				charismatic
+			}
+		}
+		create_character = {
+			first_name = "Chairul_Saleh_first_name"
+			last_name = "Chairul_Saleh_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1916.9.13
+			interest_group = ig_trade_unions
+			ideology = ideology_revolutionary
+			culture = cu:sumatran
+			religion = rel:sunni
+			traits = {
+				charismatic
+				brave
+				wrathful
+			}
+		}
 	}
 
 	# 5. Sumatera Selatan (SSC)
@@ -486,6 +598,70 @@ CHARACTERS = {
 				brave
 				honorable
 				meticulous
+			}
+		}
+		create_character = {
+			first_name = "Raden_Hanan_first_name"
+			last_name = "Raden_Hanan_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1902.1.1
+			interest_group = ig_landowners
+			ideology = ideology_moderate
+			culture = cu:sumatran
+			religion = rel:sunni
+			traits = {
+				tactful
+				cautious
+				honorable
+			}
+		}
+		create_character = {
+			first_name = "Zen_Syukri_first_name"
+			last_name = "Zen_Syukri_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1919.10.10
+			interest_group = ig_devout
+			ideology = ideology_moderate
+			culture = cu:sumatran
+			religion = rel:sunni
+			traits = {
+				pious
+				erudite
+				tactful
+			}
+		}
+		create_character = {
+			first_name = "Zainal_Abidin_Pagaralam_first_name"
+			last_name = "Zainal_Abidin_Pagaralam_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1916.2.29
+			interest_group = ig_rural_folk
+			ideology = ideology_populist
+			culture = cu:sumatran
+			religion = rel:sunni
+			traits = {
+				honorable
+				persistent
+				charismatic
+			}
+		}
+		create_character = {
+			first_name = "AM_Hanafi_first_name"
+			last_name = "AM_Hanafi_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1918.1.1
+			interest_group = ig_trade_unions
+			ideology = ideology_revolutionary
+			culture = cu:sumatran
+			religion = rel:sunni
+			traits = {
+				brave
+				inspirational_orator
+				direct
 			}
 		}
 	}
@@ -573,6 +749,54 @@ CHARACTERS = {
 				charismatic
 			}
 		}
+		create_character = {
+			first_name = "Abdoel_Moeis_Hassan_first_name"
+			last_name = "Abdoel_Moeis_Hassan_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1924.6.2
+			interest_group = ig_industrialists
+			ideology = ideology_liberal
+			culture = cu:kalimantan
+			religion = rel:sunni
+			traits = {
+				innovative
+				tactful
+				ambitious
+			}
+		}
+		create_character = {
+			first_name = "AA_Hamidhan_first_name"
+			last_name = "AA_Hamidhan_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1909.2.25
+			interest_group = ig_petty_bourgeoisie
+			ideology = ideology_democratic
+			culture = cu:kalimantan
+			religion = rel:sunni
+			traits = {
+				erudite
+				persistent
+				direct
+			}
+		}
+		create_character = {
+			first_name = "Zafry_Zamzam_first_name"
+			last_name = "Zafry_Zamzam_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1920.9.15
+			interest_group = ig_trade_unions
+			ideology = ideology_populist
+			culture = cu:kalimantan
+			religion = rel:sunni
+			traits = {
+				erudite
+				honorable
+				inspirational_orator
+			}
+		}
 	}
 
 	# 7. Sulawesi (CLC)
@@ -658,6 +882,54 @@ CHARACTERS = {
 				tactful
 			}
 		}
+		create_character = {
+			first_name = "Muhammad_Asad_Sulsel_first_name"
+			last_name = "Muhammad_Asad_Sulsel_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1907.1.1
+			interest_group = ig_devout
+			ideology = ideology_moderate
+			culture = cu:moluccan
+			religion = rel:sunni
+			traits = {
+				pious
+				erudite
+				honorable
+			}
+		}
+		create_character = {
+			first_name = "Hadji_Kalla_first_name"
+			last_name = "Hadji_Kalla_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1920.1.1
+			interest_group = ig_industrialists
+			ideology = ideology_liberal
+			culture = cu:moluccan
+			religion = rel:sunni
+			traits = {
+				innovative
+				meticulous
+				ambitious
+			}
+		}
+		create_character = {
+			first_name = "Manai_Sophiaan_first_name"
+			last_name = "Manai_Sophiaan_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1915.9.5
+			interest_group = ig_trade_unions
+			ideology = ideology_populist
+			culture = cu:moluccan
+			religion = rel:sunni
+			traits = {
+				erudite
+				inspirational_orator
+				direct
+			}
+		}
 	}
 
 	# 8. Maluku (CMC)
@@ -725,6 +997,70 @@ CHARACTERS = {
 				honorable
 				tactful
 				pious
+			}
+		}
+		create_character = {
+			first_name = "S_Marantika_first_name"
+			last_name = "S_Marantika_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1910.1.1
+			interest_group = ig_devout
+			ideology = ideology_moderate
+			culture = cu:moluccan
+			religion = rel:protestant
+			traits = {
+				pious
+				tactful
+				honorable
+			}
+		}
+		create_character = {
+			first_name = "EU_Pupella_first_name"
+			last_name = "EU_Pupella_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1910.4.14
+			interest_group = ig_industrialists
+			ideology = ideology_liberal
+			culture = cu:moluccan
+			religion = rel:protestant
+			traits = {
+				erudite
+				innovative
+				persistent
+			}
+		}
+		create_character = {
+			first_name = "Johannes_Latuharhary_first_name"
+			last_name = "Johannes_Latuharhary_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1900.7.6
+			interest_group = ig_trade_unions
+			ideology = ideology_democratic
+			culture = cu:moluccan
+			religion = rel:protestant
+			traits = {
+				honorable
+				tactful
+				inspirational_orator
+			}
+		}
+		create_character = {
+			first_name = "Julius_Tahija_first_name"
+			last_name = "Julius_Tahija_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1916.7.13
+			interest_group = ig_armed_forces
+			ideology = ideology_moderate
+			culture = cu:moluccan
+			religion = rel:protestant
+			traits = {
+				brave
+				tactful
+				ambitious
 			}
 		}
 	}
@@ -808,6 +1144,54 @@ CHARACTERS = {
 			religion = rel:hindu
 			traits = {
 				honorable
+				tactful
+				persistent
+			}
+		}
+		create_character = {
+			first_name = "IH_Doko_first_name"
+			last_name = "IH_Doko_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1913.11.20
+			interest_group = ig_industrialists
+			ideology = ideology_liberal
+			culture = cu:moluccan
+			religion = rel:protestant
+			traits = {
+				erudite
+				innovative
+				persistent
+			}
+		}
+		create_character = {
+			first_name = "WZ_Johannes_first_name"
+			last_name = "WZ_Johannes_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1895.7.16
+			interest_group = ig_trade_unions
+			ideology = ideology_populist
+			culture = cu:moluccan
+			religion = rel:protestant
+			traits = {
+				erudite
+				honorable
+				meticulous
+			}
+		}
+		create_character = {
+			first_name = "El_Tari_first_name"
+			last_name = "El_Tari_last_name"
+			ig_leader = yes
+			historical = yes
+			birth_date = 1926.4.18
+			interest_group = ig_armed_forces
+			ideology = ideology_moderate
+			culture = cu:moluccan
+			religion = rel:protestant
+			traits = {
+				brave
 				tactful
 				persistent
 			}
