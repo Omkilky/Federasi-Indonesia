@@ -9,19 +9,24 @@ je_indo_no_confidence_button = {
 
 	possible = {
 		custom_tooltip = {
-			text = "je_indo_no_confidence_voted_tt"
-			NOT = { has_variable = indo_voted_no_confidence }
-		}
-		custom_tooltip = {
 			text = "je_indo_election_not_active_tt"
 			NOT = { has_global_variable = indo_election_active }
 		}
 	}
 
 	effect = {
-		set_variable = indo_voted_no_confidence
-		c:IDO ?= {
-			change_relations = { country = root value = -15 }
+		if = {
+			limit = { has_variable = indo_voted_no_confidence }
+			remove_variable = indo_voted_no_confidence
+			c:IDO ?= {
+				change_relations = { country = root value = 15 }
+			}
+		}
+		else = {
+			set_variable = indo_voted_no_confidence
+			c:IDO ?= {
+				change_relations = { country = root value = -15 }
+			}
 		}
 		# Recalculate No-Confidence majority (1 state = 1 vote)
 		set_global_variable = { name = indo_no_confidence_count value = 0 }
