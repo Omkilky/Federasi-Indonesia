@@ -219,3 +219,77 @@ indo_integrasi_sukarela = {
 		}
 	}
 }
+
+indo_admit_constituent_state = {
+	groups = { overlord }
+	requires_approval = no
+	should_notify_third_parties = yes
+	show_effect_in_tooltip = yes
+
+	texture = "gfx/interface/icons/diplomatic_action_icons/special_administrative_region.dds"
+
+	potential = {
+		c:IDO ?= this
+		scope:target_country = {
+			is_subject_of = root
+			NOT = { is_subject_type = subject_type_special_administrative_region }
+		}
+	}
+
+	possible = {
+		scope:target_country = {
+			liberty_desire < 50
+			is_at_war = no
+		}
+		is_at_war = no
+	}
+
+	accept_effect = {
+		if = {
+			limit = { has_diplomatic_pact = { who = scope:target_country type = protectorate } }
+			remove_diplomatic_pact = { country = scope:target_country type = protectorate }
+		}
+		if = {
+			limit = { has_diplomatic_pact = { who = scope:target_country type = puppet } }
+			remove_diplomatic_pact = { country = scope:target_country type = puppet }
+		}
+		if = {
+			limit = { has_diplomatic_pact = { who = scope:target_country type = dominion } }
+			remove_diplomatic_pact = { country = scope:target_country type = dominion }
+		}
+		if = {
+			limit = { has_diplomatic_pact = { who = scope:target_country type = vassal } }
+			remove_diplomatic_pact = { country = scope:target_country type = vassal }
+		}
+		if = {
+			limit = { has_diplomatic_pact = { who = scope:target_country type = tributary } }
+			remove_diplomatic_pact = { country = scope:target_country type = tributary }
+		}
+		if = {
+			limit = { has_diplomatic_pact = { who = scope:target_country type = satellite } }
+			remove_diplomatic_pact = { country = scope:target_country type = satellite }
+		}
+		if = {
+			limit = { has_diplomatic_pact = { who = scope:target_country type = semi_autonomous_colony } }
+			remove_diplomatic_pact = { country = scope:target_country type = semi_autonomous_colony }
+		}
+		if = {
+			limit = { has_diplomatic_pact = { who = scope:target_country type = mandate } }
+			remove_diplomatic_pact = { country = scope:target_country type = mandate }
+		}
+		if = {
+			limit = { has_diplomatic_pact = { who = scope:target_country type = condominium } }
+			remove_diplomatic_pact = { country = scope:target_country type = condominium }
+		}
+		create_diplomatic_pact = { country = scope:target_country type = special_administrative_region }
+		scope:target_country = {
+			if = {
+				limit = { NOT = { has_modifier = indo_federal_base_authority } }
+				add_modifier = { name = indo_federal_base_authority }
+			}
+			add_liberty_desire = -10
+		}
+		change_relations = { country = scope:target_country value = 15 }
+	}
+}
+

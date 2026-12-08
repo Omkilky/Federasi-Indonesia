@@ -110,7 +110,7 @@
  # Federal States JE (United States of Indonesia)
  je_indo_federal_states:0 "Constituent States of the Federation"
  je_indo_federal_states_reason:0 "Under the 1949 Constitution of the United States of Indonesia, the Republic is organized as a federation of autonomous constituent states (Negara Bagian) and special autonomous regions. Maintaining their loyalty and cohesion is vital to holding the Federation together."
- je_indo_federal_states_status:0 "Active Constituent States: [GetGlobalVariable('indo_federal_states_count').GetValue|0]\nAverage Liberty Desire: [GetGlobalVariable('indo_federal_avg_liberty_desire').GetValue|1]\nVotes of No Confidence: [GetGlobalVariable('indo_no_confidence_count').GetValue|0] / [GetGlobalVariable('indo_federal_states_count').GetValue|0]"
+ je_indo_federal_states_status:0 "Active Constituent States: [GetGlobalVariable('indo_federal_states_count').GetValue|0]\nAverage Liberty Desire: [GetGlobalVariable('indo_federal_avg_liberty_desire').GetValue|1]\nVotes of No Confidence (Players): [GetGlobalVariable('indo_no_confidence_count').GetValue|0] / [GetGlobalVariable('indo_player_states_count').GetValue|0]"
 
  # Federal Constituent State Characters
  Achmad_Kusumonegoro_first_name:0 "R.T.P. Achmad"
@@ -294,6 +294,10 @@
  indo_integrasi_sukarela_action_name:0 "Propose Voluntary Integration"
  indo_integration_cd_tt:0 "Has not been proposed integration within the last 24 months"
 
+ indo_admit_constituent_state:0 "Admit as Constituent State"
+ indo_admit_constituent_state_desc:0 "Elevate this subject territory into an official Constituent State (Negara Bagian) of the United States of Indonesia, integrating it into the federal hierarchy and election system."
+ indo_admit_constituent_state_action_name:0 "Admit as Constituent State"
+
  # Federal Buttons & Tooltips
  je_indo_no_confidence_button:0 "Vote of No Confidence"
  je_indo_no_confidence_button_desc:0 "Cast or withdraw your Constituent State's Senate vote of no confidence against the current Federal Government (click again to cancel). If a majority of Constituent States vote yes, an immediate Presidential Election will be called."
@@ -322,17 +326,18 @@
 
  indo_election.4.t:0 "Federal Presidential Ballot"
  indo_election.4.d:0 "Candidate registration has closed. Cast your state's vote (weighted by population: [GetPlayer.MakeScope.Var('indo_my_vote_weight').GetValue|0] votes) for the next President of the United States of Indonesia!"
- indo_election.4.ido:0 "Vote for United States of Indonesia (Central Government)"
- indo_election.4.jei:0 "Vote for East Java"
- indo_election.4.jci:0 "Vote for Central Java"
- indo_election.4.snn:0 "Vote for North Sumatra"
- indo_election.4.scc:0 "Vote for Central Sumatra"
- indo_election.4.ssc:0 "Vote for South Sumatra"
- indo_election.4.klm:0 "Vote for Kalimantan"
- indo_election.4.clc:0 "Vote for Sulawesi"
- indo_election.4.cmc:0 "Vote for Maluku"
- indo_election.4.ntt:0 "Vote for Nusa Tenggara"
- indo_election.4.yog:0 "Vote for Yogyakarta"
+ indo_election.4.c1:0 "Vote for [SCOPE.sCountry('indo_cand_1').GetName]"
+ indo_election.4.c2:0 "Vote for [SCOPE.sCountry('indo_cand_2').GetName]"
+ indo_election.4.c3:0 "Vote for [SCOPE.sCountry('indo_cand_3').GetName]"
+ indo_election.4.c4:0 "Vote for [SCOPE.sCountry('indo_cand_4').GetName]"
+ indo_election.4.c5:0 "Vote for [SCOPE.sCountry('indo_cand_5').GetName]"
+ indo_election.4.c6:0 "Vote for [SCOPE.sCountry('indo_cand_6').GetName]"
+ indo_election.4.c7:0 "Vote for [SCOPE.sCountry('indo_cand_7').GetName]"
+ indo_election.4.c8:0 "Vote for [SCOPE.sCountry('indo_cand_8').GetName]"
+ indo_election.4.c9:0 "Vote for [SCOPE.sCountry('indo_cand_9').GetName]"
+ indo_election.4.c10:0 "Vote for [SCOPE.sCountry('indo_cand_10').GetName]"
+ indo_election.4.c11:0 "Vote for [SCOPE.sCountry('indo_cand_11').GetName]"
+ indo_election.4.c12:0 "Vote for [SCOPE.sCountry('indo_cand_12').GetName]"
 
  indo_election.6.t:0 "Presidential Election Results"
  indo_election.6.d:0 "All ballots have been counted! [SCOPE.sCountry('indo_election_winner').GetName] has won the Federal Presidential Election with [GetGlobalVariable('indo_last_winner_votes').GetValue|0] population-weighted votes.\n\nIf a Constituent State won the election, please swap countries with the IDO player manually in the Multiplayer lobby."

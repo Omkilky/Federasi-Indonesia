@@ -43,7 +43,7 @@ indo_federal.1 = {
 
 namespace = indo_election
 
-# 1. Start Presidential Election (Every 6 years starting 1956, OR via No Confidence)
+# 1. Start Presidential Election (Every 6 years starting 1956, OR via Player No Confidence)
 indo_election.1 = {
 	type = country_event
 	hidden = yes
@@ -74,18 +74,31 @@ indo_election.1 = {
 		remove_variable = indo_declined_candidacy
 		remove_variable = indo_has_voted
 
-		# Reset vote tallies
-		set_global_variable = { name = indo_votes_IDO value = 0 }
-		set_global_variable = { name = indo_votes_JEI value = 0 }
-		set_global_variable = { name = indo_votes_JCI value = 0 }
-		set_global_variable = { name = indo_votes_SNN value = 0 }
-		set_global_variable = { name = indo_votes_SCC value = 0 }
-		set_global_variable = { name = indo_votes_SSC value = 0 }
-		set_global_variable = { name = indo_votes_KLM value = 0 }
-		set_global_variable = { name = indo_votes_CLC value = 0 }
-		set_global_variable = { name = indo_votes_CMC value = 0 }
-		set_global_variable = { name = indo_votes_NTT value = 0 }
-		set_global_variable = { name = indo_votes_YOG value = 0 }
+		# Clear dynamic candidate slots 1..12
+		remove_global_variable = indo_cand_1
+		remove_global_variable = indo_cand_2
+		remove_global_variable = indo_cand_3
+		remove_global_variable = indo_cand_4
+		remove_global_variable = indo_cand_5
+		remove_global_variable = indo_cand_6
+		remove_global_variable = indo_cand_7
+		remove_global_variable = indo_cand_8
+		remove_global_variable = indo_cand_9
+		remove_global_variable = indo_cand_10
+		remove_global_variable = indo_cand_11
+		remove_global_variable = indo_cand_12
+		set_global_variable = { name = indo_cand_1_votes value = 0 }
+		set_global_variable = { name = indo_cand_2_votes value = 0 }
+		set_global_variable = { name = indo_cand_3_votes value = 0 }
+		set_global_variable = { name = indo_cand_4_votes value = 0 }
+		set_global_variable = { name = indo_cand_5_votes value = 0 }
+		set_global_variable = { name = indo_cand_6_votes value = 0 }
+		set_global_variable = { name = indo_cand_7_votes value = 0 }
+		set_global_variable = { name = indo_cand_8_votes value = 0 }
+		set_global_variable = { name = indo_cand_9_votes value = 0 }
+		set_global_variable = { name = indo_cand_10_votes value = 0 }
+		set_global_variable = { name = indo_cand_11_votes value = 0 }
+		set_global_variable = { name = indo_cand_12_votes value = 0 }
 
 		# Synchronize IDO parliamentary election
 		if = {
@@ -93,7 +106,7 @@ indo_election.1 = {
 			call_election = { months = 2 }
 		}
 
-		# Announce to all non-AI players in IDO + constituent states + YOG
+		# Announce to all non-AI players in IDO + constituent states
 		if = {
 			limit = { is_ai = no }
 			trigger_event = { id = indo_election.2 popup = yes }
@@ -111,7 +124,7 @@ indo_election.1 = {
 	}
 }
 
-# 2. Election Announcement Pop-up (Non-AI Players)
+# 2. Election Announcement Pop-up (Non-AI Players Only)
 indo_election.2 = {
 	type = country_event
 	placement = root
@@ -131,7 +144,7 @@ indo_election.2 = {
 	}
 }
 
-# 3. Close Registration & Open Voting Phase (Day 30)
+# 3. Close Registration, Assign Dynamic Candidate Slots 1..12 & Open Voting Phase (Day 30)
 indo_election.3 = {
 	type = country_event
 	hidden = yes
@@ -139,7 +152,7 @@ indo_election.3 = {
 	immediate = {
 		set_global_variable = { name = indo_election_phase value = 2 }
 
-		# Ensure at least 1 candidate (incumbent IDO) if nobody registered
+		# Ensure at least 1 candidate (incumbent IDO) if no player registered
 		if = {
 			limit = {
 				NOT = { has_variable = indo_is_candidate }
@@ -153,7 +166,33 @@ indo_election.3 = {
 			set_variable = indo_is_candidate
 		}
 
-		# Send Ballot Event to all non-AI players in IDO + constituent states + YOG
+		# Assign IDO first if candidate
+		if = {
+			limit = { has_variable = indo_is_candidate }
+			set_global_variable = { name = indo_cand_1 value = this }
+		}
+
+		# Dynamically assign any SAR constituent state candidates (including expanded states anywhere in the world!)
+		every_subject_or_below = {
+			limit = {
+				is_subject_type = subject_type_special_administrative_region
+				has_variable = indo_is_candidate
+			}
+			if = { limit = { NOT = { has_global_variable = indo_cand_1 } } set_global_variable = { name = indo_cand_1 value = this } }
+			else_if = { limit = { NOT = { has_global_variable = indo_cand_2 } } set_global_variable = { name = indo_cand_2 value = this } }
+			else_if = { limit = { NOT = { has_global_variable = indo_cand_3 } } set_global_variable = { name = indo_cand_3 value = this } }
+			else_if = { limit = { NOT = { has_global_variable = indo_cand_4 } } set_global_variable = { name = indo_cand_4 value = this } }
+			else_if = { limit = { NOT = { has_global_variable = indo_cand_5 } } set_global_variable = { name = indo_cand_5 value = this } }
+			else_if = { limit = { NOT = { has_global_variable = indo_cand_6 } } set_global_variable = { name = indo_cand_6 value = this } }
+			else_if = { limit = { NOT = { has_global_variable = indo_cand_7 } } set_global_variable = { name = indo_cand_7 value = this } }
+			else_if = { limit = { NOT = { has_global_variable = indo_cand_8 } } set_global_variable = { name = indo_cand_8 value = this } }
+			else_if = { limit = { NOT = { has_global_variable = indo_cand_9 } } set_global_variable = { name = indo_cand_9 value = this } }
+			else_if = { limit = { NOT = { has_global_variable = indo_cand_10 } } set_global_variable = { name = indo_cand_10 value = this } }
+			else_if = { limit = { NOT = { has_global_variable = indo_cand_11 } } set_global_variable = { name = indo_cand_11 value = this } }
+			else_if = { limit = { NOT = { has_global_variable = indo_cand_12 } } set_global_variable = { name = indo_cand_12 value = this } }
+		}
+
+		# Send Ballot Event to all non-AI players in IDO + constituent states
 		if = {
 			limit = { is_ai = no }
 			trigger_event = { id = indo_election.4 popup = yes }
@@ -171,7 +210,7 @@ indo_election.3 = {
 	}
 }
 
-# 4. Presidential Ballot Pop-up (Weighted by Population)
+# 4. Presidential Ballot Pop-up (Non-AI Players Only, Weighted by Population)
 indo_election.4 = {
 	type = country_event
 	placement = root
@@ -193,72 +232,91 @@ indo_election.4 = {
 			set_local_variable = { name = pop_weight value = 1 }
 		}
 		set_variable = { name = indo_my_vote_weight value = local_var:pop_weight }
+
+		if = { limit = { has_global_variable = indo_cand_1 } global_var:indo_cand_1 ?= { save_scope_as = indo_cand_1 } }
+		if = { limit = { has_global_variable = indo_cand_2 } global_var:indo_cand_2 ?= { save_scope_as = indo_cand_2 } }
+		if = { limit = { has_global_variable = indo_cand_3 } global_var:indo_cand_3 ?= { save_scope_as = indo_cand_3 } }
+		if = { limit = { has_global_variable = indo_cand_4 } global_var:indo_cand_4 ?= { save_scope_as = indo_cand_4 } }
+		if = { limit = { has_global_variable = indo_cand_5 } global_var:indo_cand_5 ?= { save_scope_as = indo_cand_5 } }
+		if = { limit = { has_global_variable = indo_cand_6 } global_var:indo_cand_6 ?= { save_scope_as = indo_cand_6 } }
+		if = { limit = { has_global_variable = indo_cand_7 } global_var:indo_cand_7 ?= { save_scope_as = indo_cand_7 } }
+		if = { limit = { has_global_variable = indo_cand_8 } global_var:indo_cand_8 ?= { save_scope_as = indo_cand_8 } }
+		if = { limit = { has_global_variable = indo_cand_9 } global_var:indo_cand_9 ?= { save_scope_as = indo_cand_9 } }
+		if = { limit = { has_global_variable = indo_cand_10 } global_var:indo_cand_10 ?= { save_scope_as = indo_cand_10 } }
+		if = { limit = { has_global_variable = indo_cand_11 } global_var:indo_cand_11 ?= { save_scope_as = indo_cand_11 } }
+		if = { limit = { has_global_variable = indo_cand_12 } global_var:indo_cand_12 ?= { save_scope_as = indo_cand_12 } }
 	}
 
 	option = {
-		name = indo_election.4.ido
-		trigger = { c:IDO ?= { has_variable = indo_is_candidate } }
-		change_global_variable = { name = indo_votes_IDO add = var:indo_my_vote_weight }
+		name = indo_election.4.c1
+		trigger = { has_global_variable = indo_cand_1 }
+		change_global_variable = { name = indo_cand_1_votes add = var:indo_my_vote_weight }
 		set_variable = indo_has_voted
 	}
 	option = {
-		name = indo_election.4.jei
-		trigger = { c:JEI ?= { has_variable = indo_is_candidate } }
-		change_global_variable = { name = indo_votes_JEI add = var:indo_my_vote_weight }
+		name = indo_election.4.c2
+		trigger = { has_global_variable = indo_cand_2 }
+		change_global_variable = { name = indo_cand_2_votes add = var:indo_my_vote_weight }
 		set_variable = indo_has_voted
 	}
 	option = {
-		name = indo_election.4.jci
-		trigger = { c:JCI ?= { has_variable = indo_is_candidate } }
-		change_global_variable = { name = indo_votes_JCI add = var:indo_my_vote_weight }
+		name = indo_election.4.c3
+		trigger = { has_global_variable = indo_cand_3 }
+		change_global_variable = { name = indo_cand_3_votes add = var:indo_my_vote_weight }
 		set_variable = indo_has_voted
 	}
 	option = {
-		name = indo_election.4.snn
-		trigger = { c:SNN ?= { has_variable = indo_is_candidate } }
-		change_global_variable = { name = indo_votes_SNN add = var:indo_my_vote_weight }
+		name = indo_election.4.c4
+		trigger = { has_global_variable = indo_cand_4 }
+		change_global_variable = { name = indo_cand_4_votes add = var:indo_my_vote_weight }
 		set_variable = indo_has_voted
 	}
 	option = {
-		name = indo_election.4.scc
-		trigger = { c:SCC ?= { has_variable = indo_is_candidate } }
-		change_global_variable = { name = indo_votes_SCC add = var:indo_my_vote_weight }
+		name = indo_election.4.c5
+		trigger = { has_global_variable = indo_cand_5 }
+		change_global_variable = { name = indo_cand_5_votes add = var:indo_my_vote_weight }
 		set_variable = indo_has_voted
 	}
 	option = {
-		name = indo_election.4.ssc
-		trigger = { c:SSC ?= { has_variable = indo_is_candidate } }
-		change_global_variable = { name = indo_votes_SSC add = var:indo_my_vote_weight }
+		name = indo_election.4.c6
+		trigger = { has_global_variable = indo_cand_6 }
+		change_global_variable = { name = indo_cand_6_votes add = var:indo_my_vote_weight }
 		set_variable = indo_has_voted
 	}
 	option = {
-		name = indo_election.4.klm
-		trigger = { c:KLM ?= { has_variable = indo_is_candidate } }
-		change_global_variable = { name = indo_votes_KLM add = var:indo_my_vote_weight }
+		name = indo_election.4.c7
+		trigger = { has_global_variable = indo_cand_7 }
+		change_global_variable = { name = indo_cand_7_votes add = var:indo_my_vote_weight }
 		set_variable = indo_has_voted
 	}
 	option = {
-		name = indo_election.4.clc
-		trigger = { c:CLC ?= { has_variable = indo_is_candidate } }
-		change_global_variable = { name = indo_votes_CLC add = var:indo_my_vote_weight }
+		name = indo_election.4.c8
+		trigger = { has_global_variable = indo_cand_8 }
+		change_global_variable = { name = indo_cand_8_votes add = var:indo_my_vote_weight }
 		set_variable = indo_has_voted
 	}
 	option = {
-		name = indo_election.4.cmc
-		trigger = { c:CMC ?= { has_variable = indo_is_candidate } }
-		change_global_variable = { name = indo_votes_CMC add = var:indo_my_vote_weight }
+		name = indo_election.4.c9
+		trigger = { has_global_variable = indo_cand_9 }
+		change_global_variable = { name = indo_cand_9_votes add = var:indo_my_vote_weight }
 		set_variable = indo_has_voted
 	}
 	option = {
-		name = indo_election.4.ntt
-		trigger = { c:NTT ?= { has_variable = indo_is_candidate } }
-		change_global_variable = { name = indo_votes_NTT add = var:indo_my_vote_weight }
+		name = indo_election.4.c10
+		trigger = { has_global_variable = indo_cand_10 }
+		change_global_variable = { name = indo_cand_10_votes add = var:indo_my_vote_weight }
 		set_variable = indo_has_voted
 	}
 	option = {
-		name = indo_election.4.yog
-		trigger = { c:YOG ?= { has_variable = indo_is_candidate } }
-		change_global_variable = { name = indo_votes_YOG add = var:indo_my_vote_weight }
+		name = indo_election.4.c11
+		trigger = { has_global_variable = indo_cand_11 }
+		change_global_variable = { name = indo_cand_11_votes add = var:indo_my_vote_weight }
+		set_variable = indo_has_voted
+	}
+	option = {
+		name = indo_election.4.c12
+		trigger = { has_global_variable = indo_cand_12 }
+		change_global_variable = { name = indo_cand_12_votes add = var:indo_my_vote_weight }
 		set_variable = indo_has_voted
 	}
 }
@@ -273,92 +331,64 @@ indo_election.5 = {
 		save_scope_as = indo_election_winner
 
 		if = {
-			limit = {
-				has_variable = indo_is_candidate
-				global_var:indo_votes_IDO > local_var:best_votes
-			}
-			set_local_variable = { name = best_votes value = global_var:indo_votes_IDO }
-			save_scope_as = indo_election_winner
+			limit = { has_global_variable = indo_cand_1 global_var:indo_cand_1_votes > local_var:best_votes }
+			set_local_variable = { name = best_votes value = global_var:indo_cand_1_votes }
+			global_var:indo_cand_1 ?= { save_scope_as = indo_election_winner }
 		}
 		if = {
-			limit = {
-				c:JEI ?= { has_variable = indo_is_candidate }
-				global_var:indo_votes_JEI > local_var:best_votes
-			}
-			set_local_variable = { name = best_votes value = global_var:indo_votes_JEI }
-			c:JEI = { save_scope_as = indo_election_winner }
+			limit = { has_global_variable = indo_cand_2 global_var:indo_cand_2_votes > local_var:best_votes }
+			set_local_variable = { name = best_votes value = global_var:indo_cand_2_votes }
+			global_var:indo_cand_2 ?= { save_scope_as = indo_election_winner }
 		}
 		if = {
-			limit = {
-				c:JCI ?= { has_variable = indo_is_candidate }
-				global_var:indo_votes_JCI > local_var:best_votes
-			}
-			set_local_variable = { name = best_votes value = global_var:indo_votes_JCI }
-			c:JCI = { save_scope_as = indo_election_winner }
+			limit = { has_global_variable = indo_cand_3 global_var:indo_cand_3_votes > local_var:best_votes }
+			set_local_variable = { name = best_votes value = global_var:indo_cand_3_votes }
+			global_var:indo_cand_3 ?= { save_scope_as = indo_election_winner }
 		}
 		if = {
-			limit = {
-				c:SNN ?= { has_variable = indo_is_candidate }
-				global_var:indo_votes_SNN > local_var:best_votes
-			}
-			set_local_variable = { name = best_votes value = global_var:indo_votes_SNN }
-			c:SNN = { save_scope_as = indo_election_winner }
+			limit = { has_global_variable = indo_cand_4 global_var:indo_cand_4_votes > local_var:best_votes }
+			set_local_variable = { name = best_votes value = global_var:indo_cand_4_votes }
+			global_var:indo_cand_4 ?= { save_scope_as = indo_election_winner }
 		}
 		if = {
-			limit = {
-				c:SCC ?= { has_variable = indo_is_candidate }
-				global_var:indo_votes_SCC > local_var:best_votes
-			}
-			set_local_variable = { name = best_votes value = global_var:indo_votes_SCC }
-			c:SCC = { save_scope_as = indo_election_winner }
+			limit = { has_global_variable = indo_cand_5 global_var:indo_cand_5_votes > local_var:best_votes }
+			set_local_variable = { name = best_votes value = global_var:indo_cand_5_votes }
+			global_var:indo_cand_5 ?= { save_scope_as = indo_election_winner }
 		}
 		if = {
-			limit = {
-				c:SSC ?= { has_variable = indo_is_candidate }
-				global_var:indo_votes_SSC > local_var:best_votes
-			}
-			set_local_variable = { name = best_votes value = global_var:indo_votes_SSC }
-			c:SSC = { save_scope_as = indo_election_winner }
+			limit = { has_global_variable = indo_cand_6 global_var:indo_cand_6_votes > local_var:best_votes }
+			set_local_variable = { name = best_votes value = global_var:indo_cand_6_votes }
+			global_var:indo_cand_6 ?= { save_scope_as = indo_election_winner }
 		}
 		if = {
-			limit = {
-				c:KLM ?= { has_variable = indo_is_candidate }
-				global_var:indo_votes_KLM > local_var:best_votes
-			}
-			set_local_variable = { name = best_votes value = global_var:indo_votes_KLM }
-			c:KLM = { save_scope_as = indo_election_winner }
+			limit = { has_global_variable = indo_cand_7 global_var:indo_cand_7_votes > local_var:best_votes }
+			set_local_variable = { name = best_votes value = global_var:indo_cand_7_votes }
+			global_var:indo_cand_7 ?= { save_scope_as = indo_election_winner }
 		}
 		if = {
-			limit = {
-				c:CLC ?= { has_variable = indo_is_candidate }
-				global_var:indo_votes_CLC > local_var:best_votes
-			}
-			set_local_variable = { name = best_votes value = global_var:indo_votes_CLC }
-			c:CLC = { save_scope_as = indo_election_winner }
+			limit = { has_global_variable = indo_cand_8 global_var:indo_cand_8_votes > local_var:best_votes }
+			set_local_variable = { name = best_votes value = global_var:indo_cand_8_votes }
+			global_var:indo_cand_8 ?= { save_scope_as = indo_election_winner }
 		}
 		if = {
-			limit = {
-				c:CMC ?= { has_variable = indo_is_candidate }
-				global_var:indo_votes_CMC > local_var:best_votes
-			}
-			set_local_variable = { name = best_votes value = global_var:indo_votes_CMC }
-			c:CMC = { save_scope_as = indo_election_winner }
+			limit = { has_global_variable = indo_cand_9 global_var:indo_cand_9_votes > local_var:best_votes }
+			set_local_variable = { name = best_votes value = global_var:indo_cand_9_votes }
+			global_var:indo_cand_9 ?= { save_scope_as = indo_election_winner }
 		}
 		if = {
-			limit = {
-				c:NTT ?= { has_variable = indo_is_candidate }
-				global_var:indo_votes_NTT > local_var:best_votes
-			}
-			set_local_variable = { name = best_votes value = global_var:indo_votes_NTT }
-			c:NTT = { save_scope_as = indo_election_winner }
+			limit = { has_global_variable = indo_cand_10 global_var:indo_cand_10_votes > local_var:best_votes }
+			set_local_variable = { name = best_votes value = global_var:indo_cand_10_votes }
+			global_var:indo_cand_10 ?= { save_scope_as = indo_election_winner }
 		}
 		if = {
-			limit = {
-				c:YOG ?= { has_variable = indo_is_candidate }
-				global_var:indo_votes_YOG > local_var:best_votes
-			}
-			set_local_variable = { name = best_votes value = global_var:indo_votes_YOG }
-			c:YOG = { save_scope_as = indo_election_winner }
+			limit = { has_global_variable = indo_cand_11 global_var:indo_cand_11_votes > local_var:best_votes }
+			set_local_variable = { name = best_votes value = global_var:indo_cand_11_votes }
+			global_var:indo_cand_11 ?= { save_scope_as = indo_election_winner }
+		}
+		if = {
+			limit = { has_global_variable = indo_cand_12 global_var:indo_cand_12_votes > local_var:best_votes }
+			set_local_variable = { name = best_votes value = global_var:indo_cand_12_votes }
+			global_var:indo_cand_12 ?= { save_scope_as = indo_election_winner }
 		}
 
 		set_global_variable = { name = indo_last_winner_votes value = local_var:best_votes }
@@ -379,7 +409,7 @@ indo_election.5 = {
 	}
 }
 
-# 6. Winner Announcement Pop-up (Non-AI Players)
+# 6. Winner Announcement Pop-up (Non-AI Players Only)
 indo_election.6 = {
 	type = country_event
 	placement = root

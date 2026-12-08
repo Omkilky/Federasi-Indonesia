@@ -6,18 +6,9 @@ gov_indo_constituent_state = {
 	female_ruler = "RULER_TITLE_STATE_GOVERNOR"
 
 	possible = {
+		is_subject_of = c:IDO
 		is_subject_type = subject_type_special_administrative_region
-		OR = {
-			c:JEI ?= this
-			c:JCI ?= this
-			c:SNN ?= this
-			c:SCC ?= this
-			c:SSC ?= this
-			c:KLM ?= this
-			c:CLC ?= this
-			c:CMC ?= this
-			c:NTT ?= this
-		}
+		NOT = { c:YOG ?= this }
 	}
 
 	on_government_type_change = {

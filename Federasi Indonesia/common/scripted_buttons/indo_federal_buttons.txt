@@ -3,6 +3,7 @@ je_indo_no_confidence_button = {
 	desc = "je_indo_no_confidence_button_desc"
 
 	visible = {
+		is_ai = no
 		is_subject_of = c:IDO
 		is_subject_type = subject_type_special_administrative_region
 	}
@@ -28,13 +29,16 @@ je_indo_no_confidence_button = {
 				change_relations = { country = root value = -15 }
 			}
 		}
-		# Recalculate No-Confidence majority (1 state = 1 vote)
+		# Recalculate player-only No-Confidence majority (1 player state = 1 vote)
 		set_global_variable = { name = indo_no_confidence_count value = 0 }
-		set_global_variable = { name = indo_federal_states_count value = 0 }
+		set_global_variable = { name = indo_player_states_count value = 0 }
 		c:IDO ?= {
 			every_subject_or_below = {
-				limit = { is_subject_type = subject_type_special_administrative_region }
-				change_global_variable = { name = indo_federal_states_count add = 1 }
+				limit = {
+					is_subject_type = subject_type_special_administrative_region
+					is_ai = no
+				}
+				change_global_variable = { name = indo_player_states_count add = 1 }
 				if = {
 					limit = { has_variable = indo_voted_no_confidence }
 					change_global_variable = { name = indo_no_confidence_count add = 1 }
@@ -45,7 +49,8 @@ je_indo_no_confidence_button = {
 		change_local_variable = { name = double_votes multiply = 2 }
 		if = {
 			limit = {
-				local_var:double_votes > global_var:indo_federal_states_count
+				global_var:indo_player_states_count > 0
+				local_var:double_votes > global_var:indo_player_states_count
 			}
 			# Majority reached -> reset all votes and immediately trigger Presidential Election!
 			c:IDO ?= {
@@ -65,6 +70,7 @@ je_indo_register_candidate_button = {
 	desc = "je_indo_register_candidate_button_desc"
 
 	visible = {
+		is_ai = no
 		has_global_variable = indo_election_active
 		OR = {
 			c:IDO ?= this
@@ -97,6 +103,7 @@ je_indo_decline_candidate_button = {
 	desc = "je_indo_decline_candidate_button_desc"
 
 	visible = {
+		is_ai = no
 		has_global_variable = indo_election_active
 		OR = {
 			c:IDO ?= this
@@ -123,4 +130,3 @@ je_indo_decline_candidate_button = {
 		set_variable = indo_declined_candidacy
 	}
 }
-
