@@ -1,0 +1,121 @@
+je_indo_no_confidence_button = {
+	name = "je_indo_no_confidence_button"
+	desc = "je_indo_no_confidence_button_desc"
+
+	visible = {
+		is_subject_of = c:IDO
+		is_subject_type = subject_type_special_administrative_region
+	}
+
+	possible = {
+		custom_tooltip = {
+			text = "je_indo_no_confidence_voted_tt"
+			NOT = { has_variable = indo_voted_no_confidence }
+		}
+		custom_tooltip = {
+			text = "je_indo_election_not_active_tt"
+			NOT = { has_global_variable = indo_election_active }
+		}
+	}
+
+	effect = {
+		set_variable = indo_voted_no_confidence
+		c:IDO ?= {
+			change_relations = { country = root value = -15 }
+		}
+		# Recalculate No-Confidence majority (1 state = 1 vote)
+		set_global_variable = { name = indo_no_confidence_count value = 0 }
+		set_global_variable = { name = indo_federal_states_count value = 0 }
+		c:IDO ?= {
+			every_subject_or_below = {
+				limit = { is_subject_type = subject_type_special_administrative_region }
+				change_global_variable = { name = indo_federal_states_count add = 1 }
+				if = {
+					limit = { has_variable = indo_voted_no_confidence }
+					change_global_variable = { name = indo_no_confidence_count add = 1 }
+				}
+			}
+		}
+		set_local_variable = { name = double_votes value = global_var:indo_no_confidence_count }
+		change_local_variable = { name = double_votes multiply = 2 }
+		if = {
+			limit = {
+				local_var:double_votes > global_var:indo_federal_states_count
+			}
+			# Majority reached -> reset all votes and immediately trigger Presidential Election!
+			c:IDO ?= {
+				every_subject_or_below = {
+					limit = { has_variable = indo_voted_no_confidence }
+					remove_variable = indo_voted_no_confidence
+				}
+				set_global_variable = { name = indo_no_confidence_count value = 0 }
+				trigger_event = { id = indo_election.1 popup = yes }
+			}
+		}
+	}
+}
+
+je_indo_register_candidate_button = {
+	name = "je_indo_register_candidate_button"
+	desc = "je_indo_register_candidate_button_desc"
+
+	visible = {
+		has_global_variable = indo_election_active
+		OR = {
+			c:IDO ?= this
+			AND = {
+				is_subject_of = c:IDO
+				is_subject_type = subject_type_special_administrative_region
+			}
+		}
+	}
+
+	possible = {
+		custom_tooltip = {
+			text = "je_indo_election_reg_phase_tt"
+			global_var:indo_election_phase == 1
+		}
+		custom_tooltip = {
+			text = "je_indo_not_registered_tt"
+			NOT = { has_variable = indo_is_candidate }
+			NOT = { has_variable = indo_declined_candidacy }
+		}
+	}
+
+	effect = {
+		set_variable = indo_is_candidate
+	}
+}
+
+je_indo_decline_candidate_button = {
+	name = "je_indo_decline_candidate_button"
+	desc = "je_indo_decline_candidate_button_desc"
+
+	visible = {
+		has_global_variable = indo_election_active
+		OR = {
+			c:IDO ?= this
+			AND = {
+				is_subject_of = c:IDO
+				is_subject_type = subject_type_special_administrative_region
+			}
+		}
+	}
+
+	possible = {
+		custom_tooltip = {
+			text = "je_indo_election_reg_phase_tt"
+			global_var:indo_election_phase == 1
+		}
+		custom_tooltip = {
+			text = "je_indo_not_registered_tt"
+			NOT = { has_variable = indo_is_candidate }
+			NOT = { has_variable = indo_declined_candidacy }
+		}
+	}
+
+	effect = {
+		set_variable = indo_declined_candidacy
+	}
+}
+

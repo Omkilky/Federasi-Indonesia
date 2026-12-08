@@ -45,3 +45,33 @@ net_wp_council_cost = {
 	country_bureaucracy_add = -200
 	country_influence_add = -150
 }
+
+# Federal Hierarchy Modifiers
+indo_federal_base_authority = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_negative.dds
+	country_authority_mult = -0.25
+}
+
+indo_federal_subsidy_mod = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_coins_positive.dds
+	country_liberty_desire_add = -0.10
+	country_prestige_mult = 0.05
+}
+
+indo_federal_tax_hike_mod = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_coins_negative.dds
+	country_liberty_desire_add = 0.10
+}
+
+indo_federal_autonomy_relax_mod = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
+	country_authority_mult = 0.15
+	country_liberty_desire_add = -0.05
+}
+
+indo_federal_autonomy_penalty_mod = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds
+	country_authority_mult = -0.25
+	country_liberty_desire_add = 0.10
+}
+

@@ -1,0 +1,27 @@
+je_indo_presidential_election = {
+	icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+	group = je_group_political_organs
+
+	scripted_button = je_indo_register_candidate_button
+	scripted_button = je_indo_decline_candidate_button
+
+	possible = {
+		has_global_variable = indo_election_active
+		OR = {
+			c:IDO ?= this
+			AND = {
+				is_subject_of = c:IDO
+				is_subject_type = subject_type_special_administrative_region
+			}
+		}
+	}
+
+	complete = {
+		NOT = { has_global_variable = indo_election_active }
+	}
+
+	weight = 1500
+	should_be_pinned_by_default = yes
+	transferable = no
+	progressbar = no
+}

@@ -1,0 +1,400 @@
+namespace = indo_federal
+
+# Voluntary Integration Proposal (Target Constituent State / YOG)
+indo_federal.1 = {
+	type = country_event
+	placement = root
+
+	title = indo_federal.1.t
+	desc = indo_federal.1.d
+
+	event_image = { texture = "unspecific_signed_contract" }
+	icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	duration = 1
+
+	option = {
+		name = indo_federal.1.a
+		default_option = yes
+		c:IDO ?= {
+			annex_with_incorporation = root
+		}
+		ai_chance = {
+			base = 75
+			modifier = {
+				trigger = { liberty_desire >= 15 }
+				add = -50
+			}
+		}
+	}
+
+	option = {
+		name = indo_federal.1.b
+		add_liberty_desire = 10
+		c:IDO ?= {
+			change_relations = { country = root value = -20 }
+		}
+		ai_chance = {
+			base = 25
+		}
+	}
+}
+
+namespace = indo_election
+
+# 1. Start Presidential Election (Every 6 years starting 1956, OR via No Confidence)
+indo_election.1 = {
+	type = country_event
+	hidden = yes
+
+	trigger = {
+		c:IDO ?= this
+		has_law_or_variant = law_type:law_federal_state
+		NOT = { has_global_variable = indo_election_active }
+		game_date >= 1956.1.1
+		NOT = { has_global_variable = indo_election_cd }
+	}
+
+	immediate = {
+		set_global_variable = indo_election_active
+		set_global_variable = { name = indo_election_phase value = 1 }
+		set_global_variable = { name = indo_election_cd months = 72 }
+
+		# Reset No-Confidence votes whenever an election begins
+		set_global_variable = { name = indo_no_confidence_count value = 0 }
+		every_subject_or_below = {
+			limit = { is_subject_type = subject_type_special_administrative_region }
+			remove_variable = indo_voted_no_confidence
+			remove_variable = indo_is_candidate
+			remove_variable = indo_declined_candidacy
+			remove_variable = indo_has_voted
+		}
+		remove_variable = indo_is_candidate
+		remove_variable = indo_declined_candidacy
+		remove_variable = indo_has_voted
+
+		# Reset vote tallies
+		set_global_variable = { name = indo_votes_IDO value = 0 }
+		set_global_variable = { name = indo_votes_JEI value = 0 }
+		set_global_variable = { name = indo_votes_JCI value = 0 }
+		set_global_variable = { name = indo_votes_SNN value = 0 }
+		set_global_variable = { name = indo_votes_SCC value = 0 }
+		set_global_variable = { name = indo_votes_SSC value = 0 }
+		set_global_variable = { name = indo_votes_KLM value = 0 }
+		set_global_variable = { name = indo_votes_CLC value = 0 }
+		set_global_variable = { name = indo_votes_CMC value = 0 }
+		set_global_variable = { name = indo_votes_NTT value = 0 }
+		set_global_variable = { name = indo_votes_YOG value = 0 }
+
+		# Synchronize IDO parliamentary election
+		if = {
+			limit = { in_election_campaign = no }
+			call_election = { months = 2 }
+		}
+
+		# Announce to all non-AI players in IDO + constituent states + YOG
+		if = {
+			limit = { is_ai = no }
+			trigger_event = { id = indo_election.2 popup = yes }
+		}
+		every_subject_or_below = {
+			limit = {
+				is_subject_type = subject_type_special_administrative_region
+				is_ai = no
+			}
+			trigger_event = { id = indo_election.2 popup = yes }
+		}
+
+		# Schedule Voting Phase in 30 days
+		trigger_event = { id = indo_election.3 days = 30 }
+	}
+}
+
+# 2. Election Announcement Pop-up (Non-AI Players)
+indo_election.2 = {
+	type = country_event
+	placement = root
+
+	title = indo_election.2.t
+	desc = indo_election.2.d
+
+	event_image = { texture = "unspecific_politicians_arguing" }
+	icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	duration = 1
+
+	option = {
+		name = indo_election.2.a
+		default_option = yes
+	}
+}
+
+# 3. Close Registration & Open Voting Phase (Day 30)
+indo_election.3 = {
+	type = country_event
+	hidden = yes
+
+	immediate = {
+		set_global_variable = { name = indo_election_phase value = 2 }
+
+		# Ensure at least 1 candidate (incumbent IDO) if nobody registered
+		if = {
+			limit = {
+				NOT = { has_variable = indo_is_candidate }
+				NOT = {
+					any_subject_or_below = {
+						is_subject_type = subject_type_special_administrative_region
+						has_variable = indo_is_candidate
+					}
+				}
+			}
+			set_variable = indo_is_candidate
+		}
+
+		# Send Ballot Event to all non-AI players in IDO + constituent states + YOG
+		if = {
+			limit = { is_ai = no }
+			trigger_event = { id = indo_election.4 popup = yes }
+		}
+		every_subject_or_below = {
+			limit = {
+				is_subject_type = subject_type_special_administrative_region
+				is_ai = no
+			}
+			trigger_event = { id = indo_election.4 popup = yes }
+		}
+
+		# Schedule Winner Announcement in 30 days
+		trigger_event = { id = indo_election.5 days = 30 }
+	}
+}
+
+# 4. Presidential Ballot Pop-up (Weighted by Population)
+indo_election.4 = {
+	type = country_event
+	placement = root
+
+	title = indo_election.4.t
+	desc = indo_election.4.d
+
+	event_image = { texture = "unspecific_politicians_arguing" }
+	icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	duration = 1
+
+	immediate = {
+		set_local_variable = { name = pop_weight value = total_population }
+		change_local_variable = { name = pop_weight divide = 100000 }
+		if = {
+			limit = { local_var:pop_weight < 1 }
+			set_local_variable = { name = pop_weight value = 1 }
+		}
+		set_variable = { name = indo_my_vote_weight value = local_var:pop_weight }
+	}
+
+	option = {
+		name = indo_election.4.ido
+		trigger = { c:IDO ?= { has_variable = indo_is_candidate } }
+		change_global_variable = { name = indo_votes_IDO add = var:indo_my_vote_weight }
+		set_variable = indo_has_voted
+	}
+	option = {
+		name = indo_election.4.jei
+		trigger = { c:JEI ?= { has_variable = indo_is_candidate } }
+		change_global_variable = { name = indo_votes_JEI add = var:indo_my_vote_weight }
+		set_variable = indo_has_voted
+	}
+	option = {
+		name = indo_election.4.jci
+		trigger = { c:JCI ?= { has_variable = indo_is_candidate } }
+		change_global_variable = { name = indo_votes_JCI add = var:indo_my_vote_weight }
+		set_variable = indo_has_voted
+	}
+	option = {
+		name = indo_election.4.snn
+		trigger = { c:SNN ?= { has_variable = indo_is_candidate } }
+		change_global_variable = { name = indo_votes_SNN add = var:indo_my_vote_weight }
+		set_variable = indo_has_voted
+	}
+	option = {
+		name = indo_election.4.scc
+		trigger = { c:SCC ?= { has_variable = indo_is_candidate } }
+		change_global_variable = { name = indo_votes_SCC add = var:indo_my_vote_weight }
+		set_variable = indo_has_voted
+	}
+	option = {
+		name = indo_election.4.ssc
+		trigger = { c:SSC ?= { has_variable = indo_is_candidate } }
+		change_global_variable = { name = indo_votes_SSC add = var:indo_my_vote_weight }
+		set_variable = indo_has_voted
+	}
+	option = {
+		name = indo_election.4.klm
+		trigger = { c:KLM ?= { has_variable = indo_is_candidate } }
+		change_global_variable = { name = indo_votes_KLM add = var:indo_my_vote_weight }
+		set_variable = indo_has_voted
+	}
+	option = {
+		name = indo_election.4.clc
+		trigger = { c:CLC ?= { has_variable = indo_is_candidate } }
+		change_global_variable = { name = indo_votes_CLC add = var:indo_my_vote_weight }
+		set_variable = indo_has_voted
+	}
+	option = {
+		name = indo_election.4.cmc
+		trigger = { c:CMC ?= { has_variable = indo_is_candidate } }
+		change_global_variable = { name = indo_votes_CMC add = var:indo_my_vote_weight }
+		set_variable = indo_has_voted
+	}
+	option = {
+		name = indo_election.4.ntt
+		trigger = { c:NTT ?= { has_variable = indo_is_candidate } }
+		change_global_variable = { name = indo_votes_NTT add = var:indo_my_vote_weight }
+		set_variable = indo_has_voted
+	}
+	option = {
+		name = indo_election.4.yog
+		trigger = { c:YOG ?= { has_variable = indo_is_candidate } }
+		change_global_variable = { name = indo_votes_YOG add = var:indo_my_vote_weight }
+		set_variable = indo_has_voted
+	}
+}
+
+# 5. Tally Votes & Announce Winner (Day 60)
+indo_election.5 = {
+	type = country_event
+	hidden = yes
+
+	immediate = {
+		set_local_variable = { name = best_votes value = -1 }
+		save_scope_as = indo_election_winner
+
+		if = {
+			limit = {
+				has_variable = indo_is_candidate
+				global_var:indo_votes_IDO > local_var:best_votes
+			}
+			set_local_variable = { name = best_votes value = global_var:indo_votes_IDO }
+			save_scope_as = indo_election_winner
+		}
+		if = {
+			limit = {
+				c:JEI ?= { has_variable = indo_is_candidate }
+				global_var:indo_votes_JEI > local_var:best_votes
+			}
+			set_local_variable = { name = best_votes value = global_var:indo_votes_JEI }
+			c:JEI = { save_scope_as = indo_election_winner }
+		}
+		if = {
+			limit = {
+				c:JCI ?= { has_variable = indo_is_candidate }
+				global_var:indo_votes_JCI > local_var:best_votes
+			}
+			set_local_variable = { name = best_votes value = global_var:indo_votes_JCI }
+			c:JCI = { save_scope_as = indo_election_winner }
+		}
+		if = {
+			limit = {
+				c:SNN ?= { has_variable = indo_is_candidate }
+				global_var:indo_votes_SNN > local_var:best_votes
+			}
+			set_local_variable = { name = best_votes value = global_var:indo_votes_SNN }
+			c:SNN = { save_scope_as = indo_election_winner }
+		}
+		if = {
+			limit = {
+				c:SCC ?= { has_variable = indo_is_candidate }
+				global_var:indo_votes_SCC > local_var:best_votes
+			}
+			set_local_variable = { name = best_votes value = global_var:indo_votes_SCC }
+			c:SCC = { save_scope_as = indo_election_winner }
+		}
+		if = {
+			limit = {
+				c:SSC ?= { has_variable = indo_is_candidate }
+				global_var:indo_votes_SSC > local_var:best_votes
+			}
+			set_local_variable = { name = best_votes value = global_var:indo_votes_SSC }
+			c:SSC = { save_scope_as = indo_election_winner }
+		}
+		if = {
+			limit = {
+				c:KLM ?= { has_variable = indo_is_candidate }
+				global_var:indo_votes_KLM > local_var:best_votes
+			}
+			set_local_variable = { name = best_votes value = global_var:indo_votes_KLM }
+			c:KLM = { save_scope_as = indo_election_winner }
+		}
+		if = {
+			limit = {
+				c:CLC ?= { has_variable = indo_is_candidate }
+				global_var:indo_votes_CLC > local_var:best_votes
+			}
+			set_local_variable = { name = best_votes value = global_var:indo_votes_CLC }
+			c:CLC = { save_scope_as = indo_election_winner }
+		}
+		if = {
+			limit = {
+				c:CMC ?= { has_variable = indo_is_candidate }
+				global_var:indo_votes_CMC > local_var:best_votes
+			}
+			set_local_variable = { name = best_votes value = global_var:indo_votes_CMC }
+			c:CMC = { save_scope_as = indo_election_winner }
+		}
+		if = {
+			limit = {
+				c:NTT ?= { has_variable = indo_is_candidate }
+				global_var:indo_votes_NTT > local_var:best_votes
+			}
+			set_local_variable = { name = best_votes value = global_var:indo_votes_NTT }
+			c:NTT = { save_scope_as = indo_election_winner }
+		}
+		if = {
+			limit = {
+				c:YOG ?= { has_variable = indo_is_candidate }
+				global_var:indo_votes_YOG > local_var:best_votes
+			}
+			set_local_variable = { name = best_votes value = global_var:indo_votes_YOG }
+			c:YOG = { save_scope_as = indo_election_winner }
+		}
+
+		set_global_variable = { name = indo_last_winner_votes value = local_var:best_votes }
+		remove_global_variable = indo_election_active
+		remove_global_variable = indo_election_phase
+
+		if = {
+			limit = { is_ai = no }
+			trigger_event = { id = indo_election.6 popup = yes }
+		}
+		every_subject_or_below = {
+			limit = {
+				is_subject_type = subject_type_special_administrative_region
+				is_ai = no
+			}
+			trigger_event = { id = indo_election.6 popup = yes }
+		}
+	}
+}
+
+# 6. Winner Announcement Pop-up (Non-AI Players)
+indo_election.6 = {
+	type = country_event
+	placement = root
+
+	title = indo_election.6.t
+	desc = indo_election.6.d
+
+	event_image = { texture = "unspecific_signed_contract" }
+	icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	duration = 1
+
+	option = {
+		name = indo_election.6.a
+		default_option = yes
+	}
+}

@@ -1,0 +1,221 @@
+# Two-Way Federal Interactions: IDO -> Constituent States & Yogyakarta
+
+indo_federal_subsidy = {
+	groups = { overlord }
+	requires_approval = no
+	should_notify_third_parties = no
+	show_effect_in_tooltip = yes
+
+	texture = "gfx/interface/icons/diplomatic_action_icons/decrease_payments.dds"
+
+	potential = {
+		c:IDO ?= this
+		scope:target_country = {
+			is_subject_of = root
+			is_subject_type = subject_type_special_administrative_region
+		}
+	}
+
+	possible = {
+		custom_tooltip = {
+			text = "indo_federal_subsidy_cd_tt"
+			scope:target_country = {
+				NOT = { has_variable = indo_subsidy_cd }
+			}
+		}
+	}
+
+	accept_effect = {
+		change_relations = { country = scope:target_country value = 15 }
+		if = {
+			limit = {
+				has_diplomatic_pact = { who = scope:target_country type = raise_payments }
+			}
+			remove_diplomatic_pact = { country = scope:target_country type = raise_payments }
+		}
+		if = {
+			limit = {
+				NOT = { has_diplomatic_pact = { who = scope:target_country type = decrease_payments } }
+			}
+			create_diplomatic_pact = { country = scope:target_country type = decrease_payments }
+		}
+		scope:target_country = {
+			set_variable = { name = indo_subsidy_cd months = 24 }
+			if = {
+				limit = { has_modifier = indo_federal_tax_hike_mod }
+				remove_modifier = indo_federal_tax_hike_mod
+			}
+			add_modifier = { name = indo_federal_subsidy_mod months = 24 }
+			add_liberty_desire = -10
+		}
+	}
+}
+
+indo_federal_tax_hike = {
+	groups = { overlord }
+	requires_approval = no
+	should_notify_third_parties = no
+	show_effect_in_tooltip = yes
+
+	texture = "gfx/interface/icons/diplomatic_action_icons/raise_payments.dds"
+
+	potential = {
+		c:IDO ?= this
+		scope:target_country = {
+			is_subject_of = root
+			is_subject_type = subject_type_special_administrative_region
+		}
+	}
+
+	possible = {
+		custom_tooltip = {
+			text = "indo_federal_tax_hike_cd_tt"
+			scope:target_country = {
+				NOT = { has_variable = indo_tax_hike_cd }
+			}
+		}
+	}
+
+	accept_effect = {
+		change_relations = { country = scope:target_country value = -15 }
+		if = {
+			limit = {
+				has_diplomatic_pact = { who = scope:target_country type = decrease_payments }
+			}
+			remove_diplomatic_pact = { country = scope:target_country type = decrease_payments }
+		}
+		if = {
+			limit = {
+				scope:target_country = { liberty_desire < 75 }
+				NOT = { has_diplomatic_pact = { who = scope:target_country type = raise_payments } }
+			}
+			create_diplomatic_pact = { country = scope:target_country type = raise_payments }
+		}
+		scope:target_country = {
+			set_variable = { name = indo_tax_hike_cd months = 24 }
+			if = {
+				limit = { has_modifier = indo_federal_subsidy_mod }
+				remove_modifier = indo_federal_subsidy_mod
+			}
+			add_modifier = { name = indo_federal_tax_hike_mod months = 24 }
+			add_liberty_desire = 10
+		}
+	}
+}
+
+indo_relaksasi_otonomi = {
+	groups = { overlord }
+	requires_approval = no
+	should_notify_third_parties = no
+	show_effect_in_tooltip = yes
+
+	texture = "gfx/interface/icons/diplomatic_action_icons/da_increase_autonomy.dds"
+
+	potential = {
+		c:IDO ?= this
+		scope:target_country = {
+			is_subject_of = root
+			is_subject_type = subject_type_special_administrative_region
+		}
+	}
+
+	possible = {
+		custom_tooltip = {
+			text = "indo_autonomy_cd_tt"
+			scope:target_country = {
+				NOT = { has_variable = indo_autonomy_cd }
+			}
+		}
+	}
+
+	accept_effect = {
+		change_relations = { country = scope:target_country value = 10 }
+		scope:target_country = {
+			set_variable = { name = indo_autonomy_cd months = 24 }
+			if = {
+				limit = { has_modifier = indo_federal_autonomy_penalty_mod }
+				remove_modifier = indo_federal_autonomy_penalty_mod
+			}
+			add_modifier = { name = indo_federal_autonomy_relax_mod months = 24 }
+			add_liberty_desire = -5
+		}
+	}
+}
+
+indo_penalty_otonomi = {
+	groups = { overlord }
+	requires_approval = no
+	should_notify_third_parties = no
+	show_effect_in_tooltip = yes
+
+	texture = "gfx/interface/icons/diplomatic_action_icons/da_decrease_autonomy.dds"
+
+	potential = {
+		c:IDO ?= this
+		scope:target_country = {
+			is_subject_of = root
+			is_subject_type = subject_type_special_administrative_region
+		}
+	}
+
+	possible = {
+		custom_tooltip = {
+			text = "indo_autonomy_cd_tt"
+			scope:target_country = {
+				NOT = { has_variable = indo_autonomy_cd }
+			}
+		}
+	}
+
+	accept_effect = {
+		change_relations = { country = scope:target_country value = -15 }
+		scope:target_country = {
+			set_variable = { name = indo_autonomy_cd months = 24 }
+			if = {
+				limit = { has_modifier = indo_federal_autonomy_relax_mod }
+				remove_modifier = indo_federal_autonomy_relax_mod
+			}
+			add_modifier = { name = indo_federal_autonomy_penalty_mod months = 24 }
+			add_liberty_desire = 10
+		}
+	}
+}
+
+indo_integrasi_sukarela = {
+	groups = { overlord }
+	requires_approval = no
+	should_notify_third_parties = yes
+	show_effect_in_tooltip = yes
+
+	texture = "gfx/interface/icons/diplomatic_action_icons/annex_subject.dds"
+
+	potential = {
+		c:IDO ?= this
+		scope:target_country = {
+			is_subject_of = root
+			is_subject_type = subject_type_special_administrative_region
+		}
+	}
+
+	possible = {
+		scope:target_country = {
+			liberty_desire < 20
+			relations:c:IDO >= 50
+			is_at_war = no
+		}
+		is_at_war = no
+		custom_tooltip = {
+			text = "indo_integration_cd_tt"
+			scope:target_country = {
+				NOT = { has_variable = indo_integration_cd }
+			}
+		}
+	}
+
+	accept_effect = {
+		scope:target_country = {
+			set_variable = { name = indo_integration_cd months = 24 }
+			trigger_event = { id = indo_federal.1 popup = yes }
+		}
+	}
+}

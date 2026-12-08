@@ -110,7 +110,7 @@
  # Federal States JE (United States of Indonesia)
  je_indo_federal_states:0 "Constituent States of the Federation"
  je_indo_federal_states_reason:0 "Under the 1949 Constitution of the United States of Indonesia, the Republic is organized as a federation of autonomous constituent states (Negara Bagian) and special autonomous regions. Maintaining their loyalty and cohesion is vital to holding the Federation together."
- je_indo_federal_states_status:0 "Active Constituent States: [GetPlayer.MakeScope.Var('indo_federal_states_count').GetValue|0]\nAverage Liberty Desire: [GetPlayer.MakeScope.Var('indo_federal_avg_liberty_desire').GetValue|1]"
+ je_indo_federal_states_status:0 "Active Constituent States: [GetGlobalVariable('indo_federal_states_count').GetValue|0]\nAverage Liberty Desire: [GetGlobalVariable('indo_federal_avg_liberty_desire').GetValue|1]\nVotes of No Confidence: [GetGlobalVariable('indo_no_confidence_count').GetValue|0] / [GetGlobalVariable('indo_federal_states_count').GetValue|0]"
 
  # Federal Constituent State Characters
  Achmad_Kusumonegoro_first_name:0 "R.T.P. Achmad"
@@ -260,6 +260,84 @@
  indo_eras.3.t:0 "Reformers and Thinkers of the 1970s"
  indo_eras.3.d:0 "A fresh wave of intellectuals, Islamic modernists, and labor leaders emerges across Indonesia, including Emil Salim, Nurcholish Madjid, and Agus Sudono."
  indo_eras.3.a:0 "New voices shape the Republic."
+
+ # Federal Hierarchy Modifiers
+ indo_federal_base_authority:0 "Federal Constitutional Constraints"
+ indo_federal_subsidy_mod:0 "Federal Subsidy"
+ indo_federal_tax_hike_mod:0 "Federal Tax Hike"
+ indo_federal_autonomy_relax_mod:0 "Relaxed Regional Autonomy"
+ indo_federal_autonomy_penalty_mod:0 "Federal Autonomy Penalty"
+
+ # Two-Way Federal Diplomatic Actions
+ indo_federal_subsidy:0 "Grant Federal Subsidy"
+ indo_federal_subsidy_desc:0 "Reduce federal payments from this Constituent State, improve relations, and lower Liberty Desire for 24 months."
+ indo_federal_subsidy_action_name:0 "Grant Federal Subsidy"
+ indo_federal_subsidy_cd_tt:0 "Has not received a Federal Subsidy within the last 24 months"
+
+ indo_federal_tax_hike:0 "Impose Federal Tax Hike"
+ indo_federal_tax_hike_desc:0 "Increase federal payments from this Constituent State at the cost of relations and higher Liberty Desire for 24 months."
+ indo_federal_tax_hike_action_name:0 "Impose Federal Tax Hike"
+ indo_federal_tax_hike_cd_tt:0 "Has not had a Federal Tax Hike within the last 24 months"
+
+ indo_relaksasi_otonomi:0 "Relax Autonomy"
+ indo_relaksasi_otonomi_desc:0 "Grant greater administrative autonomy (+15% Authority) and lower Liberty Desire for 24 months."
+ indo_relaksasi_otonomi_action_name:0 "Relax Autonomy"
+
+ indo_penalty_otonomi:0 "Impose Autonomy Penalty"
+ indo_penalty_otonomi_desc:0 "Restrict administrative autonomy (-25% Authority) and increase central oversight at the cost of higher Liberty Desire for 24 months."
+ indo_penalty_otonomi_action_name:0 "Impose Autonomy Penalty"
+
+ indo_autonomy_cd_tt:0 "Autonomy status has not been adjusted within the last 24 months"
+
+ indo_integrasi_sukarela:0 "Propose Voluntary Integration"
+ indo_integrasi_sukarela_desc:0 "Invite this loyal Constituent State to voluntarily dissolve into the central government of the United States of Indonesia."
+ indo_integrasi_sukarela_action_name:0 "Propose Voluntary Integration"
+ indo_integration_cd_tt:0 "Has not been proposed integration within the last 24 months"
+
+ # Federal Buttons & Tooltips
+ je_indo_no_confidence_button:0 "Vote of No Confidence"
+ je_indo_no_confidence_button_desc:0 "Cast your Constituent State's Senate vote of no confidence against the current Federal Government. If a majority of Constituent States vote yes, an immediate Presidential Election will be called."
+ je_indo_no_confidence_voted_tt:0 "Has not yet cast a Vote of No Confidence in the current term"
+ je_indo_election_not_active_tt:0 "A Federal Presidential Election is not currently in progress"
+
+ # MP Presidential Election JE & Buttons
+ je_indo_presidential_election:0 "Federal Presidential Election"
+ je_indo_presidential_election_reason:0 "The United States of Indonesia has entered a Federal Presidential Election cycle. Non-AI players may declare their candidacy within 30 days before all constituent states and the central government cast population-weighted ballots."
+ je_indo_register_candidate_button:0 "Declare Presidential Candidacy"
+ je_indo_register_candidate_button_desc:0 "Enter your country as a candidate for the Federal Presidency in the upcoming vote."
+ je_indo_decline_candidate_button:0 "Decline Candidacy"
+ je_indo_decline_candidate_button_desc:0 "Abstain from running as a candidate in this Presidential Election."
+ je_indo_election_reg_phase_tt:0 "The election is currently in the 30-day Candidate Registration phase"
+ je_indo_not_registered_tt:0 "Has not yet declared or declined candidacy in this election"
+
+ # Federal & Election Events
+ indo_federal.1.t:0 "Proposal for Voluntary Integration"
+ indo_federal.1.d:0 "Jakarta has formally invited our state to dissolve its autonomous administration and integrate directly into the central government of the United States of Indonesia."
+ indo_federal.1.a:0 "Accept integration into the central government."
+ indo_federal.1.b:0 "Decline and preserve our state's autonomy."
+
+ indo_election.2.t:0 "Federal Presidential Election Announced"
+ indo_election.2.d:0 "The Federal Presidential Election cycle has begun! Players have 30 days to declare or decline their candidacy in the Federal Presidential Election Journal Entry before population-weighted voting opens."
+ indo_election.2.a:0 "Open the candidate registration."
+
+ indo_election.4.t:0 "Federal Presidential Ballot"
+ indo_election.4.d:0 "Candidate registration has closed. Cast your state's vote (weighted by population: [GetPlayer.MakeScope.Var('indo_my_vote_weight').GetValue|0] votes) for the next President of the United States of Indonesia!"
+ indo_election.4.ido:0 "Vote for United States of Indonesia (Central Government)"
+ indo_election.4.jei:0 "Vote for East Java"
+ indo_election.4.jci:0 "Vote for Central Java"
+ indo_election.4.snn:0 "Vote for North Sumatra"
+ indo_election.4.scc:0 "Vote for Central Sumatra"
+ indo_election.4.ssc:0 "Vote for South Sumatra"
+ indo_election.4.klm:0 "Vote for Kalimantan"
+ indo_election.4.clc:0 "Vote for Sulawesi"
+ indo_election.4.cmc:0 "Vote for Maluku"
+ indo_election.4.ntt:0 "Vote for Nusa Tenggara"
+ indo_election.4.yog:0 "Vote for Yogyakarta"
+
+ indo_election.6.t:0 "Presidential Election Results"
+ indo_election.6.d:0 "All ballots have been counted! [SCOPE.sCountry('indo_election_winner').GetName] has won the Federal Presidential Election with [GetGlobalVariable('indo_last_winner_votes').GetValue|0] population-weighted votes.\n\nIf a Constituent State won the election, please swap countries with the IDO player manually in the Multiplayer lobby."
+ indo_election.6.a:0 "Long live the Federation!"
+
 
 
 
