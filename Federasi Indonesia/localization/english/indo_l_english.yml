@@ -323,15 +323,15 @@
  indo_election.6.a:0 "Long live the Federation!"
 
  # Custom Indonesian Political Party Names (IDO & All Constituent States)
- party_indo_centrist:0 "Indonesian Centrist Party"
- party_indo_progressive:0 "Indonesian Progressive Party"
- party_indo_liberal:0 "Indonesian Liberal Party"
- party_indo_libertarian:0 "Indonesian Libertarian Party"
- party_indo_conservative:0 "Indonesian Conservative Party"
- party_indo_traditionalist:0 "Indonesian Traditionalist Party"
- party_indo_socialist:0 "Indonesian Socialist Party"
- party_indo_communist:0 "Indonesian Communist Party"
- party_indo_fascist:0 "Indonesian Nationalist Front"
+ party_indo_centrist:0 "Pancasila Unity Party"
+ party_indo_progressive:0 "Marhaenist People's Party"
+ party_indo_liberal:0 "Nusantara Democratic Party"
+ party_indo_libertarian:0 "Federal Autonomy League"
+ party_indo_conservative:0 "Nusantara National Front"
+ party_indo_traditionalist:0 "Islamic Consultative Party"
+ party_indo_socialist:0 "People's Sovereign Movement"
+ party_indo_communist:0 "Indonesian Communist Party (PKI)"
+ party_indo_fascist:0 "Garuda Vanguard"
 
 
 
