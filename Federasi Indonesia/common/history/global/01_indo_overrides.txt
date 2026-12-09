@@ -27,9 +27,16 @@ GLOBAL = {
 		set_variable = IDO_ETM_war_hiw				# East Timor Conflict - Can adapt later!
 
 		# Ensure Conservative/National coalition (Civil Service + Rural Folk + Landowners) leads government
-		ig:ig_bureaucrats ?= { add_ruling_interest_group = yes }
+		ig:ig_intelligentsia ?= { add_ruling_interest_group = yes }
 		ig:ig_rural_folk ?= { add_ruling_interest_group = yes }
 		ig:ig_landowners ?= { add_ruling_interest_group = yes }
+
+		# Also keep constituent states aligned after 00_global.txt overwrites
+		every_subject_or_below = {
+			limit = { is_subject_type = subject_type_special_administrative_region }
+			activate_law = law_type:law_very_low_anti_corruption
+			activate_law = law_type:law_social_hierarchy_0_enforced
+		}
 	}
 
 	# Disable CWE's built-in West Papua events (handled by Federasi Indonesia JE instead)
