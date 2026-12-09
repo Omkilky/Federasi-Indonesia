@@ -49,7 +49,7 @@ net_wp_council_cost = {
 # Federal Hierarchy Modifiers
 indo_federal_base_authority = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_negative.dds
-	country_authority_mult = -0.25
+	country_authority_mult = -0.75
 }
 
 indo_federal_tax_hike_mod = {
