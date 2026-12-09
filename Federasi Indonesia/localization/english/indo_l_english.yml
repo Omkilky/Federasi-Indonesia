@@ -110,7 +110,7 @@
  # Federal States JE (United States of Indonesia)
  je_indo_federal_states:0 "Constituent States of the Federation"
  je_indo_federal_states_reason:0 "Under the 1949 Constitution of the United States of Indonesia, the Republic is organized as a federation of autonomous constituent states (Negara Bagian) and special autonomous regions. Maintaining their loyalty and cohesion is vital to holding the Federation together."
- je_indo_federal_states_status:0 "Active Constituent States: [GetGlobalVariable('indo_federal_states_count').GetValue|0]\nAverage Liberty Desire: [GetGlobalVariable('indo_federal_avg_liberty_desire').GetValue|1]\nVotes of No Confidence: [GetGlobalVariable('indo_no_confidence_count').GetValue|0] / [GetGlobalVariable('indo_player_states_count').GetValue|0] Players ([GetGlobalVariable('indo_no_confidence_pct').GetValue|0]% — 50% + 1 required)"
+ je_indo_federal_states_status:0 "Active Constituent States: [GetGlobalVariable('indo_federal_states_count').GetValue|0]\nAverage Liberty Desire: [GetGlobalVariable('indo_federal_avg_liberty_desire').GetValue|1]\nVotes of No Confidence: [GetGlobalVariable('indo_no_confidence_count').GetValue|0] / [GetGlobalVariable('indo_player_states_count').GetValue|0] Players ([GetGlobalVariable('indo_no_confidence_pct').GetValue|0]% â€” 50% + 1 required)"
 
  # Federal Constituent State Characters
  Achmad_Kusumonegoro_first_name:0 "R.T.P. Achmad"
@@ -322,16 +322,16 @@
  indo_election.6.d:0 "All ballots have been counted! [SCOPE.sCountry('indo_election_winner').GetName] has won the Federal Presidential Election with [GetGlobalVariable('indo_last_winner_votes').GetValue|0] population-weighted votes.\n\nIf a Constituent State won the election, please swap countries with the IDO player manually in the Multiplayer lobby."
  indo_election.6.a:0 "Long live the Federation!"
 
- # Custom Indonesian Political Party Names (IDO & All Constituent States)
- party_indo_centrist:0 "Pancasila Unity Party"
- party_indo_progressive:0 "Marhaenist People's Party"
- party_indo_liberal:0 "Nusantara Democratic Party"
- party_indo_libertarian:0 "Federal Autonomy League"
- party_indo_conservative:0 "Nusantara National Front"
- party_indo_traditionalist:0 "Islamic Consultative Party"
- party_indo_socialist:0 "People's Sovereign Movement"
- party_indo_communist:0 "Indonesian Communist Party (PKI)"
- party_indo_fascist:0 "Garuda Vanguard"
+ # Custom Political Party Names (IDO & Constituent States)
+ party_centrist_indo:0 "Partai Persatuan Indonesia"
+ party_progressive_indo:0 "Partai Nasional Indonesia"
+ party_liberal_indo:0 "Partai Liberal Indonesia"
+ party_libertarian_indo:0 "Partai Federalis Indonesia"
+ party_conservative_indo:0 "Partai Indonesia Raya"
+ party_traditionalist_indo:0 "Partai Rakyat Nusantara"
+ party_socialist_indo:0 "Partai Sosialis Indonesia"
+ party_communist_indo:0 "Partai Komunis Indonesia"
+ party_fascist_indo:0 "Partai Garuda Indonesia"
 
 
 

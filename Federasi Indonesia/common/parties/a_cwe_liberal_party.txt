@@ -5,9 +5,18 @@ liberal_party = {
 	color = { 51 153 255 }
 	
 	name = {
-				first_valid = {
+		first_valid = {
 			triggered_desc = {
-				desc = party_indo_liberal
+				desc = party_liberal_faction
+				trigger = {
+					OR = { 
+						has_law_or_variant = law_type:law_parties_not_allowed
+						has_law_or_variant = law_type:law_single_party_state
+					}
+				}
+			}
+			triggered_desc = {
+				desc = party_liberal_indo
 				trigger = {
 					OR = {
 						c:IDO ?= this
@@ -15,15 +24,6 @@ liberal_party = {
 							is_subject_of = c:IDO
 							is_subject_type = subject_type_special_administrative_region
 						}
-					}
-				}
-			}
-			triggered_desc = {
-				desc = party_liberal_faction
-				trigger = {
-					OR = { 
-						has_law_or_variant = law_type:law_parties_not_allowed
-						has_law_or_variant = law_type:law_single_party_state
 					}
 				}
 			}
