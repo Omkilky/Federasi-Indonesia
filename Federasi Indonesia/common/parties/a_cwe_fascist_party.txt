@@ -1,0 +1,142 @@
+#Economic Spectrum -> Centre
+#Political Spectrum -> Right & Far Right
+
+fascist_party = {
+	color = { 205 201 201 }
+	
+	name = {
+				first_valid = {
+			triggered_desc = {
+				desc = party_indo_fascist
+				trigger = {
+					OR = {
+						c:IDO ?= this
+						AND = {
+							is_subject_of = c:IDO
+							is_subject_type = subject_type_special_administrative_region
+						}
+					}
+				}
+			}
+			triggered_desc = {
+				desc = party_fascist_faction
+				trigger = {
+					OR = { 
+						has_law_or_variant = law_type:law_parties_not_allowed
+						has_law_or_variant = law_type:law_single_party_state
+					}
+				}
+			}
+			triggered_desc = {
+				desc = party_fascist
+				trigger = {
+					always = yes
+				}
+			}
+		}
+	}
+
+	icon = {
+		default = "/gfx/interface/icons/political_parties/fascists.dds"
+	}
+	
+	available_for_interest_group = {
+		NOT = { has_modifier = IG_expelled_fascist_party }
+		IG_not_excluded_from_party_membership = yes
+		OR = {
+			owner = { NOR = { has_law_or_variant = law_type:law_parties_not_allowed has_law_or_variant = law_type:law_dominant_party_state } }
+			is_in_government = yes ig_clout >= 0.10
+		}
+		IG_armed_forces_party_eligibility_check = yes IG_civil_service_party_eligibility_check = yes
+	}
+	
+	join_weight = {
+		value = {
+			value = -8
+			desc = "base_value"
+		}
+		
+		#IG has correct leader political leaning
+		if = {
+			limit = {
+				exists = leader leader = {
+					OR = { 
+						has_ideology_autocratic = yes
+						has_ideology_power_hungry = yes
+					}
+				}
+			}
+			add = {
+				value = 3
+				desc = "from_correct_leader_political_leaning"
+			}
+		}
+		
+		#IG has correct IG general political leaning
+		if = {
+			limit = {
+				OR = { 
+					has_ideology = ideology:ideology_totalitarian
+					has_ideology = ideology:ideology_authoritarian
+				}
+			}
+			add = {
+				value = 3
+				desc = "from_correct_ig_general_political_leaning"
+			}
+		}
+		if = {
+			limit = {
+				OR = {
+					has_ideology = ideology:ideology_progressive
+					
+					has_ideology = ideology:ideology_communist
+					has_ideology = ideology:ideology_social_militarist
+				}
+			}
+			add = {
+				value = -8
+				desc = "from_correct_ig_general_political_leaning"
+			}
+		}
+		
+		#IG has correct IG specific political leaning
+		if = {
+			limit = {
+				OR = { has_ideology = ideology:ideology_militarist has_ideology = ideology:ideology_social_militarist }
+			}
+			add = {
+				value = 3
+				desc = "from_correct_ig_specific_political_leaning"
+			}
+		}
+		
+		#IG has correct IG general economic leaning
+		if = {
+			limit = {
+				OR = {
+					has_ideology = ideology:ideology_right_economy
+					has_ideology = ideology:ideology_centre_economy
+					has_ideology = ideology:ideology_left_economy
+				}
+			}
+			add = {
+				value = 1
+				desc = "from_correct_general_economic_leaning"
+			}
+		}
+		
+		#IG has correct IG specific economic leaning
+		if = {
+			limit = {
+				has_ideology = ideology:ideology_nationalist
+			}
+			add = {
+				value = 1
+				desc = "from_correct_specific_economic_leaning"
+			}
+		}
+		
+	}
+	
+}

@@ -322,6 +322,18 @@
  indo_election.6.d:0 "All ballots have been counted! [SCOPE.sCountry('indo_election_winner').GetName] has won the Federal Presidential Election with [GetGlobalVariable('indo_last_winner_votes').GetValue|0] population-weighted votes.\n\nIf a Constituent State won the election, please swap countries with the IDO player manually in the Multiplayer lobby."
  indo_election.6.a:0 "Long live the Federation!"
 
+ # Custom Indonesian Political Party Names (IDO & All Constituent States)
+ party_indo_centrist:0 "Indonesian Centrist Party"
+ party_indo_progressive:0 "Indonesian Progressive Party"
+ party_indo_liberal:0 "Indonesian Liberal Party"
+ party_indo_libertarian:0 "Indonesian Libertarian Party"
+ party_indo_conservative:0 "Indonesian Conservative Party"
+ party_indo_traditionalist:0 "Indonesian Traditionalist Party"
+ party_indo_socialist:0 "Indonesian Socialist Party"
+ party_indo_communist:0 "Indonesian Communist Party"
+ party_indo_fascist:0 "Indonesian Nationalist Front"
+
+
 
 
 

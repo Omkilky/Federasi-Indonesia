@@ -1,0 +1,117 @@
+#Economic Spectrum ->  Centre
+#Political Spectrum -> Centre
+
+centrist_party = {
+	color = { 117 165 188 }
+	
+	name = {
+				first_valid = {
+			triggered_desc = {
+				desc = party_indo_centrist
+				trigger = {
+					OR = {
+						c:IDO ?= this
+						AND = {
+							is_subject_of = c:IDO
+							is_subject_type = subject_type_special_administrative_region
+						}
+					}
+				}
+			}
+			triggered_desc = {
+				desc = party_centrist_faction
+				trigger = {
+					OR = { 
+						has_law_or_variant = law_type:law_parties_not_allowed
+						has_law_or_variant = law_type:law_single_party_state
+					}
+				}
+			}
+			triggered_desc = {
+				desc = party_centrist
+				trigger = {
+					always = yes
+				}
+			}
+		}
+	}
+	
+	icon = {
+		default = "/gfx/interface/icons/political_parties/military.dds"
+	}
+	
+	# THIS IS RUN ONLY ONCE AT GAME START
+	valid_for_country = {
+		always = yes
+	}
+	
+	available_for_interest_group = {
+		NOT = { has_modifier = IG_expelled_centrist_party }
+		IG_not_excluded_from_party_membership = yes
+		OR = {
+			owner = { NOR = { has_law_or_variant = law_type:law_parties_not_allowed has_law_or_variant = law_type:law_dominant_party_state } }
+			is_in_government = yes ig_clout >= 0.10
+		}
+		IG_armed_forces_party_eligibility_check = yes IG_civil_service_party_eligibility_check = yes
+	}
+	
+	join_weight = {
+		
+		#Default party is Centrist
+		value = {
+			value = 1
+			desc = "base_value"
+		}
+		
+		#IG has correct leader political leaning
+		if = {
+			limit = {
+				exists = leader leader = {
+					has_ideology_moderate = yes
+				}
+			}
+			add = {
+				value = 1
+				desc = "from_correct_leader_political_leaning"
+			}
+		}
+		
+		#IG has correct IG general economic leaning
+		if = {
+			limit = {
+				has_ideology = ideology:ideology_centre_economy
+			}
+			add = {
+				value = 1
+				desc = "from_correct_general_economic_leaning"
+			}
+		}
+		
+		if = { # Powerful parties attract power hungry IGs
+			limit = {
+				#THIS IG has a power hungry leader
+				OR = { 
+					has_ideology_autocratic = yes
+					has_ideology_power_hungry = yes
+				}
+				
+				is_powerful = no
+			
+				#Centrist party has a strong IG
+				exists = owner.py:centrist_party
+				owner = {
+					any_interest_group = {
+						is_member_of_party = owner.py:centrist_party
+						OR = { is_powerful = yes is_in_government = yes }
+					}
+				}
+			}
+			add = {
+				value = 4
+				desc = "from_powerful_party"
+			}
+		}
+		
+	}
+	
+}

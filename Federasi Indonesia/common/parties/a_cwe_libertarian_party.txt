@@ -1,0 +1,130 @@
+#Economic Spectrum ->  Centre
+#Political Spectrum -> Left & Far Left
+
+libertarian_party = {
+	color = { 255 165 0 }
+	
+	name = {
+				first_valid = {
+			triggered_desc = {
+				desc = party_indo_libertarian
+				trigger = {
+					OR = {
+						c:IDO ?= this
+						AND = {
+							is_subject_of = c:IDO
+							is_subject_type = subject_type_special_administrative_region
+						}
+					}
+				}
+			}
+			triggered_desc = {
+				desc = party_libertarian_faction
+				trigger = {
+					OR = { 
+						has_law_or_variant = law_type:law_parties_not_allowed
+						has_law_or_variant = law_type:law_single_party_state
+					}
+				}
+			}
+			triggered_desc = {
+				desc = party_libertarian
+				trigger = {
+					always = yes
+				}
+			}
+		}
+	}
+	icon = {
+		default = "/gfx/interface/icons/political_parties/anarchist.dds"
+	}
+	
+	# THIS IS RUN ONLY ONCE AT GAME START
+	valid_for_country = {
+		always = yes
+	}
+	
+	available_for_interest_group = {
+		NOT = { has_modifier = IG_expelled_libertarian_party }
+		IG_not_excluded_from_party_membership = yes
+		OR = {
+			owner = { NOR = { has_law_or_variant = law_type:law_parties_not_allowed has_law_or_variant = law_type:law_dominant_party_state } }
+			is_in_government = yes ig_clout >= 0.10
+		}
+		IG_armed_forces_party_eligibility_check = yes IG_civil_service_party_eligibility_check = yes
+	}
+	
+	join_weight = {
+		value = {
+			value = -8
+			desc = "base_value"
+		}
+		
+		#IG has correct leader political leaning
+		if = {
+			limit = {
+				exists = leader leader = {
+					has_ideology_liberal = yes
+				}
+			}
+			add = {
+				value = 3
+				desc = "from_correct_leader_political_leaning"
+			}
+		}
+		
+		#IG has correct IG general political leaning
+		if = {
+			limit = {
+				has_ideology = ideology:ideology_individualist
+			}
+			add = {
+				value = 3
+				desc = "from_correct_ig_general_political_leaning"
+			}
+		}
+		
+		#IG has correct IG specific political leaning
+		if = {
+			limit = {
+				OR = {
+					has_ideology = ideology:ideology_progressive
+					
+					has_ideology = ideology:ideology_republican
+				}
+			}
+			add = {
+				value = 3
+				desc = "from_correct_ig_specific_political_leaning"
+			}
+		}
+		
+		#IG has correct IG general economic leaning
+		if = {
+			limit = {
+				OR = {
+					has_ideology = ideology:ideology_far_right_economy
+					has_ideology = ideology:ideology_right_economy
+					has_ideology = ideology:ideology_centre_economy
+				}
+			}
+			add = {
+				value = 1
+				desc = "from_correct_general_economic_leaning"
+			}
+		}
+		
+		#IG has correct IG specific economic leaning
+		if = {
+			limit = {
+				has_ideology = ideology:ideology_globalist
+			}
+			add = {
+				value = 1
+				desc = "from_correct_specific_economic_leaning"
+			}
+		}
+		
+	}
+	
+}
