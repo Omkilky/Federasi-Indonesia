@@ -46,6 +46,7 @@ je_indo_federal_states = {
 			set_global_variable = { name = indo_player_states_count value = 0 }
 			set_global_variable = { name = indo_federal_avg_liberty_desire value = 0 }
 			set_global_variable = { name = indo_no_confidence_count value = 0 }
+			set_global_variable = { name = indo_no_confidence_pct value = 0 }
 			every_subject_or_below = {
 				limit = { is_subject_type = subject_type_special_administrative_region }
 				if = {
@@ -67,6 +68,12 @@ je_indo_federal_states = {
 				limit = { global_var:indo_federal_states_count > 0 }
 				change_global_variable = { name = indo_federal_avg_liberty_desire divide = global_var:indo_federal_states_count }
 			}
+			if = {
+				limit = { global_var:indo_player_states_count > 0 }
+				set_global_variable = { name = indo_no_confidence_pct value = global_var:indo_no_confidence_count }
+				change_global_variable = { name = indo_no_confidence_pct multiply = 100 }
+				change_global_variable = { name = indo_no_confidence_pct divide = global_var:indo_player_states_count }
+			}
 		}
 	}
 
@@ -78,6 +85,7 @@ je_indo_federal_states = {
 				set_global_variable = { name = indo_player_states_count value = 0 }
 				set_global_variable = { name = indo_federal_avg_liberty_desire value = 0 }
 				set_global_variable = { name = indo_no_confidence_count value = 0 }
+				set_global_variable = { name = indo_no_confidence_pct value = 0 }
 				every_subject_or_below = {
 					limit = { is_subject_type = subject_type_special_administrative_region }
 					if = {
@@ -98,6 +106,12 @@ je_indo_federal_states = {
 				if = {
 					limit = { global_var:indo_federal_states_count > 0 }
 					change_global_variable = { name = indo_federal_avg_liberty_desire divide = global_var:indo_federal_states_count }
+				}
+				if = {
+					limit = { global_var:indo_player_states_count > 0 }
+					set_global_variable = { name = indo_no_confidence_pct value = global_var:indo_no_confidence_count }
+					change_global_variable = { name = indo_no_confidence_pct multiply = 100 }
+					change_global_variable = { name = indo_no_confidence_pct divide = global_var:indo_player_states_count }
 				}
 			}
 		}

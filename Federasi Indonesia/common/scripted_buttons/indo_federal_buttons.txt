@@ -32,6 +32,7 @@ je_indo_no_confidence_button = {
 		# Recalculate player-only No-Confidence majority (1 player state = 1 vote)
 		set_global_variable = { name = indo_no_confidence_count value = 0 }
 		set_global_variable = { name = indo_player_states_count value = 0 }
+		set_global_variable = { name = indo_no_confidence_pct value = 0 }
 		c:IDO ?= {
 			every_subject_or_below = {
 				limit = {
@@ -44,6 +45,12 @@ je_indo_no_confidence_button = {
 					change_global_variable = { name = indo_no_confidence_count add = 1 }
 				}
 			}
+		}
+		if = {
+			limit = { global_var:indo_player_states_count > 0 }
+			set_global_variable = { name = indo_no_confidence_pct value = global_var:indo_no_confidence_count }
+			change_global_variable = { name = indo_no_confidence_pct multiply = 100 }
+			change_global_variable = { name = indo_no_confidence_pct divide = global_var:indo_player_states_count }
 		}
 		set_local_variable = { name = double_votes value = global_var:indo_no_confidence_count }
 		change_local_variable = { name = double_votes multiply = 2 }
@@ -59,6 +66,7 @@ je_indo_no_confidence_button = {
 					remove_variable = indo_voted_no_confidence
 				}
 				set_global_variable = { name = indo_no_confidence_count value = 0 }
+				set_global_variable = { name = indo_no_confidence_pct value = 0 }
 				trigger_event = { id = indo_election.1 popup = yes }
 			}
 		}

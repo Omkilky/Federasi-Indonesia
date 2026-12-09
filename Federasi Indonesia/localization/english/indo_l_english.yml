@@ -110,7 +110,7 @@
  # Federal States JE (United States of Indonesia)
  je_indo_federal_states:0 "Constituent States of the Federation"
  je_indo_federal_states_reason:0 "Under the 1949 Constitution of the United States of Indonesia, the Republic is organized as a federation of autonomous constituent states (Negara Bagian) and special autonomous regions. Maintaining their loyalty and cohesion is vital to holding the Federation together."
- je_indo_federal_states_status:0 "Active Constituent States: [GetGlobalVariable('indo_federal_states_count').GetValue|0]\nAverage Liberty Desire: [GetGlobalVariable('indo_federal_avg_liberty_desire').GetValue|1]\nVotes of No Confidence (Players): [GetGlobalVariable('indo_no_confidence_count').GetValue|0] / [GetGlobalVariable('indo_player_states_count').GetValue|0]"
+ je_indo_federal_states_status:0 "Active Constituent States: [GetGlobalVariable('indo_federal_states_count').GetValue|0]\nAverage Liberty Desire: [GetGlobalVariable('indo_federal_avg_liberty_desire').GetValue|1]\nVotes of No Confidence: [GetGlobalVariable('indo_no_confidence_count').GetValue|0] / [GetGlobalVariable('indo_player_states_count').GetValue|0] Players ([GetGlobalVariable('indo_no_confidence_pct').GetValue|0]% — >50% required)"
 
  # Federal Constituent State Characters
  Achmad_Kusumonegoro_first_name:0 "R.T.P. Achmad"
